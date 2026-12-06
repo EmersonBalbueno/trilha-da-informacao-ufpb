@@ -1,0 +1,94 @@
+{
+  "name": "Trilha da Informação — Biblioteconomia UFPB",
+  "short_name": "Trilha Info",
+  "description": "Jogo educativo Ludo (58 casas e 58 cartas) sobre fontes especializadas, acessibilidade e as 6 etapas do fluxo informacional (DCI/CCSA/UFPB). Autoria: BALBUENO — Emerson Balbueno Teles.",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "any",
+  "theme_color": "#261142",
+  "background_color": "#EDE4FA",
+  "categories": [
+    "education",
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icons/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Abrir Tabuleiro",
+      "short_name": "Tabuleiro",
+      "description": "Ir diretamente ao tabuleiro Ludo da Trilha da Informação",
+      "url": "./#tabuleiro",
+      "icons": [
+        {
+          "src": "./icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Acervo de 58 Cartas",
+      "short_name": "Baralho",
+      "description": "Consultar as 58 cartas definitivas com fontes ABNT",
+      "url": "./#baralho",
+      "icons": [
+        {
+          "src": "./icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Metodologia AV3",
+      "short_name": "Metodologia",
+      "description": "Consultar a fundamentação epistemológica e os 14 passos da AV3",
+      "url": "./#metodologia",
+      "icons": [
+        {
+          "src": "./icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}

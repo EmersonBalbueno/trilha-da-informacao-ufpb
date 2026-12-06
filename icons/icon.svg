@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Emblema Trilha da Informação — Biblioteconomia UFPB">
+  <defs>
+    <radialGradient id="libGreen" cx="42%" cy="38%" r="72%">
+      <stop offset="0%" stop-color="#235546" />
+      <stop offset="58%" stop-color="#173B30" />
+      <stop offset="100%" stop-color="#102A22" />
+    </radialGradient>
+    <linearGradient id="walnut" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#462C1E" />
+      <stop offset="100%" stop-color="#2C1B12" />
+    </linearGradient>
+    <linearGradient id="goldBrass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EAD082" />
+      <stop offset="52%" stop-color="#CFA042" />
+      <stop offset="100%" stop-color="#8F691E" />
+    </linearGradient>
+  </defs>
+
+  <rect x="16" y="16" width="480" height="480" rx="92" fill="url(#walnut)" stroke="url(#goldBrass)" stroke-width="10" />
+  <rect x="44" y="44" width="424" height="424" rx="68" fill="url(#libGreen)" stroke="#CFA042" stroke-width="4" />
+  <rect x="64" y="64" width="384" height="384" rx="52" fill="none" stroke="#CFA042" stroke-opacity="0.55" stroke-width="2.5" />
+
+  <!-- Eixos sutis do fluxo -->
+  <line x1="256" y1="92" x2="256" y2="420" stroke="#CFA042" stroke-opacity="0.32" stroke-width="4" />
+  <line x1="92" y1="296" x2="420" y2="296" stroke="#CFA042" stroke-opacity="0.32" stroke-width="4" />
+
+  <!-- 4 medalhões dos perfis de acessibilidade -->
+  <g stroke="#EAD082" stroke-width="5">
+    <circle cx="122" cy="124" r="22" fill="#245C96" />
+    <circle cx="390" cy="124" r="22" fill="#1E7352" />
+    <circle cx="390" cy="390" r="22" fill="#C78D1E" />
+    <circle cx="122" cy="390" r="22" fill="#A13044" />
+  </g>
+
+  <!-- Livro aberto em pergaminho -->
+  <path d="M256 368 C214 344, 166 338, 128 346 L128 242 C168 234, 214 242, 256 268 C298 242, 344 234, 384 242 L384 346 C346 338, 298 344, 256 368 Z" fill="#F5EFE2" stroke="#CFA042" stroke-width="8" stroke-linejoin="round" />
+  <line x1="256" y1="268" x2="256" y2="368" stroke="#8F691E" stroke-width="6" />
+  <g stroke="#2C1B12" stroke-opacity="0.38" stroke-width="5" stroke-linecap="round">
+    <line x1="154" y1="274" x2="226" y2="282" />
+    <line x1="154" y1="296" x2="226" y2="304" />
+    <line x1="154" y1="318" x2="210" y2="324" />
+    <line x1="358" y1="274" x2="286" y2="282" />
+    <line x1="358" y1="296" x2="286" y2="304" />
+    <line x1="358" y1="318" x2="302" y2="324" />
+  </g>
+
+  <!-- Estrela do Fluxo Informacional -->
+  <circle cx="256" cy="172" r="42" fill="none" stroke="#CFA042" stroke-opacity="0.72" stroke-width="3.5" />
+  <path d="M256 102 L274 154 L326 172 L274 190 L256 242 L238 190 L186 172 L238 154 Z" fill="url(#goldBrass)" stroke="#8F691E" stroke-width="2.5" stroke-linejoin="round" />
+  <circle cx="256" cy="172" r="11" fill="#F5EFE2" />
+</svg>

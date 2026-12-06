@@ -1,0 +1,14 @@
+Coloque aqui as imagens de fundo da biblioteca com os nomes exatos abaixo
+(pode ser .jpg, .jpeg, .png ou .webp):
+
+1.  bg-inicio        -> Tela Início
+2.  bg-configurar    -> Tela Configurar Partida
+3.  bg-tabuleiro     -> Tela Tabuleiro & Partida
+4.  bg-metodologia   -> Menu: Metodologia AV3 (14 Passos)
+5.  bg-perfis        -> Menu: 4 Perfis de Acessibilidade
+6.  bg-fluxos        -> Menu: 6 Etapas do Fluxo
+7.  bg-baralho       -> Menu: Acervo de Cartas (58)
+8.  bg-regras        -> Menu: Regras & Pontuação
+9.  bg-relatorio     -> Menu: Painel CHA & Relatório
+10. bg-instalar      -> Menu: Instalar App
+11. bg-sobre         -> Menu: Sobre & Créditos (opcional; usa bg-inicio se faltar)
