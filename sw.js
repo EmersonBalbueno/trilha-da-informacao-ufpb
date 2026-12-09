@@ -4,7 +4,7 @@
  * Autoria: BALBUENO — Emerson Balbueno Teles
  */
 
-const CACHE_VERSION = 'trilha-info-ufpb-v5.0.0';
+const CACHE_VERSION = 'trilha-info-ufpb-v5.1.0';
 
 const APP_SHELL = [
   './',
@@ -155,6 +155,8 @@ self.addEventListener('message', (event) => {
 self.addEventListener('fetch', (event) => {
   const { request } = event;
   if (request.method !== 'GET') return;
+  // Áudios com Range (206 Partial Content) seguem direto pela rede para evitar erro no Cache API
+  if (request.headers.has('range')) return;
 
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
@@ -172,7 +174,7 @@ self.addEventListener('fetch', (event) => {
     event.respondWith(
       fetch(request)
         .then((response) => {
-          if (response && response.ok && response.type === 'basic') {
+          if (response && response.status === 200 && response.type === 'basic') {
             const copyIndex = response.clone();
             const copyRoot = response.clone();
             event.waitUntil(
@@ -199,7 +201,7 @@ self.addEventListener('fetch', (event) => {
         event.waitUntil(
           fetch(request)
             .then((response) => {
-              if (response && response.ok && response.type === 'basic') {
+              if (response && response.status === 200 && response.type === 'basic') {
                 return caches
                   .open(CACHE_VERSION)
                   .then((cache) => cache.put(request, response.clone()));
@@ -213,7 +215,7 @@ self.addEventListener('fetch', (event) => {
 
       return fetch(request)
         .then((response) => {
-          if (response && response.ok && response.type === 'basic') {
+          if (response && response.status === 200 && response.type === 'basic') {
             const copy = response.clone();
             event.waitUntil(
               caches.open(CACHE_VERSION).then((cache) => cache.put(request, copy))
