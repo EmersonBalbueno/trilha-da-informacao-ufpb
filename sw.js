@@ -4,7 +4,7 @@
  * Autoria: BALBUENO — Emerson Balbueno Teles
  */
 
-const CACHE_VERSION = 'trilha-info-ufpb-v5.4.0';
+const CACHE_VERSION = 'trilha-info-ufpb-v5.5.0';
 
 const APP_SHELL = [
   './',
