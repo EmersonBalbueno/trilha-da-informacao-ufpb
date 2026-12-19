@@ -4,11 +4,12 @@
  * Autoria: BALBUENO — Emerson Balbueno Teles
  */
 
-const CACHE_VERSION = 'trilha-info-ufpb-v5.9.0';
+const CACHE_VERSION = 'trilha-info-ufpb-v5.9.1';
 
 const APP_SHELL = [
   './',
   './index.html',
+  './pix-config.js',
   './manifest.webmanifest',
   './icons/icon-192.png',
   './icons/icon-512.png',
