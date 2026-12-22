@@ -4,7 +4,7 @@
  * Autoria: BALBUENO — Emerson Balbueno Teles
  */
 
-const CACHE_VERSION = 'trilha-info-ufpb-v5.9.2';
+const CACHE_VERSION = 'trilha-info-ufpb-v5.9.2-pix';
 
 const APP_SHELL = [
   './',
@@ -168,6 +168,28 @@ self.addEventListener('fetch', (event) => {
     url.pathname.startsWith('/src/') ||
     url.pathname.startsWith('/node_modules/')
   ) {
+    return;
+  }
+
+  // Configuração Pix: network-first com fallback offline para refletir alterações imediatamente
+  if (url.pathname.endsWith('/pix-config.js')) {
+    event.respondWith(
+      fetch(request, { cache: 'no-cache' })
+        .then((response) => {
+          if (response && response.status === 200 && response.type === 'basic') {
+            const copy = response.clone();
+            event.waitUntil(
+              caches.open(CACHE_VERSION).then((cache) => cache.put(request, copy))
+            );
+          }
+          return response;
+        })
+        .catch(() =>
+          caches.match(request, { ignoreSearch: true }).then(
+            (cached) => cached || new Response('', { status: 503, statusText: 'Offline' })
+          )
+        )
+    );
     return;
   }
 
