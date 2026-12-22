@@ -8,5 +8,5 @@ window.TRILHA_PIX_CONFIG = {
   beneficiario: "Emerson Balbueno Teles",
   qrImagem: "",
   mensagem:
-    "O Trilha da Informação é gratuito, offline e sem anúncios. Se ele te ajudou a estudar, jogar ou ensinar sobre fontes especializadas, acessibilidade e fluxo informacional, você pode contribuir com qualquer valor simbólico para apoiar novas melhorias."
+    "O Trilha da Informação é gratuito, sem anúncios e funciona tanto offline quanto em salas online. Se ele te ajudou a estudar, jogar ou ensinar sobre fontes especializadas, acessibilidade e fluxo informacional, você pode contribuir com qualquer valor simbólico para apoiar novas melhorias."
 };
