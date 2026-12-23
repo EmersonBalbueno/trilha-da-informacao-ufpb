@@ -1,0 +1,680 @@
+{
+  "schemaVersion": "1.0.0",
+  "baralho": {
+    "id": "cartas-brancas-biblio-memoria-v1",
+    "titulo": "Cartas Brancas — Curiosidades da Biblioteconomia & Técnicas de Memorização",
+    "disciplina": "Curiosidades & Memorização",
+    "periodo": "Livre",
+    "prova": "Apoio ao Estudo",
+    "artigoBase": {
+      "referencia": "Compilação de marcos clássicos da Biblioteconomia (Ranganathan, Dewey, Otlet, ISO 25964, IFLA) e estratégias consolidadas de psicologia cognitiva aplicada ao estudo.",
+      "observacao": "Baralho especial de Cartas Brancas criado para inspirar, revisar fundamentos históricos e apoiar a memorização ativa."
+    },
+    "tags": [
+      "cartas-brancas",
+      "curiosidades",
+      "memorizacao",
+      "biblioteconomia",
+      "tecnicas-de-estudo"
+    ],
+    "atualizadoEm": "2026-12-16"
+  },
+  "cartas": [
+    {
+      "id": "cb-001",
+      "codigo": "CB-01",
+      "tema": "Curiosidade · As Cinco Leis de Ranganathan",
+      "dificuldade": "branca",
+      "enunciado": "Formuladas por S. R. Ranganathan em 1931, as Cinco Leis da Biblioteconomia seguem atuais na era digital. Qual sequência resume corretamente as cinco leis (mnemônica L-L-L-T-C)?",
+      "respostaAberta": "1) Os livros são para uso; 2) A cada leitor seu livro; 3) A cada livro seu leitor; 4) Poupe o tempo do leitor; 5) A biblioteca é um organismo em crescimento.",
+      "quiz": {
+        "alternativas": {
+          "A": "1) Os livros são para uso; 2) A cada leitor seu livro; 3) A cada livro seu leitor; 4) Poupe o tempo do leitor; 5) A biblioteca é um organismo em crescimento.",
+          "B": "1) Preservar antes de emprestar; 2) Classificar por cor; 3) Priorizar obras raras; 4) Restringir o acesso remoto; 5) Manter o acervo estático.",
+          "C": "1) Catalogar em MARC; 2) Digitalizar tudo; 3) Substituir livros impressos; 4) Cobrar taxas de consulta; 5) Centralizar bibliotecas.",
+          "D": "1) Um livro por leitor; 2) Silêncio absoluto; 3) Estantes fechadas; 4) Índice apenas por autor; 5) Descarte proibido."
+        },
+        "gabarito": "A",
+        "eliminarNo5050": [
+          "B",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Pense na mnemônica L-L-L-T-C: Uso dos Livros, Leitor, Livro, Tempo e Crescimento.",
+        "pistaArtigo": "Ranganathan (1931) — The Five Laws of Library Science."
+      },
+      "verso": {
+        "justificativaCorreta": "Ranganathan (1931) sintetizou a filosofia do serviço bibliotecário em cinco princípios voltados ao uso e ao leitor, culminando na ideia de que a biblioteca é um organismo vivo e em constante crescimento.",
+        "errosDasDemais": {
+          "B": "Contraria frontalmente a 1ª Lei (livros são para uso) e a 5ª Lei (organismo em crescimento).",
+          "C": "MARC e digitalização são tecnologias posteriores, não as leis filosóficas de 1931.",
+          "D": "Estantes fechadas e restrições opõem-se ao acesso aberto defendido por Ranganathan."
+        },
+        "fonteArtigo": {
+          "referencia": "RANGANATHAN, S. R. The Five Laws of Library Science (1931)",
+          "localizacao": "Curiosidade Histórica · Mnemônica: L-L-L-T-C",
+          "trechoOriginal": "1) Os livros são para uso; 2) A cada leitor seu livro; 3) A cada livro seu leitor; 4) Poupe o tempo do leitor; 5) A biblioteca é um organismo em crescimento.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "cb-002",
+      "codigo": "CB-02",
+      "tema": "Curiosidade · Os Pinakes de Alexandria",
+      "dificuldade": "branca",
+      "enunciado": "Na Biblioteca de Alexandria (século III a.C.), qual obra monumental elaborada pelo poeta e erudito Calímaco é considerada um dos primeiros grandes catálogos bibliográficos sistemáticos da história?",
+      "respostaAberta": "Os Pinakes (Tábuas dos que se destacaram em todos os ramos do saber e de seus escritos), que organizavam autores por gêneros, traziam notas biográficas e registravam as primeiras linhas e extensão dos rolos.",
+      "quiz": {
+        "alternativas": {
+          "A": "O Codex Vaticanus.",
+          "B": "Os Pinakes de Calímaco, que classificavam autores por área do saber e registravam dados bibliográficos e extensão dos rolos.",
+          "C": "O Índice de Dewey da Antiguidade.",
+          "D": "O Tratado de Documentação de Otlet."
+        },
+        "gabarito": "B",
+        "eliminarNo5050": [
+          "C",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "O nome grego significa literalmente 'tábuas' ou 'listas' organizadas sistematicamente.",
+        "pistaArtigo": "História da Catalogação — Biblioteca de Alexandria, séc. III a.C."
+      },
+      "verso": {
+        "justificativaCorreta": "Os Pinakes de Calímaco funcionavam como catálogo e bibliografia crítica da Biblioteca de Alexandria, dividindo obras por categorias (como épica, retórica, filosofia, medicina e história) e indicando o incipit (primeiras palavras) e o número de linhas dos rolos.",
+        "errosDasDemais": {
+          "A": "O Codex Vaticanus é um manuscrito bíblico grego muito posterior (séc. IV d.C.).",
+          "C": "A CDD foi criada por Melvil Dewey apenas em 1876.",
+          "D": "O Traité de Documentation de Paul Otlet foi publicado em 1934."
+        },
+        "fonteArtigo": {
+          "referencia": "História da Biblioteconomia — Calímaco de Cirene (séc. III a.C.)",
+          "localizacao": "Curiosidade Histórica · Origens da Catalogação",
+          "trechoOriginal": "Os Pinakes (Tábuas dos que se destacaram em todos os ramos do saber e de seus escritos), que organizavam autores por gêneros, traziam notas biográficas e registravam as primeiras linhas e extensão dos rolos.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "cb-003",
+      "codigo": "CB-03",
+      "tema": "Curiosidade · Nascimento da CDD (1876)",
+      "dificuldade": "branca",
+      "enunciado": "Publicada originalmente em 1876 por Melvil Dewey com apenas 44 páginas, qual foi a grande inovação estrutural da Classificação Decimal de Dewey (CDD) para a organização de estantes?",
+      "respostaAberta": "A localização relativa por assunto (em vez de localização fixa por prateleira), estruturando o conhecimento em 10 grandes classes decimais de 000 a 999.",
+      "quiz": {
+        "alternativas": {
+          "A": "Ordenar todos os livros exclusivamente pela altura da lombada e cor da encadernação.",
+          "B": "Impedir a inserção de novos livros sem renumerar toda a biblioteca.",
+          "C": "Adotar a localização relativa por assunto em 10 grandes classes decimais (000 a 999), permitindo expandir o acervo sem perder a ordem temática.",
+          "D": "Substituir números por nomes completos de autores na etiqueta da lombada."
+        },
+        "gabarito": "C",
+        "eliminarNo5050": [
+          "A",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Antes de Dewey, muitos catálogos amarravam o livro a uma sala e prateleira fixas.",
+        "pistaArtigo": "Organização do Conhecimento — Melvil Dewey (1876)."
+      },
+      "verso": {
+        "justificativaCorreta": "A localização relativa da CDD associa a notação ao assunto do documento (000 a 999 e subdivisões decimais), permitindo deslocar blocos de livros nas estantes quando a coleção cresce sem alterar o número de chamada.",
+        "errosDasDemais": {
+          "A": "A CDD organiza pelo conteúdo temático, não por formato físico ou cor.",
+          "B": "A localização fixa é justamente o problema que Dewey resolveu.",
+          "D": "A notação principal da CDD é numérica decimal (o sobrenome entra no número de Cutter/PHA)."
+        },
+        "fonteArtigo": {
+          "referencia": "DEWEY, Melvil. A Classification and Subject Index... (1876)",
+          "localizacao": "Curiosidade Histórica · Sistemas de Classificação",
+          "trechoOriginal": "A localização relativa por assunto (em vez de localização fixa por prateleira), estruturando o conhecimento em 10 grandes classes decimais de 000 a 999.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "cb-004",
+      "codigo": "CB-04",
+      "tema": "Curiosidade · O Mundaneum de Paul Otlet",
+      "dificuldade": "branca",
+      "enunciado": "No final do século XIX e início do século XX, Paul Otlet e Henri La Fontaine criaram o Repertório Bibliográfico Universal (Mundaneum) e a CDU. Por que Otlet é frequentemente lembrado como um visionário da era da informação?",
+      "respostaAberta": "Porque idealizou uma rede mundial cooperativa de fichas padronizadas (12,5 × 7,5 cm) conectando documentos de todo o mundo — antecipando conceitualmente a ideia de hipertexto, busca remota e organização global do conhecimento.",
+      "quiz": {
+        "alternativas": {
+          "A": "Por ter inventado o primeiro computador eletrônico com chip de silício em 1895.",
+          "B": "Por defender a destruição de catálogos em fichas para usar apenas tradição oral.",
+          "C": "Por criar a primeira lei brasileira de direitos autorais.",
+          "D": "Por idealizar o Mundaneum e a CDU como uma rede global padronizada de conhecimento interconectado, antecipando conceitos de hipertexto e acesso remoto à informação."
+        },
+        "gabarito": "D",
+        "eliminarNo5050": [
+          "A",
+          "B"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Pense na 'internet de papel' construída em Bruxelas com milhões de fichas bibliográficas padronizadas.",
+        "pistaArtigo": "Documentação — Paul Otlet, Henri La Fontaine e o Traité de Documentation (1934)."
+      },
+      "verso": {
+        "justificativaCorreta": "Paul Otlet e Henri La Fontaine reuniram milhões de fichas padronizadas no Mundaneum (Bruxelas) e desenvolveram a Classificação Decimal Universal (CDU). No Traité de Documentation (1934), Otlet chegou a imaginar mesas de leitura conectadas por telecomunicações para consultar documentos a distância.",
+        "errosDasDemais": {
+          "A": "O trabalho de Otlet era documental/analógico (em fichas) e visionário em telecomunicações, não em chips de silício.",
+          "B": "Pelo contrário: Otlet foi o grande padronizador da ficha catalográfica universal.",
+          "C": "Sua atuação central foi internacional (Bélgica/IIB/FID), não na legislação autoral brasileira."
+        },
+        "fonteArtigo": {
+          "referencia": "OTLET, Paul. Traité de Documentation (1934)",
+          "localizacao": "Curiosidade Histórica · Origens da Ciência da Informação",
+          "trechoOriginal": "Porque idealizou uma rede mundial cooperativa de fichas padronizadas (12,5 × 7,5 cm) conectando documentos de todo o mundo — antecipando conceitualmente a ideia de hipertexto, busca remota e organização global do conhecimento.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "cb-005",
+      "codigo": "CB-05",
+      "tema": "Curiosidade · Biblioteca Nacional do Brasil (1810)",
+      "dificuldade": "branca",
+      "enunciado": "Qual acontecimento histórico deu origem ao acervo fundador da Biblioteca Nacional do Brasil, oficialmente criada por decreto em 29 de outubro de 1810 (data que marca o Dia Nacional do Livro)?",
+      "respostaAberta": "A transferência da Real Biblioteca de Portugal para o Rio de Janeiro em 1808, trazida pela Família Real Portuguesa, com cerca de 60 mil peças entre livros, manuscritos, mapas e gravuras.",
+      "quiz": {
+        "alternativas": {
+          "A": "A transferência da Real Biblioteca portuguesa para o Rio de Janeiro com a vinda da Corte em 1808, oficializada como instituição em 29 de outubro de 1810.",
+          "B": "A fundação da Universidade de Brasília na década de 1960.",
+          "C": "A doação integral da Biblioteca de Alexandria ao Império do Brasil em 1822.",
+          "D": "A criação do sistema MARC 21 pelo Congresso Nacional em 1910."
+        },
+        "gabarito": "A",
+        "eliminarNo5050": [
+          "C",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Associe a data de 29 de outubro (Dia Nacional do Livro) à chegada da Corte portuguesa ao Rio de Janeiro.",
+        "pistaArtigo": "História das Bibliotecas no Brasil — Fundação da Real Biblioteca / Biblioteca Nacional (1810)."
+      },
+      "verso": {
+        "justificativaCorreta": "Trazida ao Rio de Janeiro em 1808 (após a reconstrução da coleção real depois do terremoto de Lisboa de 1755), a Real Biblioteca foi oficialmente instituída por decreto de D. João em 29 de outubro de 1810, dando origem à atual Fundação Biblioteca Nacional.",
+        "errosDasDemais": {
+          "B": "A UnB foi criada em 1961, mais de um século depois.",
+          "C": "A Biblioteca de Alexandria desapareceu na Antiguidade.",
+          "D": "O formato MARC surgiu na Biblioteca do Congresso dos EUA apenas na década de 1960."
+        },
+        "fonteArtigo": {
+          "referencia": "História das Bibliotecas Brasileiras — Decreto de 29 out. 1810",
+          "localizacao": "Curiosidade Histórica · Dia Nacional do Livro",
+          "trechoOriginal": "A transferência da Real Biblioteca de Portugal para o Rio de Janeiro em 1808, trazida pela Família Real Portuguesa, com cerca de 60 mil peças entre livros, manuscritos, mapas e gravuras.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "cb-006",
+      "codigo": "CB-06",
+      "tema": "Curiosidade · Anatomia do ISBN-13",
+      "dificuldade": "branca",
+      "enunciado": "No padrão internacional ISBN-13 usado para identificar unicamente cada edição e formato de um livro, para que serve o 13º e último dígito do código?",
+      "respostaAberta": "É o dígito verificador, calculado matematicamente a partir dos 12 dígitos anteriores para detectar erros de digitação ou transcrição do número.",
+      "quiz": {
+        "alternativas": {
+          "A": "Indicar o número total de páginas do livro.",
+          "B": "Funcionar como dígito verificador matemático capaz de detectar erros de digitação ou leitura óptica no código.",
+          "C": "Informar a classificação de assunto na CDD.",
+          "D": "Representar a nota de avaliação editorial da obra."
+        },
+        "gabarito": "B",
+        "eliminarNo5050": [
+          "A",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "É o mesmo princípio de segurança matemática usado em códigos de barras e documentos para evitar erros de digitação.",
+        "pistaArtigo": "Normalização Documentária — Padrão Internacional ISBN-13 (ISO 2108)."
+      },
+      "verso": {
+        "justificativaCorreta": "O ISBN-13 é composto por prefixo (978 ou 979), grupo de registro (ex.: 65 ou 85 no Brasil), editora, título/edição e o 13º dígito verificador (calculado em módulo 10 com pesos alternados 1 e 3), que acusa falhas de transcrição.",
+        "errosDasDemais": {
+          "A": "A paginação não compõe o número do ISBN.",
+          "C": "ISBN identifica a edição/formato do produto editorial, não o assunto na CDD.",
+          "D": "ISBN não expressa avaliação qualitativa nem mérito da obra."
+        },
+        "fonteArtigo": {
+          "referencia": "ISO 2108 — International Standard Book Number (ISBN)",
+          "localizacao": "Curiosidade Técnica · Controle Bibliográfico",
+          "trechoOriginal": "É o dígito verificador, calculado matematicamente a partir dos 12 dígitos anteriores para detectar erros de digitação ou transcrição do número.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "cb-007",
+      "codigo": "CB-07",
+      "tema": "Curiosidade · Os Três Eixos de um Tesauro",
+      "dificuldade": "branca",
+      "enunciado": "Na construção e uso de tesauros documentários (conforme a norma ISO 25964), quais são os três tipos clássicos de relações semânticas entre termos?",
+      "respostaAberta": "Relação de equivalência (USE / UP), relação hierárquica (TG / TE) e relação associativa (TR).",
+      "quiz": {
+        "alternativas": {
+          "A": "Relação alfabética, relação cronológica e relação tipográfica.",
+          "B": "Relação de empréstimo, relação de descarte e relação de aquisição.",
+          "C": "Relação de equivalência (USE / UP), relação hierárquica (TG / TE) e relação associativa (TR).",
+          "D": "Relação de autor, relação de editora e relação de tiragem."
+        },
+        "gabarito": "C",
+        "eliminarNo5050": [
+          "B",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Pense nas siglas clássicas que aparecem em qualquer ficha de tesauro: USE/UP, TG/TE e TR.",
+        "pistaArtigo": "Linguagens Documentárias — ISO 25964 (Tesauros e Interoperabilidade)."
+      },
+      "verso": {
+        "justificativaCorreta": "Os tesauros controlam o vocabulário articulando: equivalência (remissiva USE para o termo autorizado e UP 'usado para' os sinônimos), hierarquia (TG Termo Geral e TE Termo Específico) e associação (TR Termo Relacionado).",
+        "errosDasDemais": {
+          "A": "Esses são critérios de ordenação visual, não relações semânticas de tesauro.",
+          "B": "Referem-se a rotinas de circulação e desenvolvimento de coleções.",
+          "D": "São elementos de descrição bibliográfica, não relações conceituais entre descritores."
+        },
+        "fonteArtigo": {
+          "referencia": "ISO 25964 — Thesauri and Interoperability with Other Vocabularies",
+          "localizacao": "Curiosidade Técnica · Indexação e Vocabulário Controlado",
+          "trechoOriginal": "Relação de equivalência (USE / UP), relação hierárquica (TG / TE) e relação associativa (TR).",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "cb-008",
+      "codigo": "CB-08",
+      "tema": "Curiosidade · Das Fichas ao IFLA LRM",
+      "dificuldade": "branca",
+      "enunciado": "Na evolução contemporânea da catalogação, qual é o papel do modelo conceitual IFLA LRM (Library Reference Model), que consolidou os modelos anteriores FRBR, FRAD e FRSAD?",
+      "respostaAberta": "Oferecer um modelo entidade-relacionamento unificado centrado nas tarefas do usuário (Encontrar, Identificar, Selecionar, Obter e Explorar), distinguindo níveis como Obra, Expressão, Manifestação e Item (OEMI).",
+      "quiz": {
+        "alternativas": {
+          "A": "Substituir todas as bibliotecas físicas por livrarias comerciais.",
+          "B": "Obrigar o retorno exclusivo ao catálogo em fichas de papel datilografadas.",
+          "C": "Eliminar a distinção entre uma obra intelectual e suas diferentes traduções ou edições.",
+          "D": "Unificar FRBR, FRAD e FRSAD em um modelo conceitual centrado nas tarefas do usuário (Encontrar, Identificar, Selecionar, Obter e Explorar) e nos níveis Obra, Expressão, Manifestação e Item."
+        },
+        "gabarito": "D",
+        "eliminarNo5050": [
+          "A",
+          "B"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Lembre-se da sigla OEMI (ou WEMI em inglês) e das 5 tarefas do usuário no catálogo.",
+        "pistaArtigo": "Representação Descritiva — IFLA LRM (2017)."
+      },
+      "verso": {
+        "justificativaCorreta": "O IFLA LRM harmonizou FRBR, FRAD e FRSAD em um único modelo conceitual de alto nível que apoia códigos como o RDA e dados ligados (Linked Data), estruturando o universo bibliográfico em torno das cinco tarefas do usuário (E-I-S-O-E) e da cadeia Obra–Expressão–Manifestação–Item.",
+        "errosDasDemais": {
+          "A": "É um modelo conceitual de informação bibliográfica da IFLA, sem fins comerciais.",
+          "B": "Pelo contrário: foi projetado para interoperabilidade digital e Web Semântica.",
+          "C": "A força do modelo é justamente separar claramente Obra, Expressão (ex.: tradução), Manifestação (edição) e Item (exemplar)."
+        },
+        "fonteArtigo": {
+          "referencia": "IFLA Library Reference Model (IFLA LRM, 2017)",
+          "localizacao": "Curiosidade Técnica · Modelagem Bibliográfica",
+          "trechoOriginal": "Oferecer um modelo entidade-relacionamento unificado centrado nas tarefas do usuário (Encontrar, Identificar, Selecionar, Obter e Explorar), distinguindo níveis como Obra, Expressão, Manifestação e Item (OEMI).",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "cb-009",
+      "codigo": "CB-09",
+      "tema": "Memorização · Recordação Ativa (Active Recall)",
+      "dificuldade": "branca",
+      "enunciado": "Pesquisas em psicologia cognitiva (o chamado 'efeito de testagem') mostram por que responder a Flashcards e Quizzes fixa muito mais conteúdo do que apenas reler o texto grifado. Qual é o mecanismo central da Recordação Ativa?",
+      "respostaAberta": "Esforçar-se para recuperar a resposta da memória antes de olhar o gabarito fortalece as trilhas neurais de acesso e revela rapidamente o que ainda não foi realmente aprendido.",
+      "quiz": {
+        "alternativas": {
+          "A": "O esforço deliberado de recuperar a informação da própria memória antes de conferir a resposta fortalece a retenção e quebra a 'ilusão de fluência' da releitura passiva.",
+          "B": "Grifar o texto inteiro com várias cores substitui completamente a necessidade de se testar.",
+          "C": "Ler o gabarito antes da pergunta produz a maior retenção de longo prazo.",
+          "D": "A recordação ativa só funciona se o estudante acertar 100% das questões de primeira."
+        },
+        "gabarito": "A",
+        "eliminarNo5050": [
+          "B",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Reler cria a sensação falsa de 'já sei isso'; tentar responder sem olhar mostra o que está de fato consolidado.",
+        "pistaArtigo": "Psicologia Cognitiva — Efeito de Testagem (Roediger & Karpicke, 2006)."
+      },
+      "verso": {
+        "justificativaCorreta": "A recordação ativa transforma o estudo de reconhecimento passivo em recuperação ativa. Mesmo quando você erra e lê a justificativa logo em seguida, o cérebro fica muito mais receptivo a corrigir e consolidar a memória correta.",
+        "errosDasDemais": {
+          "B": "Releitura e grifo isolados estão entre as técnicas de menor retenção a longo prazo.",
+          "C": "Ver o gabarito antes elimina o esforço de recuperação que gera o ganho de memória.",
+          "D": "Errar tentando responder e corrigir em seguida também potencializa o aprendizado."
+        },
+        "fonteArtigo": {
+          "referencia": "ROEDIGER; KARPICKE (2006) — Test-Enhanced Learning",
+          "localizacao": "Técnica de Memorização · Aplique no Modo Flashcard",
+          "trechoOriginal": "Esforçar-se para recuperar a resposta da memória antes de olhar o gabarito fortalece as trilhas neurais de acesso e revela rapidamente o que ainda não foi realmente aprendido.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "cb-010",
+      "codigo": "CB-10",
+      "tema": "Memorização · Repetição Espaçada",
+      "dificuldade": "branca",
+      "enunciado": "Como a técnica da Repetição Espaçada — inspirada na Curva do Esquecimento de Hermann Ebbinghaus — melhora o desempenho em provas universitárias em comparação à maratona de estudo na véspera?",
+      "respostaAberta": "Revisar o conteúdo em intervalos crescentes (ex.: 1 dia, 3 dias, 7 dias) justamente quando o esquecimento começa a agir consolida a memória de longo prazo com menos horas totais de estudo.",
+      "quiz": {
+        "alternativas": {
+          "A": "Concentrando 10 horas seguidas de leitura apenas na madrugada anterior à prova.",
+          "B": "Distribuindo revisões curtas em intervalos crescentes ao longo da semana (usando filas como 'Revisar antes da prova'), o que consolida a memória de longo prazo e reduz o esquecimento.",
+          "C": "Repetindo a mesma carta vinte vezes seguidas no mesmo minuto e nunca mais abrindo o baralho.",
+          "D": "Evitando revisar as cartas que você errou para não desanimar."
+        },
+        "gabarito": "B",
+        "eliminarNo5050": [
+          "A",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Pense por que o Caderno de Estudo tem a fila 'Revisar antes da prova' e a Agenda com contagem regressiva.",
+        "pistaArtigo": "Psicologia da Memória — Curva do Esquecimento (Ebbinghaus) e Efeito de Espaçamento."
+      },
+      "verso": {
+        "justificativaCorreta": "Cada vez que você revisita uma carta após um intervalo (em vez de tudo de uma vez), o cérebro precisa reconstruir a lembrança — e essa reconstrução espaçada sinaliza que a informação é importante, achatando a curva do esquecimento.",
+        "errosDasDemais": {
+          "A": "O estudo concentrado (cramming) gera fadiga e esquecimento rápido poucos dias depois.",
+          "C": "Repetição imediata em bloco trabalha memória de curto prazo, não consolidação duradoura.",
+          "D": "Revisar exatamente o que causou erro ou hesitação é o núcleo do ganho de desempenho."
+        },
+        "fonteArtigo": {
+          "referencia": "EBBINGHAUS (1885) / Revisões sobre Spaced Practice (Dunlosky et al., 2013)",
+          "localizacao": "Técnica de Memorização · Combine Agenda + Fila de Revisão",
+          "trechoOriginal": "Revisar o conteúdo em intervalos crescentes (ex.: 1 dia, 3 dias, 7 dias) justamente quando o esquecimento começa a agir consolida a memória de longo prazo com menos horas totais de estudo.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "cb-011",
+      "codigo": "CB-11",
+      "tema": "Memorização · Técnica de Feynman",
+      "dificuldade": "branca",
+      "enunciado": "Em que consiste a Técnica de Feynman (inspirada no físico Richard Feynman) e como aplicá-la nos estudos de qualquer disciplina universitária?",
+      "respostaAberta": "Consiste em tentar explicar o conceito com suas próprias palavras, de forma simples e clara (como se ensinasse a alguém de fora da área), identificar onde travou, voltar à fonte para corrigir e simplificar novamente.",
+      "quiz": {
+        "alternativas": {
+          "A": "Decorar definições palavra por palavra sem entender o significado dos termos técnicos.",
+          "B": "Usar o vocabulário mais rebuscado possível para esconder dúvidas conceituais.",
+          "C": "Explicar o conceito com linguagem simples e própria (como se ensinasse a um iniciante), detectar exatamente onde travou, consultar a fonte e refinar a explicação.",
+          "D": "Copiar o artigo inteiro à mão sem fazer perguntas sobre ele."
+        },
+        "gabarito": "C",
+        "eliminarNo5050": [
+          "A",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Se você não consegue explicar um conceito em linguagem simples, provavelmente ainda existe uma lacuna oculta.",
+        "pistaArtigo": "Estratégias de Aprendizagem Ativa — Autoexplicação e Método Feynman."
+      },
+      "verso": {
+        "justificativaCorreta": "Ao tentar traduzir um conceito complexo em uma explicação limpa (por exemplo, escrevendo um resumo próprio na aba Apontamentos), os pontos nebulosos saltam imediatamente aos olhos — permitindo revisão cirúrgica antes da prova.",
+        "errosDasDemais": {
+          "A": "Decorar sem compreender falha assim que a prova cobra aplicação ou interpretação.",
+          "B": "Jargão excessivo costuma mascarar a falta de entendimento real.",
+          "D": "Cópia mecânica consome tempo com baixo processamento semântico."
+        },
+        "fonteArtigo": {
+          "referencia": "Técnica de Feynman / Princípio da Autoexplicação (Chi et al.)",
+          "localizacao": "Técnica de Estudo · Use a aba Apontamentos para explicar com suas palavras",
+          "trechoOriginal": "Consiste em tentar explicar o conceito com suas próprias palavras, de forma simples e clara (como se ensinasse a alguém de fora da área), identificar onde travou, voltar à fonte para corrigir e simplificar novamente.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "cb-012",
+      "codigo": "CB-12",
+      "tema": "Memorização · Palácio da Memória (Método de Loci)",
+      "dificuldade": "branca",
+      "enunciado": "Usado desde a Grécia e Roma antigas por oradores e até hoje por campeões de memória, como funciona o Método de Loci (Palácio da Memória)?",
+      "respostaAberta": "Associa cada item, norma ou etapa de um processo a pontos visuais específicos de um trajeto ou ambiente que você conhece perfeitamente (como sua casa ou a biblioteca da universidade).",
+      "quiz": {
+        "alternativas": {
+          "A": "Consiste em estudar sempre em um lugar desconhecido e barulhento.",
+          "B": "Consiste em repetir números em silêncio sem usar imagens mentais.",
+          "C": "Funciona apenas para memorizar datas de nascimento, nunca para processos técnicos.",
+          "D": "Associa cada conceito ou etapa a locais concretos de um percurso familiar (ex.: entrada, balcão, estantes da biblioteca), aproveitando a forte memória espacial do cérebro."
+        },
+        "gabarito": "D",
+        "eliminarNo5050": [
+          "A",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Nosso cérebro evoluiu para lembrar muito bem de lugares e caminhos físicos — a técnica usa isso como 'estante mental'.",
+        "pistaArtigo": "Mnemônica Clássica — Método de Loci (Simônides / Retórica Antiga)."
+      },
+      "verso": {
+        "justificativaCorreta": "O hipocampo é especialista em navegação espacial. Ao 'depositar' mentalmente imagens vívidas das classes da CDD, etapas do processamento técnico ou tópicos de uma prova nos cômodos de um lugar conhecido, você percorre o espaço mentalmente na hora do exame e recupera a sequência na ordem.",
+        "errosDasDemais": {
+          "A": "A técnica depende exatamente de um ambiente mental muito bem conhecido.",
+          "B": "O Método de Loci é fortemente visual e espacial, não repetição abstrata.",
+          "C": "É excelente para sequências, leis, etapas metodológicas e classificações."
+        },
+        "fonteArtigo": {
+          "referencia": "Mnemônica Espacial — Método de Loci (Palácio da Memória)",
+          "localizacao": "Técnica de Memorização · Ideal para sequências, leis e classes",
+          "trechoOriginal": "Associa cada item, norma ou etapa de um processo a pontos visuais específicos de um trajeto ou ambiente que você conhece perfeitamente (como sua casa ou a biblioteca da universidade).",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "cb-013",
+      "codigo": "CB-13",
+      "tema": "Memorização · Intercalação (Interleaving)",
+      "dificuldade": "branca",
+      "enunciado": "Por que o Caderno de Estudo oferece o botão 'Ordem: Embaralhada' além da ordem sequencial do artigo? Qual benefício cognitivo a prática intercalada (Interleaving) traz para provas?",
+      "respostaAberta": "Misturar questões de temas e dificuldades diferentes força o cérebro a identificar qual conceito ou regra aplicar em cada situação, treinando a discriminação exatamente como acontece na prova real.",
+      "quiz": {
+        "alternativas": {
+          "A": "Misturar tópicos e níveis obriga o estudante a reconhecer qual conceito aplicar a cada problema, melhorando a discriminação e a transferência para provas reais.",
+          "B": "Embaralhar serve apenas para enfeitar a tela, sem impacto na aprendizagem.",
+          "C": "Estudar sempre na mesma ordem fixa garante desempenho superior quando a prova mistura assuntos.",
+          "D": "A intercalação dispensa o estudo inicial ordenado do artigo."
+        },
+        "gabarito": "A",
+        "eliminarNo5050": [
+          "B",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Na ordem do artigo você já sabe qual seção vem depois; na prova, as questões aparecem fora de ordem.",
+        "pistaArtigo": "Ciência da Aprendizagem — Prática Intercalada (Interleaved Practice)."
+      },
+      "verso": {
+        "justificativaCorreta": "Fazer a primeira passagem na 'Ordem: Artigo' ajuda a construir o mapa mental do texto; fazer a segunda passagem em 'Ordem: Embaralhada' aplica a intercalação, impedindo que você acerte apenas por contexto de vizinhança e fortalecendo a escolha certa sob pressão.",
+        "errosDasDemais": {
+          "B": "A intercalação é uma das estratégias com sólido respaldo em estudos de aprendizagem.",
+          "C": "Na ordem fixa, o estudante se apoia em pistas da sequência anterior que não existem na prova.",
+          "D": "A combinação ideal é compreender primeiro na sequência e depois intercalar na revisão."
+        },
+        "fonteArtigo": {
+          "referencia": "DUNLOSKY et al. (2013) — Improving Students' Learning With Effective Learning Techniques",
+          "localizacao": "Técnica de Estudo · Use 'Ordem: Embaralhada' na 2ª rodada",
+          "trechoOriginal": "Misturar questões de temas e dificuldades diferentes força o cérebro a identificar qual conceito ou regra aplicar em cada situação, treinando a discriminação exatamente como acontece na prova real.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "cb-014",
+      "codigo": "CB-14",
+      "tema": "Memorização · Método SQ3R de Leitura Acadêmica",
+      "dificuldade": "branca",
+      "enunciado": "Muito utilizado para ler artigos científicos e capítulos densos sem se perder, o método SQ3R organiza a leitura em cinco passos. Quais são eles?",
+      "respostaAberta": "Survey (Inspecionar títulos/resumo), Question (Formular perguntas), Read (Ler buscando respostas), Recite (Recitar/anotar sem olhar) e Review (Revisar o conjunto).",
+      "quiz": {
+        "alternativas": {
+          "A": "Sublinhar, Quebrar, Recortar, Repetir e Rasgar.",
+          "B": "Survey (Inspecionar), Question (Perguntar), Read (Ler), Recite (Recitar/Sintetizar) e Review (Revisar).",
+          "C": "Salvar, Quitar, Responder, Registrar e Reiniciar.",
+          "D": "Ler apenas o resumo, pular a metodologia e decorar as referências."
+        },
+        "gabarito": "B",
+        "eliminarNo5050": [
+          "A",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Antes de mergulhar na primeira frase de um artigo de 20 páginas, o método manda olhar o mapa (títulos, subtítulos e conclusão) e transformar subtítulos em perguntas.",
+        "pistaArtigo": "Metodologia de Estudo — Francis P. Robinson (1946), Effective Study."
+      },
+      "verso": {
+        "justificativaCorreta": "Proposto por Francis Robinson (1946), o SQ3R transforma a leitura passiva em investigação ativa: primeiro você inspeciona a estrutura (Survey), cria perguntas-guia (Question), lê com foco (Read), sintetiza de cabeça (Recite) e revisa (Review).",
+        "errosDasDemais": {
+          "A": "Não corresponde às cinco etapas do método.",
+          "C": "Verbos sem relação com a técnica de leitura acadêmica SQ3R.",
+          "D": "Pular a metodologia compromete a compreensão crítica de qualquer artigo científico."
+        },
+        "fonteArtigo": {
+          "referencia": "ROBINSON, Francis P. Effective Study (1946)",
+          "localizacao": "Técnica de Leitura · Ideal antes de transformar artigos em baralhos",
+          "trechoOriginal": "Survey (Inspecionar títulos/resumo), Question (Formular perguntas), Read (Ler buscando respostas), Recite (Recitar/anotar sem olhar) e Review (Revisar o conjunto).",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "cb-015",
+      "codigo": "CB-15",
+      "tema": "Memorização · Foco Pomodoro e Modo Difuso",
+      "dificuldade": "branca",
+      "enunciado": "Por que alternar blocos concentrados de estudo (como 25 ou 50 minutos no cronômetro do Caderno) com pausas curtas sem celular melhora o rendimento mental?",
+      "respostaAberta": "Porque preserva a atenção sustentada durante o bloco focado e ativa o 'modo difuso' nas pausas, permitindo ao cérebro integrar ideias e evitar exaustão cognitiva.",
+      "quiz": {
+        "alternativas": {
+          "A": "Porque o cérebro aprende melhor quando alterna a atenção focada a cada 15 segundos com notificações de redes sociais.",
+          "B": "Porque pausas curtas servem para maratonar vídeos curtos e sobrecarregar a memória de trabalho.",
+          "C": "Porque mantém a atenção de alta qualidade durante o bloco focado e permite que o cérebro consolide conexões e recupere energia mental durante pausas breves.",
+          "D": "Porque 25 minutos é o limite máximo que um universitário consegue estudar em um dia inteiro."
+        },
+        "gabarito": "C",
+        "eliminarNo5050": [
+          "A",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Pense na diferença entre descansar os olhos/caminhar 5 minutos versus rolar redes sociais no intervalo.",
+        "pistaArtigo": "Gestão do Tempo e Neurociência — Técnica Pomodoro (Cirillo) & Modo Focado/Difuso."
+      },
+      "verso": {
+        "justificativaCorreta": "A Técnica Pomodoro (Francesco Cirillo) reduz a procrastinação ao quebrar grandes tarefas em blocos manejáveis. Pausas reais (levantar, beber água, olhar ao longe) deixam o cérebro em modo difuso sem inundar a memória de trabalho com novos estímulos digitais.",
+        "errosDasDemais": {
+          "A": "Multitarefa com notificações fragmenta a atenção e reduz drasticamente a compreensão.",
+          "B": "Vídeos curtos na pausa geram sobrecarga de estímulos e dificultam a retomada.",
+          "D": "O método prevê vários blocos ao longo do dia, com pausas curtas entre eles e uma pausa maior após 3 ou 4 ciclos."
+        },
+        "fonteArtigo": {
+          "referencia": "CIRILLO, Francesco (Técnica Pomodoro) / OAKLEY (Modo Focado e Difuso)",
+          "localizacao": "Técnica de Foco · Use o cronômetro 25:00 no topo do Caderno",
+          "trechoOriginal": "Porque preserva a atenção sustentada durante o bloco focado e ativa o 'modo difuso' nas pausas, permitindo ao cérebro integrar ideias e evitar exaustão cognitiva.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "cb-016",
+      "codigo": "CB-16",
+      "tema": "Memorização · Sono e Consolidação da Memória",
+      "dificuldade": "branca",
+      "enunciado": "Na véspera de uma prova importante, o que a neurociência do aprendizado indica sobre trocar uma noite de sono por estudo contínuo durante a madrugada?",
+      "respostaAberta": "Virar a noite prejudica gravemente a consolidação da memória (que ocorre durante o sono) e reduz o raciocínio e a atenção na prova; revisar a fila de erros por 20–30 minutos e dormir bem produz desempenho superior.",
+      "quiz": {
+        "alternativas": {
+          "A": "Dormir apaga o que foi estudado no dia, então virar a noite sempre garante nota maior.",
+          "B": "O sono só influencia memória motora, sem relação com leitura ou conceitos acadêmicos.",
+          "C": "Estudar com privação de sono melhora a leitura de enunciados complexos e evita distrações.",
+          "D": "O sono é etapa ativa de consolidação da memória declarativa; revisar os pontos críticos antes de dormir e descansar bem gera maior retenção e clareza na prova do que virar a noite."
+        },
+        "gabarito": "D",
+        "eliminarNo5050": [
+          "A",
+          "B"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Dormir não é 'desligar' o cérebro — é quando ele transfere e estabiliza o que você aprendeu durante o dia.",
+        "pistaArtigo": "Neurociência da Memória — Consolidação dependente do sono (Walker; Diekelmann & Born)."
+      },
+      "verso": {
+        "justificativaCorreta": "Durante o sono, o cérebro reativa e estabiliza memórias recém-adquiridas (transferindo traços frágeis do hipocampo para redes corticais duradouras). Por isso, uma revisão breve da fila 'Revisar antes da prova' seguida de sono adequado supera virar a noite.",
+        "errosDasDemais": {
+          "A": "O sono protege e consolida o aprendizado, não o apaga.",
+          "B": "O sono consolida tanto memórias procedurais quanto memórias declarativas (conceitos, fatos e textos).",
+          "C": "A privação de sono prejudica o córtex pré-frontal, aumentando erros de interpretação em enunciados longos."
+        },
+        "fonteArtigo": {
+          "referencia": "DIEKELMANN; BORN (2010) — The memory function of sleep",
+          "localizacao": "Técnica de Memorização · Dica para a véspera da prova",
+          "trechoOriginal": "Virar a noite prejudica gravemente a consolidação da memória (que ocorre durante o sono) e reduz o raciocínio e a atenção na prova; revisar a fila de erros por 20–30 minutos e dormir bem produz desempenho superior.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    }
+  ]
+}

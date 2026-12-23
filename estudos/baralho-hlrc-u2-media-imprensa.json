@@ -1,0 +1,1257 @@
+{
+  "schemaVersion": "1.0.0",
+  "baralho": {
+    "id": "hlrc-u2-media-imprensa",
+    "titulo": "História da Leitura e dos Registros — Unidade II: Idade Média, Imprensa e Livro Moderno",
+    "disciplina": "História da Leitura e dos Registros do Conhecimento",
+    "periodo": "Graduação · Biblioteconomia",
+    "prova": "Unidade II",
+    "artigoBase": {
+      "referencia": "Síntese autoral em domínio público baseada na historiografia consolidada da cultura escrita medieval, difusão do papel, invenção da imprensa, Iluminismo e história do livro no Brasil.",
+      "observacao": "Conteúdo 100% livre de direitos autorais de terceiros; ideal para Quiz, Flashcard (Feynman), Simulado e Cruzadas."
+    },
+    "tags": [
+      "idade média",
+      "scriptorium",
+      "papel",
+      "gutenberg",
+      "incunábulos",
+      "leitura extensiva",
+      "impressão régia",
+      "biblioteca nacional"
+    ],
+    "atualizadoEm": "2026-12-19"
+  },
+  "cartas": [
+    {
+      "id": "hlrc2-001",
+      "codigo": "HLRC2-01",
+      "tema": "Scriptoria Monásticos",
+      "dificuldade": "facil",
+      "enunciado": "Na Alta Idade Média europeia, qual era a função principal dos scriptoria instalados nos mosteiros beneditinos?",
+      "respostaAberta": "Copiar, preservar, iluminar e restaurar manuscritos (religiosos e clássicos), garantindo a transmissão escrita durante o declínio das instituições urbanas romanas.",
+      "quiz": {
+        "alternativas": {
+          "A": "Atuar como oficinas monásticas dedicadas à cópia, preservação e reprodução manuscrita de livros.",
+          "B": "Imprimir jornais diários em prensas rotativas a vapor.",
+          "C": "Fabricar rolos de papiro colhidos nos rios da Alemanha.",
+          "D": "Substituir os códices por discos magnéticos de arquivo."
+        },
+        "gabarito": "A",
+        "eliminarNo5050": [
+          "B",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Lembre da origem latina do termo 'scriptorium' (lugar onde se escreve).",
+        "pistaArtigo": "Unidade II — Mosteiros e cultura manuscrita medieval."
+      },
+      "verso": {
+        "justificativaCorreta": "Nos séculos VI a XII, os scriptoria monásticos — inspirados em centros como o Vivarium de Cassiodoro e na Regra de São Bento — asseguraram a sobrevivência de grande parte da literatura clássica latina e patrística.",
+        "errosDasDemais": {
+          "B": "Prensas rotativas a vapor surgiram no século XIX.",
+          "C": "O papiro não era cultivado na Alemanha; os mosteiros europeus usavam predominantemente pergaminho.",
+          "D": "Discos magnéticos pertencem à era da informática no século XX."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia do Livro e da Leitura (Domínio Público)",
+          "localizacao": "Unidade II · Scriptoria Medievais",
+          "trechoOriginal": "Os scriptoria monásticos eram oficinas de cópia manuscrita que preservaram textos sagrados e obras da Antiguidade clássica ao longo da Alta Idade Média.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc2-002",
+      "codigo": "HLRC2-02",
+      "tema": "Palimpsesto",
+      "dificuldade": "facil",
+      "enunciado": "Na codicologia medieval, o que é um palimpsesto?",
+      "respostaAberta": "Um pergaminho que teve sua escrita anterior raspada ou lavada para ser reutilizado na cópia de um novo texto, em razão do alto custo do suporte.",
+      "quiz": {
+        "alternativas": {
+          "A": "Um tipo de prensa manual movida por dois tipógrafos.",
+          "B": "Um pergaminho raspado ou lavado para apagar o texto antigo e permitir a escrita de um novo texto sobre a mesma folha.",
+          "C": "Um catálogo alfabético de livros proibidos pela Inquisição.",
+          "D": "Uma tinta vermelha usada apenas nos títulos de capítulos."
+        },
+        "gabarito": "B",
+        "eliminarNo5050": [
+          "A",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Do grego 'palin' (novamente) + 'psao' (raspar).",
+        "pistaArtigo": "Unidade II — Produção material do códice medieval."
+      },
+      "verso": {
+        "justificativaCorreta": "Como preparar peles de pergaminho era caro e trabalhoso, textos considerados menos urgentes eram raspados para reutilização; hoje, técnicas multiespectrais recuperam obras antigas ocultas sob a camada superior (como tratados de Arquimedes).",
+        "errosDasDemais": {
+          "A": "Refere-se ao suporte reaproveitado, não a uma máquina tipográfica.",
+          "C": "O catálogo de livros proibidos chamava-se Index Librorum Prohibitorum.",
+          "D": "A tinta vermelha usada em títulos e iniciais chama-se rubrica."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia do Livro e da Leitura (Domínio Público)",
+          "localizacao": "Unidade II · Codicologia",
+          "trechoOriginal": "Palimpsesto é o manuscrito em pergaminho cuja camada textual anterior foi raspada ou lavada para reutilização do suporte por um novo texto.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc2-003",
+      "codigo": "HLRC2-03",
+      "tema": "Iluminura e Rubrica",
+      "dificuldade": "facil",
+      "enunciado": "Qual era a função das iluminuras e das rubricas (iniciais e títulos em vermelho) nos manuscritos medievais?",
+      "respostaAberta": "Além do valor estético e simbólico, serviam como marcadores visuais que orientavam a navegação do leitor, sinalizando o início de capítulos, seções e passagens centrais.",
+      "quiz": {
+        "alternativas": {
+          "A": "Esconder o conteúdo do livro para que ninguém conseguisse localizar capítulos.",
+          "B": "Substituir a costura dos cadernos de pergaminho.",
+          "C": "Ornamentar o códice e estruturar visualmente a página, ajudando o leitor a localizar inícios de capítulos, divisões e trechos-chave.",
+          "D": "Servir apenas como assinatura secreta dos fabricantes de papel chinês."
+        },
+        "gabarito": "C",
+        "eliminarNo5050": [
+          "A",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Pense na utilidade prática de letras capitulares coloridas em páginas densas sem paginação moderna.",
+        "pistaArtigo": "Unidade II — Organização visual da página medieval."
+      },
+      "verso": {
+        "justificativaCorreta": "A palavra 'rubrica' vem do latim 'ruber' (vermelho); tanto as rubricas quanto as iluminuras (do latim 'illuminare', dar luz com pigmentos e ouro) atuavam como dispositivos de leitura e hierarquia informacional.",
+        "errosDasDemais": {
+          "A": "Tinham o efeito oposto: facilitavam a orientação visual no texto.",
+          "B": "A união física dos cadernos era feita pela encadernação, não pelos pigmentos.",
+          "D": "São práticas típicas dos manuscritos medievais em pergaminho, sem relação com fabricantes chineses."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia do Livro e da Leitura (Domínio Público)",
+          "localizacao": "Unidade II · Iluminuras e Rubricas",
+          "trechoOriginal": "Iluminuras e rubricas combinavam prestígio artístico e função informacional, delimitando capítulos, parágrafos e hierarquias de leitura nos manuscritos medievais.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc2-004",
+      "codigo": "HLRC2-04",
+      "tema": "Invenção do Papel na China",
+      "dificuldade": "facil",
+      "enunciado": "A qual civilização e a qual personagem histórico (por volta de 105 d.C.) atribui-se tradicionalmente a padronização da fabricação do papel a partir de fibras vegetais maceradas?",
+      "respostaAberta": "À China (Dinastia Han), tradicionalmente associada ao oficial da corte Cai Lun.",
+      "quiz": {
+        "alternativas": {
+          "A": "À Alemanha medieval, atribuída a Johannes Gutenberg.",
+          "B": "À Grécia helenística, atribuída a Calímaco.",
+          "C": "À França iluminista, atribuída a Denis Diderot.",
+          "D": "À China da Dinastia Han, tradicionalmente associada ao oficial Cai Lun (c. 105 d.C.)."
+        },
+        "gabarito": "D",
+        "eliminarNo5050": [
+          "A",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "O processo usava casca de amoreira, cânhamo, trapos e redes de pesca transformados em polpa peneirada em água.",
+        "pistaArtigo": "Unidade II — História do papel."
+      },
+      "verso": {
+        "justificativaCorreta": "Embora fragmentos arqueológicos indiquem protótipos anteriores na China, Cai Lun é creditado nas crônicas da Dinastia Han por sistematizar a técnica de polpa vegetal macerada e seca em folhas finas, base do papel moderno.",
+        "errosDasDemais": {
+          "A": "Gutenberg desenvolveu a imprensa de tipos móveis metálicos no século XV, usando papel já existente.",
+          "B": "Calímaco viveu no século III a.C. em Alexandria e trabalhava com papiro.",
+          "C": "Diderot editou a Encyclopédie no século XVIII."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia do Livro e da Leitura (Domínio Público)",
+          "localizacao": "Unidade II · Invenção do Papel",
+          "trechoOriginal": "A fabricação do papel por maceração de fibras vegetais em água originou-se na China e foi tradicionalmente sistematizada por Cai Lun por volta de 105 d.C.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc2-005",
+      "codigo": "HLRC2-05",
+      "tema": "Imprensa de Gutenberg",
+      "dificuldade": "facil",
+      "enunciado": "Em qual cidade e em meados de qual século Johannes Gutenberg desenvolveu seu sistema integrado de imprensa com tipos móveis metálicos na Europa?",
+      "respostaAberta": "Em Mainz (Mogúncia), na atual Alemanha, por volta de 1450–1455 (século XV).",
+      "quiz": {
+        "alternativas": {
+          "A": "Em Mainz (Mogúncia), na atual Alemanha, por volta de meados do século XV (c. 1450–1455).",
+          "B": "Em Londres, no início do século XIX (1814).",
+          "C": "Em Alexandria, no século III a.C.",
+          "D": "No Rio de Janeiro, em 1808."
+        },
+        "gabarito": "A",
+        "eliminarNo5050": [
+          "B",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "A famosa Bíblia de 42 linhas foi concluída nessa cidade alemã por volta de 1455.",
+        "pistaArtigo": "Unidade II — Revolução de Gutenberg."
+      },
+      "verso": {
+        "justificativaCorreta": "Em Mainz, Gutenberg reuniu punção, matriz, molde manual para fundir tipos metálicos idênticos em série, liga de chumbo-estanho-antimônio, tinta à base de óleo e prensa de parafuso.",
+        "errosDasDemais": {
+          "B": "1814 em Londres corresponde à prensa cilíndrica a vapor de Koenig no jornal The Times.",
+          "C": "Alexandria do século III a.C. pertencia à cultura do papiro manuscrito.",
+          "D": "1808 no Rio de Janeiro marca a fundação da Impressão Régia no Brasil."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia do Livro e da Leitura (Domínio Público)",
+          "localizacao": "Unidade II · Gutenberg",
+          "trechoOriginal": "Em meados do século XV (c. 1450–1455), em Mainz, Johannes Gutenberg consolidou o sistema europeu de impressão com tipos móveis metálicos fundidos em série.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc2-006",
+      "codigo": "HLRC2-06",
+      "tema": "Incunábulos",
+      "dificuldade": "facil",
+      "enunciado": "Na Biblioteconomia e na História do Livro, o que são incunábulos?",
+      "respostaAberta": "Livros impressos com tipos móveis na Europa desde a invenção da imprensa de Gutenberg (c. 1450) até o final do século XV (31 de dezembro de 1500).",
+      "quiz": {
+        "alternativas": {
+          "A": "Manuscritos gregos escritos em rolos de papiro antes de Cristo.",
+          "B": "Os primeiros livros impressos na Europa, produzidos desde meados do século XV até o ano de 1500.",
+          "C": "Livros digitais produzidos no final do século XX em formato PDF.",
+          "D": "Jornais brasileiros publicados após a Proclamação da República."
+        },
+        "gabarito": "B",
+        "eliminarNo5050": [
+          "A",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "A palavra vem do latim 'incunabula', que significa 'berço' — a infância da arte tipográfica.",
+        "pistaArtigo": "Unidade II — Incunábulos (séc. XV)."
+      },
+      "verso": {
+        "justificativaCorreta": "Os incunábulos representam a fase inicial da imprensa europeia (até 1500), quando os livros impressos ainda imitavam de perto a aparência, as letras e o layout dos manuscritos medievais.",
+        "errosDasDemais": {
+          "A": "Rolos antigos são manuscritos, não impressos tipográficos.",
+          "C": "PDF é um formato digital contemporâneo.",
+          "D": "Jornais do final do século XIX são muito posteriores ao limite cronológico de 1500."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia do Livro e da Leitura (Domínio Público)",
+          "localizacao": "Unidade II · Incunábulos",
+          "trechoOriginal": "Incunábulos (do latim 'berço') são as obras impressas com tipos móveis nos primórdios da tipografia europeia, convencionalmente até 31 de dezembro de 1500.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc2-007",
+      "codigo": "HLRC2-07",
+      "tema": "Aldo Manúcio e o Livro Portátil",
+      "dificuldade": "facil",
+      "enunciado": "Quais duas inovações duradouras o impressor humanista Aldo Manúcio popularizou em Veneza no início do século XVI?",
+      "respostaAberta": "O formato portátil in-octavo (livros pequenos para carregar e ler fora da escrivaninha) e a tipografia itálica (aldina), mais compacta para economizar espaço e papel.",
+      "quiz": {
+        "alternativas": {
+          "A": "O rolo de papiro gigante e a escrita cuneiforme em barro.",
+          "B": "A prensa movida a eletricidade e a encadernação em espiral plástica.",
+          "C": "O livro portátil em formato in-octavo e o uso pioneiro do tipo itálico em edições de bolso de clássicos.",
+          "D": "A censura estatal universal e a abolição das páginas numeradas."
+        },
+        "gabarito": "C",
+        "eliminarNo5050": [
+          "A",
+          "B"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Ele aproximou os clássicos gregos e latinos do formato de bolso que cabe facilmente na mão ou na bolsa.",
+        "pistaArtigo": "Unidade II — Renascimento e oficina aldina em Veneza."
+      },
+      "verso": {
+        "justificativaCorreta": "A partir de 1501, Aldo Manúcio (com tipos gravados por Francesco Griffo) lançou edições portáteis de autores clássicos em formato in-octavo e letra itálica, libertando a leitura dos pesados volumes in-fólio presos à estante.",
+        "errosDasDemais": {
+          "A": "São tecnologias da Antiguidade.",
+          "B": "Eletricidade e plástico são inovações industriais muito posteriores.",
+          "D": "Manúcio foi um grande difusor humanista e aperfeiçoou sinais gráficos e paginação."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia do Livro e da Leitura (Domínio Público)",
+          "localizacao": "Unidade II · Aldo Manúcio",
+          "trechoOriginal": "Em Veneza (a partir de 1501), Aldo Manúcio difundiu o livro portátil em formato in-octavo e o tipo itálico, ampliando a leitura individual fora dos gabinetes eruditos.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc2-008",
+      "codigo": "HLRC2-08",
+      "tema": "A Encyclopédie Iluminista",
+      "dificuldade": "facil",
+      "enunciado": "Qual foi o significado histórico da Encyclopédie (1751–1772), organizada por Denis Diderot e Jean le Rond d'Alembert na França?",
+      "respostaAberta": "Reuniu sistematicamente o conhecimento científico, filosófico e técnico-artesanal em ordem alfabética com sistema de remissivas, democratizando o acesso aos ofícios e simbolizando o espírito do Iluminismo.",
+      "quiz": {
+        "alternativas": {
+          "A": "Foi o primeiro jornal diário impresso no Brasil colonial.",
+          "B": "Foi um decreto medieval que proibiu a fabricação de papel na Europa.",
+          "C": "Foi um livro religioso manuscrito em latim reservado a mosteiros fechados.",
+          "D": "Sistematizou ciências, filosofia e artes mecânicas em verbetes alfabéticos com remissivas cruzadas, tornando-se ícone da difusão do saber iluminista."
+        },
+        "gabarito": "D",
+        "eliminarNo5050": [
+          "A",
+          "B"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Além de filosofia e ciência, ela valorizava pranchas ilustradas detalhando ofícios manuais e técnicas produtivas.",
+        "pistaArtigo": "Unidade II — Iluminismo e organização enciclopédica."
+      },
+      "verso": {
+        "justificativaCorreta": "A Encyclopédie (obra em domínio público) organizou saberes em verbetes alfabéticos articulados a uma árvore do conhecimento e a remissivas internas, consolidando o livro de consulta como instrumento de esclarecimento.",
+        "errosDasDemais": {
+          "A": "O primeiro jornal impresso no Brasil foi a Gazeta do Rio de Janeiro, em 1808.",
+          "B": "Não era um decreto de proibição, mas uma monumental obra de referência impressa em papel.",
+          "C": "Foi impressa em francês (não latim) e voltada ao público leitor amplo do século XVIII."
+        },
+        "fonteArtigo": {
+          "referencia": "DIDEROT; D'ALEMBERT. Encyclopédie (1751–1772 — Domínio Público)",
+          "localizacao": "Unidade II · Iluminismo",
+          "trechoOriginal": "Editada por Diderot e d'Alembert entre 1751 e 1772, a Encyclopédie articulou verbetes alfabéticos, remissivas cruzadas e pranchas sobre ofícios técnicos para difundir o conhecimento racional.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc2-009",
+      "codigo": "HLRC2-09",
+      "tema": "Chegada da Imprensa ao Brasil",
+      "dificuldade": "facil",
+      "enunciado": "Em que ano e em qual contexto político foi criada oficialmente a Impressão Régia no Brasil, encerrando séculos de proibição de tipografias na colônia?",
+      "respostaAberta": "Em 1808 (decreto de 13 de maio), com a transferência da Corte portuguesa de D. João VI para o Rio de Janeiro.",
+      "quiz": {
+        "alternativas": {
+          "A": "Em 1808, com a chegada da família real portuguesa ao Rio de Janeiro e a criação da Impressão Régia.",
+          "B": "Em 1500, logo após a chegada da esquadra de Pedro Álvares Cabral.",
+          "C": "Em 1930, durante a criação do Ministério da Educação.",
+          "D": "Em 1650, por iniciativa da Universidade de São Paulo."
+        },
+        "gabarito": "A",
+        "eliminarNo5050": [
+          "B",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Durante quase todo o período colonial português, a Coroa proibiu oficinas tipográficas no Brasil (diferente da América Espanhola).",
+        "pistaArtigo": "Unidade II — História do livro e da imprensa no Brasil."
+      },
+      "verso": {
+        "justificativaCorreta": "Após tentativas reprimidas no século XVIII (como a oficina de Antônio Isidoro da Fonseca em 1747), a imprensa foi oficializada no Brasil em 13 de maio de 1808 com a Impressão Régia, de onde saiu também a Gazeta do Rio de Janeiro.",
+        "errosDasDemais": {
+          "B": "Não houve tipografia no Brasil em 1500.",
+          "C": "Em 1930 a imprensa brasileira já tinha mais de um século de história.",
+          "D": "A USP foi fundada em 1934, não em 1650."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia do Livro no Brasil (Domínio Público)",
+          "localizacao": "Unidade II · Imprensa no Brasil",
+          "trechoOriginal": "Após séculos de interdição colonial, a imprensa legal no Brasil iniciou-se em 1808 com a criação da Impressão Régia no Rio de Janeiro, trazida com a Corte portuguesa.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc2-010",
+      "codigo": "HLRC2-10",
+      "tema": "Origem da Biblioteca Nacional do Brasil",
+      "dificuldade": "facil",
+      "enunciado": "Qual evento de 1810 marcou oficialmente a fundação da atual Biblioteca Nacional do Brasil, no Rio de Janeiro?",
+      "respostaAberta": "O decreto de 29 de outubro de 1810, pelo qual o príncipe regente D. João determinou a acomodação da Real Biblioteca (trazida de Lisboa com cerca de 60 mil peças) no Hospital da Ordem Terceira do Carmo.",
+      "quiz": {
+        "alternativas": {
+          "A": "A compra de 500 tabuinhas assírias pela Câmara Municipal de Salvador.",
+          "B": "O decreto de 29 de outubro de 1810 que estabeleceu a Real Biblioteca no Rio de Janeiro a partir do acervo trazido de Portugal pela Corte.",
+          "C": "A inauguração da internet universitária brasileira em Brasília.",
+          "D": "A tradução dos Pinakes de Alexandria na cidade de Recife."
+        },
+        "gabarito": "B",
+        "eliminarNo5050": [
+          "A",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "A data de 29 de outubro tornou-se inclusive o Dia Nacional do Livro no Brasil.",
+        "pistaArtigo": "Unidade II — Biblioteca Nacional do Brasil (1810)."
+      },
+      "verso": {
+        "justificativaCorreta": "O acervo da Real Biblioteca portuguesa — formado após o terremoto de Lisboa de 1755 — foi transferido ao Brasil em lotes e formalmente instalado em 29 de outubro de 1810, sendo aberto ao público em 1814.",
+        "errosDasDemais": {
+          "A": "O núcleo fundador era a Real Biblioteca portuguesa, não tabuinhas assírias em Salvador.",
+          "C": "A internet brasileira remonta ao final do século XX.",
+          "D": "Não houve tradução dos Pinakes como ato fundador em Recife."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia das Bibliotecas no Brasil (Domínio Público)",
+          "localizacao": "Unidade II · Biblioteca Nacional",
+          "trechoOriginal": "Fundada oficialmente em 29 de outubro de 1810 com o acervo da Real Biblioteca trazido de Lisboa, a Biblioteca Nacional do Brasil constitui o marco institucional do patrimônio bibliográfico brasileiro.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc2-011",
+      "codigo": "HLRC2-11",
+      "tema": "Separação de Palavras e Leitura Silenciosa",
+      "dificuldade": "media",
+      "enunciado": "Que transformação gráfica iniciada por escribas irlandeses e anglo-saxões a partir dos séculos VII–VIII e difundida na Europa medieval foi decisiva para generalizar a leitura silenciosa?",
+      "respostaAberta": "A introdução sistemática de espaços entre as palavras (superando a scriptio continua), acompanhada de pontuação mais clara e da minúscula carolíngia.",
+      "quiz": {
+        "alternativas": {
+          "A": "A eliminação de todas as vogais nos manuscritos latinos.",
+          "B": "A troca definitiva dos códices costurados de volta para rolos de papiro.",
+          "C": "A introdução de espaços regulares entre as palavras e sinais de pontuação, permitindo ao olho reconhecer palavras inteiras sem precisar pronunciá-las.",
+          "D": "A obrigatoriedade de gravar todos os textos em pedra calcária."
+        },
+        "gabarito": "C",
+        "eliminarNo5050": [
+          "A",
+          "B"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Quando o latim era uma língua estrangeira aprendida nos livros (como na Irlanda), separar visualmente as palavras facilitava enormemente a decifração.",
+        "pistaArtigo": "Unidade II — Do texto contínuo à separação de palavras."
+      },
+      "verso": {
+        "justificativaCorreta": "Escribas insulares que copiavam o latim como língua não materna passaram a separar as palavras por espaços; essa convenção visual permitiu a leitura rápida e silenciosa, consolidando-se nas universidades e bibliotecas a partir dos séculos XII–XIII.",
+        "errosDasDemais": {
+          "A": "As vogais foram preservadas integralmente na escrita latina medieval.",
+          "B": "O códice permaneceu absoluto durante toda a Idade Média.",
+          "D": "Os textos medievais eram copiados sobretudo em pergaminho e, depois, papel."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Leitura (Domínio Público)",
+          "localizacao": "Unidade II · Separação de Palavras",
+          "trechoOriginal": "A separação gráfica das palavras por espaços, iniciada por escribas insulares e difundida na Europa medieval, reduziu a dependência da oralização e impulsionou a leitura silenciosa.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc2-012",
+      "codigo": "HLRC2-12",
+      "tema": "Minúscula Carolíngia",
+      "dificuldade": "media",
+      "enunciado": "Qual foi o objetivo e o impacto da reforma gráfica conhecida como 'minúscula carolíngia', promovida sob Carlos Magno (fins do século VIII e século IX)?",
+      "respostaAberta": "Padronizar uma escrita clara, regular, proporcional e de alta legibilidade em todo o Império Carolíngio, facilitando a cópia fiel de textos e servindo mais tarde de modelo para os tipos romanos do Renascimento.",
+      "quiz": {
+        "alternativas": {
+          "A": "Criar uma cifra secreta ilegível para impedir que outros reinos lessem manuscritos.",
+          "B": "Substituir o alfabeto latino por hieróglifos egípcios.",
+          "C": "Imprimir livros com tipos móveis metálicos antes de Gutenberg.",
+          "D": "Unificar a escrita em um traçado claro e regular de alta legibilidade, impulsionando a cópia de manuscritos e inspirando séculos depois a tipografia romana humanista."
+        },
+        "gabarito": "D",
+        "eliminarNo5050": [
+          "A",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Nossas letras minúsculas impressas de hoje (como Times ou Garamond) descendem dessa reforma gráfica.",
+        "pistaArtigo": "Unidade II — Renascença carolíngia e paleografia."
+      },
+      "verso": {
+        "justificativaCorreta": "Associada a centros como a escola de Tours sob Alcuíno de York, a minúscula carolíngia superou a fragmentação das escritas regionais, aumentou a clareza de leitura e foi resgatada pelos humanistas do século XV como modelo para os tipos impressos romanos.",
+        "errosDasDemais": {
+          "A": "Seu propósito era exatamente o contrário: máxima clareza e uniformidade.",
+          "B": "Manteve e aperfeiçoou o alfabeto latino.",
+          "C": "Era uma escrita estritamente manuscrita (caligráfica), sete séculos anterior a Gutenberg."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Escrita e Paleografia (Domínio Público)",
+          "localizacao": "Unidade II · Minúscula Carolíngia",
+          "trechoOriginal": "A minúscula carolíngia padronizou a caligrafia europeia com formas claras e legíveis, facilitando a reprodução manuscrita e inspirando os tipos romanos do Renascimento.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc2-013",
+      "codigo": "HLRC2-13",
+      "tema": "Universidades Medievais e Sistema da Pecia",
+      "dificuldade": "media",
+      "enunciado": "Com o surgimento das universidades europeias nos séculos XII e XIII (como Bolonha e Paris), como funcionava o sistema da 'pecia' para atender à nova demanda por livros de estudo?",
+      "respostaAberta": "Um exemplar oficial aprovado pela universidade (exemplar) era dividido em cadernos soltos (peciae) alugados por livreiros credenciados (estacionários) para que vários copistas reproduzissem simultaneamente partes diferentes da mesma obra.",
+      "quiz": {
+        "alternativas": {
+          "A": "Um exemplar oficial revisado pela universidade era dividido em cadernos soltos (peciae) alugados por estacionários para cópia paralela mais rápida e fiscalizada.",
+          "B": "Os estudantes recebiam livros gratuitos impressos pelo Estado em formato digital.",
+          "C": "Cada professor escrevia na parede da sala e proibia qualquer aluno de possuir livros.",
+          "D": "Os livros universitários eram esculpidos em argila pelos monges de Alexandria."
+        },
+        "gabarito": "A",
+        "eliminarNo5050": [
+          "B",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Em vez de esperar um copista terminar um livro inteiro de 300 páginas, vários copistas trabalhavam ao mesmo tempo em cadernos separados.",
+        "pistaArtigo": "Unidade II — Produção universitária de livros."
+      },
+      "verso": {
+        "justificativaCorreta": "O sistema da pecia transferiu parte central da produção do livro dos mosteiros rurais para oficinas urbanas laicas ligadas às universidades, acelerando a cópia e estabelecendo controle de qualidade textual e de preços pelos estacionários.",
+        "errosDasDemais": {
+          "B": "Não havia impressão nem formato digital na Idade Média.",
+          "C": "Ao contrário, a universidade escolástica gerou forte mercado de cópias estudantis.",
+          "D": "Alexandria e argila pertencem à Antiguidade, não às universidades medievais."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia do Livro Medieval (Domínio Público)",
+          "localizacao": "Unidade II · Sistema da Pecia",
+          "trechoOriginal": "Nas universidades medievais, o sistema da pecia dividia exemplares aprovados em cadernos avulsos alugados por estacionários, permitindo cópia paralela mais ágil e controle textual.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc2-014",
+      "codigo": "HLRC2-14",
+      "tema": "Leitura Escolástica e Dispositivos de Consulta",
+      "dificuldade": "media",
+      "enunciado": "Que transformação no modo de ler acompanhou o florescimento da escolástica universitária a partir do século XIII?",
+      "respostaAberta": "A passagem de uma leitura predominantemente meditativa e ruminante (lectio divina monástica) para uma leitura analítica, silenciosa e de consulta, apoiada em índices alfabéticos, sumários, títulos correntes, concordâncias e glosas marginais.",
+      "quiz": {
+        "alternativas": {
+          "A": "O abandono completo dos livros em favor de discussões exclusivamente sem textos.",
+          "B": "A consolidação de uma leitura analítica e de consulta rápida, sustentada por índices alfabéticos, capítulos numerados, títulos correntes e comentários marginais (glosas).",
+          "C": "A proibição de fazer anotações ou comentários nas margens dos códices.",
+          "D": "O retorno obrigatório à escrita sem espaços entre palavras."
+        },
+        "gabarito": "B",
+        "eliminarNo5050": [
+          "A",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Pense no livro medieval deixando de ser apenas objeto de meditação devocional para virar ferramenta de trabalho intelectual.",
+        "pistaArtigo": "Unidade II — Leitura monástica vs. leitura escolástica."
+      },
+      "verso": {
+        "justificativaCorreta": "O leitor escolástico precisava confrontar autoridades, citar capítulos e localizar argumentos rapidamente; por isso proliferaram na página medieval aparatos de recuperação da informação: rubricas, subdivisões numeradas, sumários, índices alfabéticos e concordâncias bíblicas.",
+        "errosDasDemais": {
+          "A": "A escolástica era intensamente baseada na leitura comentada de autoridades escritas.",
+          "C": "As glosas marginais eram justamente um elemento central do códice universitário.",
+          "D": "A separação de palavras já estava consolidada e era essencial à consulta rápida."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Leitura (Domínio Público)",
+          "localizacao": "Unidade II · Leitura Escolástica",
+          "trechoOriginal": "A cultura universitária escolástica promoveu a leitura silenciosa e analítica, introduzindo sumários, índices alfabéticos, títulos correntes e glosas para consulta rápida do texto.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc2-015",
+      "codigo": "HLRC2-15",
+      "tema": "Bibliotecas Islâmicas Medievais e Transmissão do Saber",
+      "dificuldade": "media",
+      "enunciado": "Qual papel o mundo islâmico medieval (como a Casa da Sabedoria em Bagdá e as bibliotecas de Córdoba e Cairo) desempenhou na história dos registros do conhecimento?",
+      "respostaAberta": "Adotou precocemente o papel vindo da Ásia Central, patrocinou vastos movimentos de tradução de obras gregas, persas e indianas para o árabe e manteve grandes bibliotecas que depois reintroduziram textos clássicos e científicos na Europa.",
+      "quiz": {
+        "alternativas": {
+          "A": "Recusou o uso do papel e destruiu todas as obras filosóficas e científicas da Antiguidade.",
+          "B": "Manteve a escrita restrita a tabuinhas de cera sem produzir traduções.",
+          "C": "Difundiu o uso do papel, promoveu amplos programas de tradução e comentário científico-filosófico e preservou/ampliou acervos clássicos posteriormente transmitidos à Europa.",
+          "D": "Criou a primeira prensa a vapor na Europa Ocidental."
+        },
+        "gabarito": "C",
+        "eliminarNo5050": [
+          "A",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Lembre da rota do papel (Samarcanda → Bagdá → Norte da África → Al-Andalus) e das traduções de Aristóteles, Galeno e Euclides.",
+        "pistaArtigo": "Unidade II — Mundo islâmico e circulação do papel."
+      },
+      "verso": {
+        "justificativaCorreta": "A partir do século VIII (com a adoção do papel em Samarcanda e Bagdá), o mundo islâmico barateou a produção de livros, organizou grandes bibliotecas eruditas e preservou/desenvolveu conhecimentos de filosofia, medicina, óptica e matemática que chegaram à Europa via Toledo e Sicília.",
+        "errosDasDemais": {
+          "A": "Ao contrário, o mundo islâmico foi protagonista na adoção do papel e na tradução/preservação científica.",
+          "B": "Produziu centenas de milhares de códices em papel e pergaminho.",
+          "D": "A prensa a vapor é invenção europeia do século XIX."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia das Bibliotecas (Domínio Público)",
+          "localizacao": "Unidade II · Mundo Islâmico Medieval",
+          "trechoOriginal": "As bibliotecas e centros de tradução do mundo islâmico medieval — como Bagdá e Córdoba — impulsionaram a difusão do papel e preservaram e ampliaram o saber clássico e científico.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc2-016",
+      "codigo": "HLRC2-16",
+      "tema": "Rota do Papel até a Europa e Marca-d'água",
+      "dificuldade": "media",
+      "enunciado": "Qual foi o trajeto histórico do papel da China até a Europa e qual inovação técnica destacou os moinhos italianos de Fabriano no final do século XIII?",
+      "respostaAberta": "Chegou pelo mundo islâmico (Samarcanda, Bagdá, Norte da África) à Península Ibérica (Xàtiva) e à Itália; em Fabriano aperfeiçoaram-se a colagem com gelatina animal, os moinhos hidráulicos de pilões e a marca-d'água (filigrana).",
+      "quiz": {
+        "alternativas": {
+          "A": "Veio diretamente da América pré-colombiana para a Alemanha sem passar pela Ásia.",
+          "B": "Foi inventado em Fabriano no século XVIII a partir de plástico reciclado.",
+          "C": "Chegou à Europa somente após a invenção do computador no século XX.",
+          "D": "Difundiu-se da China pelo mundo islâmico até a Espanha e a Itália, onde Fabriano inovou com colagem animal, moinhos hidráulicos e marcas-d'água (filigranas)."
+        },
+        "gabarito": "D",
+        "eliminarNo5050": [
+          "A",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "A filigrana desenhada com fios metálicos na fôrma permitia identificar o fabricante e hoje ajuda historiadores a datar manuscritos e incunábulos.",
+        "pistaArtigo": "Unidade II — Difusão europeia do papel."
+      },
+      "verso": {
+        "justificativaCorreta": "A chegada do papel mais barato e abundante à Europa criou a condição material indispensável para que a imprensa de Gutenberg fosse economicamente viável no século XV — o pergaminho jamais supriria a escala tipográfica.",
+        "errosDasDemais": {
+          "A": "O papel de fibras maceradas veio da China via Ásia Central e mundo islâmico.",
+          "B": "Fabriano destacava-se já no século XIII com papel de trapos, não plástico do séc. XVIII.",
+          "C": "O papel já era amplamente produzido na Europa dois séculos antes de Gutenberg."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia do Papel (Domínio Público)",
+          "localizacao": "Unidade II · Rota do Papel",
+          "trechoOriginal": "Da China, o papel alcançou a Europa via mundo islâmico, Península Ibérica e Itália, onde Fabriano (séc. XIII) popularizou a colagem gelatinosa e a marca-d'água (filigrana).",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc2-017",
+      "codigo": "HLRC2-17",
+      "tema": "Precursores Asiáticos da Impressão",
+      "dificuldade": "media",
+      "enunciado": "Quais marcos asiáticos precederam em séculos a imprensa de Johannes Gutenberg na Europa?",
+      "respostaAberta": "A impressão xilográfica em blocos de madeira (como o Sutra do Diamante de 868 d.C., na China), os tipos móveis de argila cozida criados por Bi Sheng (c. 1040, China) e os tipos móveis metálicos na Coreia (como o Jikji, de 1377).",
+      "quiz": {
+        "alternativas": {
+          "A": "A xilogravura chinesa (como o Sutra do Diamante, 868 d.C.), os tipos móveis de argila de Bi Sheng (c. 1040) e a impressão coreana com tipos móveis metálicos (Jikji, 1377).",
+          "B": "A prensa elétrica rotativa de Tóquio no século III a.C.",
+          "C": "A invenção do alfabeto latino na Mongólia em 1440.",
+          "D": "Não houve nenhuma técnica de impressão na Ásia antes do século XIX."
+        },
+        "gabarito": "A",
+        "eliminarNo5050": [
+          "B",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Lembre que tanto o papel quanto a xilogravura e os primeiros tipos móveis (de cerâmica e de metal) nasceram no Leste Asiático.",
+        "pistaArtigo": "Unidade II — Precursores orientais da tipografia."
+      },
+      "verso": {
+        "justificativaCorreta": "A história global dos registros reconhece que a impressão em blocos de madeira (xilogravura) e os tipos móveis surgiram primeiro na China e na Coreia; o diferencial de Gutenberg na Europa foi o sistema mecânico integrado adaptado a um alfabeto com poucas dezenas de letras, viabilizando escala comercial rápida.",
+        "errosDasDemais": {
+          "B": "Não existia prensa elétrica no século III a.C.",
+          "C": "O alfabeto latino originou-se na Península Itálica na Antiguidade.",
+          "D": "A Ásia precedeu a Europa em séculos tanto na xilogravura quanto nos tipos móveis."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia Global da Imprensa (Domínio Público)",
+          "localizacao": "Unidade II · Impressão no Leste Asiático",
+          "trechoOriginal": "Séculos antes de Gutenberg, a China desenvolveu a xilogravura (Sutra do Diamante, 868 d.C.) e tipos móveis de argila (Bi Sheng, c. 1040), enquanto a Coreia imprimiu com tipos metálicos móveis o Jikji (1377).",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc2-018",
+      "codigo": "HLRC2-18",
+      "tema": "Do Colofão à Folha de Rosto",
+      "dificuldade": "media",
+      "enunciado": "Qual elemento paratextual consolidou-se nos livros impressos entre o final do século XV e o século XVI para identificar imediatamente título, autor, impressor, local e ano no início da obra?",
+      "respostaAberta": "A folha de rosto (página de rosto), que transferiu e ampliou para a abertura do livro dados antes reunidos apenas no colofão ao final do volume.",
+      "quiz": {
+        "alternativas": {
+          "A": "O umbilicus de madeira no centro do rolo.",
+          "B": "A folha de rosto, que reuniu na abertura do volume título, autor, impressor, marca tipográfica, local e data — dados antes restritos ao colofão final.",
+          "C": "O código QR impresso em todas as margens.",
+          "D": "A exclusão total do nome do autor para economizar tinta."
+        },
+        "gabarito": "B",
+        "eliminarNo5050": [
+          "A",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Na Catalogação Descritiva moderna, essa página continua sendo a fonte principal de informação do livro.",
+        "pistaArtigo": "Unidade II — Estrutura do livro impresso moderno."
+      },
+      "verso": {
+        "justificativaCorreta": "Nos manuscritos e primeiros incunábulos, o texto começava direto pelo 'incipit' e só trazia dados de produção no colofão final; a consolidação da folha de rosto criou um cartão de identidade comercial e bibliográfico do livro.",
+        "errosDasDemais": {
+          "A": "Umbilicus é parte do rolo de papiro antigo.",
+          "C": "Código QR é tecnologia digital do final do século XX.",
+          "D": "A imprensa valorizou justamente a identificação comercial e autoral na folha de rosto."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia do Livro Impresso (Domínio Público)",
+          "localizacao": "Unidade II · Folha de Rosto",
+          "trechoOriginal": "A consolidação da folha de rosto nos primeiros séculos da imprensa deslocou os metadados de identificação do colofão final para a abertura do livro, estruturando a descrição bibliográfica.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc2-019",
+      "codigo": "HLRC2-19",
+      "tema": "Leitura Intensiva vs. Leitura Extensiva (Séc. XVIII)",
+      "dificuldade": "media",
+      "enunciado": "Na história das práticas de leitura na Europa moderna, em que consiste a transição da 'leitura intensiva' para a 'leitura extensiva' observada sobretudo na segunda metade do século XVIII?",
+      "respostaAberta": "Passou-se de ler repetidamente poucos livros de grande autoridade (como a Bíblia e almanaques) para ler uma grande variedade de títulos — jornais, panfletos, romances e revistas — de modo mais rápido, único e crítico.",
+      "quiz": {
+        "alternativas": {
+          "A": "Passou-se a ler apenas em voz alta dentro de mosteiros fechados.",
+          "B": "Os leitores deixaram de ler livros impressos e voltaram a usar tabuinhas de argila.",
+          "C": "Passou-se da releitura repetida e reverente de poucos livros tradicionais (leitura intensiva) para o consumo variado, rápido e mais distanciado de muitos títulos, periódicos e romances (leitura extensiva).",
+          "D": "Significa apenas o aumento do tamanho físico da letra nas páginas dos livros."
+        },
+        "gabarito": "C",
+        "eliminarNo5050": [
+          "A",
+          "B"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Compare reler o mesmo livro 20 vezes ao longo da vida versus ler vários jornais e romances diferentes por mês.",
+        "pistaArtigo": "Unidade II — Revolução da leitura no século XVIII."
+      },
+      "verso": {
+        "justificativaCorreta": "Com a multiplicação de impressos, gabinetes de leitura, cafés e periódicos no século XVIII, um número crescente de leitores passou a percorrer muitos textos diferentes (leitura extensiva), embora a leitura intensiva nunca tenha desaparecido por completo.",
+        "errosDasDemais": {
+          "A": "A leitura extensiva consolidou-se justamente em ambientes urbanos, laicos e silenciosos.",
+          "B": "O século XVIII foi de explosão do impresso em papel, não de argila.",
+          "D": "A distinção diz respeito ao comportamento cultural de leitura, não ao corpo tipográfico."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Leitura Moderna (Domínio Público)",
+          "localizacao": "Unidade II · Leitura Intensiva e Extensiva",
+          "trechoOriginal": "No século XVIII, a expansão de periódicos, romances e gabinetes de leitura impulsionou a leitura extensiva — variada e rápida — ao lado da tradicional leitura intensiva de poucos livros reverenciados.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc2-020",
+      "codigo": "HLRC2-20",
+      "tema": "Censura, Privilégios e Index Librorum Prohibitorum",
+      "dificuldade": "media",
+      "enunciado": "Como Estados absolutistas e autoridades eclesiásticas reagiram à rápida circulação de livros impressos entre os séculos XVI e XVIII?",
+      "respostaAberta": "Instituíram mecanismos de controle prévio e repressivo, como licenças/privilégios reais de impressão e catálogos oficiais de obras vetadas — entre eles o Index Librorum Prohibitorum da Igreja Católica —, o que paradoxalmente estimulou o mercado clandestino.",
+      "quiz": {
+        "alternativas": {
+          "A": "Aboliram qualquer fiscalização sobre a imprensa desde 1455.",
+          "B": "Distribuíram gratuitamente todos os livros de oposição política em praça pública.",
+          "C": "Restringiram o controle apenas a manuscritos chineses em seda.",
+          "D": "Adotaram censura prévia, privilégios reais de impressão e listas de livros proibidos (como o Index Librorum Prohibitorum), fomentando também edições clandestinas."
+        },
+        "gabarito": "D",
+        "eliminarNo5050": [
+          "A",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "A mesma imprensa que acelerou a Reforma e o Iluminismo despertou forte vigilância política e religiosa.",
+        "pistaArtigo": "Unidade II — Censura e controle da imprensa moderna."
+      },
+      "verso": {
+        "justificativaCorreta": "A proliferação de panfletos e livros levou monarquias e a Igreja (com a primeira edição romana do Index em 1559) a exigir licenças prévias e proibir títulos; por outro lado, gráficas fora das fronteiras (como na Holanda e na Suíça) abasteciam o comércio clandestino europeu.",
+        "errosDasDemais": {
+          "A": "A fiscalização cresceu justamente após a rápida expansão da imprensa.",
+          "B": "Obras de oposição eram apreendidas ou queimadas, não distribuídas pelos regimes absolutistas.",
+          "C": "A censura focava principalmente os impressos europeus em latim e línguas vernáculas."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia do Livro Moderno (Domínio Público)",
+          "localizacao": "Unidade II · Censura e Circulação",
+          "trechoOriginal": "Entre os séculos XVI e XVIII, privilégios reais, licenças prévias e o Index Librorum Prohibitorum buscaram controlar a circulação de ideias impressas, gerando paralelo comércio clandestino.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc2-021",
+      "codigo": "HLRC2-21",
+      "tema": "Componentes Técnicos do Sistema de Gutenberg",
+      "dificuldade": "dificil",
+      "enunciado": "Por que a inovação de Johannes Gutenberg é definida pela historiografia técnica como um 'sistema integrado' e não apenas a ideia isolada de letras soltas?",
+      "respostaAberta": "Porque combinou cinco elementos interdependentes: punção de aço, matriz de cobre, molde manual ajustável para fundição rápida em liga metálica (chumbo, estanho e antimônio), tinta oleosa aderente ao metal e adaptação da prensa de parafuso.",
+      "quiz": {
+        "alternativas": {
+          "A": "Porque articulou punção, matriz, molde manual ajustável com liga metálica durável (chumbo, estanho e antimônio), tinta à base de óleo e prensa de parafuso adaptada.",
+          "B": "Porque usava apenas tipos de madeira talhados à mão com tinta à base de água.",
+          "C": "Porque combinava fotografia química, eletricidade e papel de polpa de madeira.",
+          "D": "Porque dependia exclusivamente de copistas monásticos ditando para prensas hidráulicas."
+        },
+        "gabarito": "A",
+        "eliminarNo5050": [
+          "B",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "A tinta aquosa dos manuscritos escorria no metal; foi preciso inventar até a química da tinta e a geometria do molde.",
+        "pistaArtigo": "Unidade II — Engenharia tipográfica do século XV."
+      },
+      "verso": {
+        "justificativaCorreta": "O coração do sistema de Gutenberg era o molde manual ajustável, que permitia fundir centenas de tipos metálicos com altura idêntica e larguras proporcionais a cada letra, somado à tinta viscosa à base de óleo de linhaça e à pressão uniforme da prensa de parafuso.",
+        "errosDasDemais": {
+          "B": "Tipos de madeira desgastavam rápido e tinta aquosa não aderia bem ao metal.",
+          "C": "Fotografia, eletricidade e polpa de madeira são inovações do século XIX.",
+          "D": "Não havia prensas hidráulicas nem ditado monástico no processo tipográfico."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia Técnica da Imprensa (Domínio Público)",
+          "localizacao": "Unidade II · Sistema de Gutenberg",
+          "trechoOriginal": "O sucesso da imprensa de Gutenberg decorreu da integração entre molde manual de fundição, liga de chumbo-estanho-antimônio, tinta oleosa viscosa e prensa mecânica de parafuso.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc2-022",
+      "codigo": "HLRC2-22",
+      "tema": "Fixação Textual e Efeitos Cognitivos da Imprensa",
+      "dificuldade": "dificil",
+      "enunciado": "Além de baratear e multiplicar cópias, que impactos epistemológicos e científicos a imprensa produziu sobre os registros do conhecimento na Europa moderna?",
+      "respostaAberta": "Possibilitou a padronização de textos, mapas, tabelas e diagramas em centenas de exemplares idênticos, permitindo que cientistas em diferentes cidades comparassem os mesmos dados, acumulassem correções entre edições e ampliassem o diálogo crítico.",
+      "quiz": {
+        "alternativas": {
+          "A": "Eliminou instantaneamente todos os erros tipográficos e garantiu 100% de verdade científica em qualquer livro.",
+          "B": "Viabilizou a padronização e reprodução fiel de textos, tabelas e diagramas em larga escala, facilitando comparação crítica entre estudiosos e correção cumulativa em novas edições.",
+          "C": "Impediu o uso de línguas vernáculas e restringiu toda publicação ao grego antigo.",
+          "D": "Tornou desnecessárias as bibliotecas porque cada livro passou a durar apenas um dia."
+        },
+        "gabarito": "B",
+        "eliminarNo5050": [
+          "A",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Compare corrigir um erro num diagrama anatômico ou astronômico em cópias manuscritas isoladas versus corrigi-lo numa segunda edição impressa.",
+        "pistaArtigo": "Unidade II — Imprensa e revolução científica."
+      },
+      "verso": {
+        "justificativaCorreta": "A reprodutibilidade técnica permitiu referenciar páginas, tabelas astronômicas e pranchas anatômicas idênticas em toda a Europa; ao mesmo tempo, não suprimiu erros (que também se multiplicavam, exigindo erratas e revisão editorial).",
+        "errosDasDemais": {
+          "A": "A imprensa também multiplicava erros de revisão (daí o surgimento das folhas de errata) e divulgou tanto ciência quanto tratados supersticiosos.",
+          "C": "Pelo contrário, a imprensa impulsionou fortemente a padronização das línguas vernáculas nacionais.",
+          "D": "As bibliotecas cresceram vertiginosamente com o aumento da produção impressa."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Cultura Impressa (Domínio Público)",
+          "localizacao": "Unidade II · Imprensa e Ciência",
+          "trechoOriginal": "Ao permitir exemplares padronizados de textos, tabelas e diagramas em ampla circulação, a imprensa favoreceu a verificação coletiva, as erratas e o avanço cumulativo do saber científico.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc2-023",
+      "codigo": "HLRC2-23",
+      "tema": "Imprensa, Línguas Vernáculas e Reforma Protestante",
+      "dificuldade": "dificil",
+      "enunciado": "De que modo a imprensa do século XVI relacionou-se com a Reforma Protestante e com o fortalecimento das línguas vernáculas europeias?",
+      "respostaAberta": "A circulação rápida de panfletos ilustrados, traduções bíblicas em línguas vernáculas (como o alemão de Lutero) e folhetos baratos amplificou o debate religioso para além das elites latinas e acelerou a padronização ortográfica das línguas nacionais.",
+      "quiz": {
+        "alternativas": {
+          "A": "A imprensa atrasou a Reforma porque os impressores recusavam qualquer texto em alemão.",
+          "B": "Apenas livros de mil páginas em latim foram impressos durante o século XVI.",
+          "C": "Folhetos breves, gravuras e traduções bíblicas em línguas vernáculas multiplicaram rapidamente o alcance da Reforma e contribuíram para fixar normas escritas dos idiomas nacionais.",
+          "D": "A Reforma proibiu a leitura individual das Escrituras por leigos."
+        },
+        "gabarito": "C",
+        "eliminarNo5050": [
+          "A",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Pense no papel dos panfletos curtos (Flugschriften) e das traduções bíblicas impressas em alemão, francês e inglês.",
+        "pistaArtigo": "Unidade II — Reforma e cultura impressa."
+      },
+      "verso": {
+        "justificativaCorreta": "Impressores perceberam rapidamente o potencial comercial das línguas faladas pelo público leigo; a rápida tiragem de teses, panfletos curtos e Bíblias vernáculas fez da imprensa a primeira mídia de massa em controvérsias religiosas e políticas.",
+        "errosDasDemais": {
+          "A": "Os impressores alemães multiplicaram rapidamente os textos de Lutero em vernáculo.",
+          "B": "Panfletos curtos de poucas páginas e folhas volantes tiveram tiragens imensas no século XVI.",
+          "D": "A Reforma incentivou justamente a leitura direta das Escrituras em língua materna."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Cultura Impressa (Domínio Público)",
+          "localizacao": "Unidade II · Vernáculos e Reforma",
+          "trechoOriginal": "A imprensa potencializou a Reforma Protestante por meio de panfletos rápidos e traduções bíblicas em línguas vernáculas, contribuindo para a padronização das línguas nacionais europeias.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc2-024",
+      "codigo": "HLRC2-24",
+      "tema": "Bibliotheca Universalis de Conrad Gessner (1545)",
+      "dificuldade": "dificil",
+      "enunciado": "Por que a obra Bibliotheca Universalis (1545), do erudito suíço Conrad Gessner, é considerada um marco fundador da Bibliografia moderna após a invenção da imprensa?",
+      "respostaAberta": "Porque buscou catalogar sistematicamente todos os livros conhecidos (impressos e manuscritos) em latim, grego e hebraico — cerca de 12 mil obras de 3 mil autores — respondendo à primeira 'sobrecarga informacional' gerada pela imprensa.",
+      "quiz": {
+        "alternativas": {
+          "A": "Porque foi a primeira enciclopédia brasileira sobre botânica amazônica.",
+          "B": "Porque criou o formato de arquivo digital XML.",
+          "C": "Porque defendia a destruição de todos os livros impressos após 1500.",
+          "D": "Porque inaugurou a bibliografia universal impressa ao repertoriar sistematicamente milhares de autores e obras em latim, grego e hebraico frente à explosão de publicações."
+        },
+        "gabarito": "D",
+        "eliminarNo5050": [
+          "B",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Gessner é frequentemente chamado de 'pai da bibliografia'; seu trabalho respondia ao excesso de livros nas estantes europeias.",
+        "pistaArtigo": "Unidade II — Nascimento da Bibliografia moderna."
+      },
+      "verso": {
+        "justificativaCorreta": "Diante da abundância de livros produzidos no primeiro século da imprensa (a chamada 'sobrecarga de informação' renascentista), Gessner publicou a Bibliotheca Universalis (1545) e as Pandectae (1548, classificadas por assunto), marcos clássicos da Biblioteconomia.",
+        "errosDasDemais": {
+          "A": "Gessner era suíço (Zurique) e sua obra tinha escopo bibliográfico universal europeu.",
+          "B": "XML é uma linguagem digital da década de 1990.",
+          "C": "Pelo contrário, Gessner buscava preservar a memória de toda a produção intelectual."
+        },
+        "fonteArtigo": {
+          "referencia": "GESSNER, Conrad. Bibliotheca Universalis (1545 — Domínio Público)",
+          "localizacao": "Unidade II · Bibliografia Renascentista",
+          "trechoOriginal": "Em 1545, Conrad Gessner publicou a Bibliotheca Universalis, marco da bibliografia moderna que buscou repertoriar e classificar a crescente massa de livros impressos e manuscritos.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc2-025",
+      "codigo": "HLRC2-25",
+      "tema": "Gabriel Naudé e o Nascimento da Biblioteconomia Moderna (1627)",
+      "dificuldade": "dificil",
+      "enunciado": "Qual contribuição fundamental Gabriel Naudé apresentou em seu tratado Advis pour dresser une bibliothèque (1627)?",
+      "respostaAberta": "Defendeu a formação de bibliotecas abertas aos estudiosos com coleções universais e diversas (sem sectarismo), seleção criteriosa, classificação lógica acessível nas estantes e elaboração de catálogos por autor e por assunto.",
+      "quiz": {
+        "alternativas": {
+          "A": "Propôs princípios modernos de formação de acervos universais, acesso aberto a estudiosos, arranjo lógico das estantes e catálogos por autor e assunto.",
+          "B": "Propôs fechar todas as bibliotecas ao público e guardar livros apenas por tamanho e cor da capa.",
+          "C": "Inventou o sistema decimal de dez classes numéricas (000 a 999).",
+          "D": "Redigiu a primeira lei britânica de impostos para bibliotecas públicas."
+        },
+        "gabarito": "A",
+        "eliminarNo5050": [
+          "C",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Naudé organizou a célebre Biblioteca Mazarina em Paris e é visto como um dos pais da Biblioteconomia moderna.",
+        "pistaArtigo": "Unidade II — Tratados clássicos de Biblioteconomia."
+      },
+      "verso": {
+        "justificativaCorreta": "Publicado em 1627 (obra em domínio público), o tratado de Naudé rompeu com a visão da biblioteca principesca como simples gabinete de curiosidades ou luxo decorativo, afirmando o valor do uso público, da pluralidade de obras e da organização funcional.",
+        "errosDasDemais": {
+          "B": "Naudé criticou exatamente a biblioteca puramente ostentatória e inacessível.",
+          "C": "A classificação decimal de 000 a 999 foi criada por Melvil Dewey em 1876.",
+          "D": "O Public Libraries Act britânico é de 1850."
+        },
+        "fonteArtigo": {
+          "referencia": "NAUDÉ, Gabriel. Advis pour dresser une bibliothèque (1627 — Domínio Público)",
+          "localizacao": "Unidade II · Biblioteconomia Moderna",
+          "trechoOriginal": "Em 1627, Gabriel Naudé formulou diretrizes pioneiras para a biblioteca moderna: universalidade e pluralidade do acervo, organização funcional das estantes, catálogos sistemáticos e abertura aos estudiosos.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc2-026",
+      "codigo": "HLRC2-26",
+      "tema": "Gazeta do Rio de Janeiro vs. Correio Braziliense (1808)",
+      "dificuldade": "dificil",
+      "enunciado": "Qual era a diferença editorial entre o Correio Braziliense e a Gazeta do Rio de Janeiro, ambos lançados em 1808?",
+      "respostaAberta": "O Correio Braziliense era editado em Londres por Hipólito José da Costa (fora da censura da Corte, com perfil opinativo e crítico), enquanto a Gazeta do Rio de Janeiro era impressa na Impressão Régia sob censura oficial e tom governamental.",
+      "quiz": {
+        "alternativas": {
+          "A": "Ambos eram impressos clandestinamente em Minas Gerais sem qualquer diferença editorial.",
+          "B": "O Correio Braziliense era editado em Londres por Hipólito José da Costa com linha crítica independente, enquanto a Gazeta do Rio de Janeiro era o periódico oficial impresso na Impressão Régia sob censura.",
+          "C": "A Gazeta do Rio de Janeiro era publicada em inglês na França e o Correio Braziliense era um catálogo da Biblioteca Nacional.",
+          "D": "Nenhum dos dois existiu em 1808; ambos surgiram após a Independência em 1822."
+        },
+        "gabarito": "B",
+        "eliminarNo5050": [
+          "A",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Um nasceu no exílio em Londres em junho de 1808; o outro saiu dos prelos oficiais do Rio em setembro do mesmo ano.",
+        "pistaArtigo": "Unidade II — Primórdios do jornalismo brasileiro."
+      },
+      "verso": {
+        "justificativaCorreta": "A comparação entre os dois periódicos inaugura a história da imprensa brasileira: a Gazeta (10 set. 1808) foi o primeiro jornal impresso em solo brasileiro, sob crivo oficial; o Correio Braziliense (1º jun. 1808) circulava mensalmente vindo de Londres, fomentando o debate político e ilustrado.",
+        "errosDasDemais": {
+          "A": "A Gazeta era oficial no Rio de Janeiro e o Correio era impresso em Londres.",
+          "C": "Inverte completamente idiomas, locais e naturezas dos periódicos.",
+          "D": "Ambos iniciaram sua publicação em 1808."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Imprensa no Brasil (Domínio Público)",
+          "localizacao": "Unidade II · Imprensa Brasileira de 1808",
+          "trechoOriginal": "Em 1808 surgiram dois marcos distintos: o Correio Braziliense (impresso em Londres por Hipólito José da Costa, independente e crítico) e a Gazeta do Rio de Janeiro (impresso na Impressão Régia sob censura oficial).",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc2-027",
+      "codigo": "HLRC2-27",
+      "tema": "Leitura Popular: Biblioteca Azul e Literatura de Cordel",
+      "dificuldade": "dificil",
+      "enunciado": "Na Europa moderna (especialmente na França dos séculos XVII–XIX), o que caracterizava a chamada 'Bibliothèque Bleue' (Biblioteca Azul) e qual sua relação com práticas de leitura populares?",
+      "respostaAberta": "Eram livretos baratos, encapados em papel azul grosseiro e vendidos por mascateadores ambulantes (colporteurs), com textos adaptados, encurtados e divididos em capítulos breves — voltados a leitores populares e leituras coletivas em voz alta.",
+      "quiz": {
+        "alternativas": {
+          "A": "Era uma coleção de manuscritos reais revestidos de safiras reservada exclusivamente ao rei da França.",
+          "B": "Eram livros eletrônicos distribuídos por telégrafo.",
+          "C": "Eram edições baratas em papel azulado vendidas por mascates, com textos adaptados em blocos curtos para alcançar camadas populares e favorecer leituras coletivas.",
+          "D": "Era o nome oficial do catálogo de livros proibidos pelo Vaticano."
+        },
+        "gabarito": "C",
+        "eliminarNo5050": [
+          "A",
+          "B"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "A própria materialidade barata e a divisão em trechos curtos mostram como os editores adaptavam os textos a novos públicos leitores.",
+        "pistaArtigo": "Unidade II — Circulação popular de impressos."
+      },
+      "verso": {
+        "justificativaCorreta": "A Bibliothèque Bleue (especialmente produzida em Troyes) ilustra a 'apropriação' cultural na história da leitura: obras eruditas, almanaques e romances de cavalaria eram reformatados em livretos econômicos que circulavam em zonas urbanas e rurais — fenômeno aparentado aos folhetos de cordel ibéricos e nordestinos.",
+        "errosDasDemais": {
+          "A": "O azul vinha de papel barato de embalagem, não de joias reais.",
+          "B": "Livros eletrônicos são contemporâneos.",
+          "D": "O catálogo vaticano era o Index Librorum Prohibitorum."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Leitura Popular (Domínio Público)",
+          "localizacao": "Unidade II · Impressos Populares",
+          "trechoOriginal": "A Bibliothèque Bleue francesa consistia em livretos baratos de capa azulada vendidos por mascates, com textos condensados e segmentados para novos leitores e leituras coletivas.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc2-028",
+      "codigo": "HLRC2-28",
+      "tema": "Sobrevivência do Manuscrito após Gutenberg",
+      "dificuldade": "dificil",
+      "enunciado": "É historicamente correto afirmar que a invenção da imprensa no século XV eliminou imediatamente a circulação de textos manuscritos na Europa moderna?",
+      "respostaAberta": "Não: a cultura manuscrita conviveu com a impressa por séculos, sendo amplamente utilizada para textos políticos ou satíricos que escapavam da censura, correspondências científicas, poesia de circulação restrita, cadernos de notas e documentos jurídicos.",
+      "quiz": {
+        "alternativas": {
+          "A": "Sim: a partir de 1456 tornou-se crime copiar qualquer texto à mão.",
+          "B": "Sim: em menos de dez anos nenhum europeu escrevia mais cartas ou cadernos manuscritos.",
+          "C": "Sim: todas as universidades destruíram seus manuscritos em 1500.",
+          "D": "Não: a circulação manuscrita coexistiu com a imprensa por séculos em textos clandestinos contra a censura, redes epistolares eruditas, poesia de círculo fechado e cadernos de estudo."
+        },
+        "gabarito": "D",
+        "eliminarNo5050": [
+          "A",
+          "B"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Na história das mídias, um novo suporte raramente extingue o anterior de imediato; eles se reacomodam e assumem funções complementares.",
+        "pistaArtigo": "Unidade II — Coexistência manuscrito–impresso."
+      },
+      "verso": {
+        "justificativaCorreta": "A historiografia do livro demonstra que manuscrito e impresso coexistiram intensamente nos séculos XVI–XVIII: gazetas manuscritas (avvisi), panfletos proibidos, cadernos de lugares-comuns e cartas científicas continuavam vitais.",
+        "errosDasDemais": {
+          "A": "Não existiu proibição geral de cópia manuscrita após 1456.",
+          "B": "Cartas, diários, atas e cadernos continuaram majoritariamente manuscritos por séculos.",
+          "C": "As bibliotecas universitárias preservaram cuidadosamente seus manuscritos."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Cultura Escrita (Domínio Público)",
+          "localizacao": "Unidade II · Manuscrito na Era Impressa",
+          "trechoOriginal": "A imprensa não suprimiu o manuscrito: ambos coexistiram por séculos, mantendo o manuscrito papel estratégico em textos que driblavam a censura, correspondências científicas e cadernos pessoais.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc2-029",
+      "codigo": "HLRC2-29",
+      "tema": "Direito Autoral Moderno: Estatuto da Rainha Ana (1710)",
+      "dificuldade": "dificil",
+      "enunciado": "Por que o Estatuto da Rainha Ana (Statute of Anne, Inglaterra, 1710) é considerado um marco na história dos registros do conhecimento e da propriedade intelectual?",
+      "respostaAberta": "Porque deslocou pela primeira vez a titularidade legal da cópia do monopólio perpétuo das corporações de livreiros para um direito temporário reconhecido ao autor da obra, visando incentivar o aprendizado e criar posteriormente o domínio público.",
+      "quiz": {
+        "alternativas": {
+          "A": "Porque reconheceu pela primeira vez um direito temporário de cópia atribuído ao autor (rompendo o monopólio perpétuo dos livreiros) e instituiu a entrada posterior das obras em domínio público.",
+          "B": "Porque determinou que todos os livros pertencessem eternamente ao rei sem qualquer direito aos autores.",
+          "C": "Porque aboliu o uso de papel na Inglaterra.",
+          "D": "Porque criou o primeiro formato de livro digital aberto (EPUB)."
+        },
+        "gabarito": "A",
+        "eliminarNo5050": [
+          "C",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Antes de 1710, os 'privilégios' protegiam o impressor/livreiro e serviam à censura; o Estatuto de 1710 inaugurou o conceito moderno de copyright temporário.",
+        "pistaArtigo": "Unidade II — Origem do direito autoral e do domínio público."
+      },
+      "verso": {
+        "justificativaCorreta": "Ao fixar prazos limitados de exclusividade (14 anos, renováveis por mais 14 se o autor estivesse vivo), o Estatuto da Rainha Ana buscou equilibrar o estímulo à criação intelectual com o interesse público de circulação livre do conhecimento após o prazo legal.",
+        "errosDasDemais": {
+          "B": "Ele justamente retirou o monopólio perpétuo corporativo e reconheceu o autor.",
+          "C": "Não proibiu o papel; regulou o comércio de livros impressos.",
+          "D": "EPUB é um padrão digital do século XXI."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia do Livro e do Direito Autoral (Domínio Público)",
+          "localizacao": "Unidade II · Estatuto da Rainha Ana",
+          "trechoOriginal": "O Estatuto da Rainha Ana (1710) inaugurou a proteção temporária de cópia centrada no autor e consolidou a noção de domínio público após o término do prazo legal.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc2-030",
+      "codigo": "HLRC2-30",
+      "tema": "Philobiblon de Ricardo de Bury (1345)",
+      "dificuldade": "dificil",
+      "enunciado": "O que representa o tratado Philobiblon (1345), escrito pelo bispo e bibliófilo inglês Ricardo de Bury, na história da preservação e do uso de livros na Baixa Idade Média?",
+      "respostaAberta": "Um dos primeiros tratados sistemáticos dedicados ao amor aos livros, à formação de coleções, às regras de empréstimo e à conservação física dos manuscritos (criticando o manuseio descuidado por leitores desatentos).",
+      "quiz": {
+        "alternativas": {
+          "A": "Um manual de engenharia para fabricar prensas metálicas em 1345.",
+          "B": "Um tratado medieval pioneiro dedicado à valorização dos livros, à gestão de bibliotecas, ao empréstimo regulado e à conservação cuidadosa dos manuscritos.",
+          "C": "A primeira tradução da Pedra de Roseta para o inglês.",
+          "D": "Um código penal contra bibliotecas universitárias."
+        },
+        "gabarito": "B",
+        "eliminarNo5050": [
+          "A",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Do grego 'philos' (amigo) + 'biblion' (livro); escrito um século antes de Gutenberg.",
+        "pistaArtigo": "Unidade II — Conservação e bibliofilia medieval."
+      },
+      "verso": {
+        "justificativaCorreta": "O Philobiblon (obra em domínio público) descreve detalhadamente a aquisição de manuscritos, a abertura do acervo a estudiosos e cuidados concretos de conservação — como mãos limpas, não dobrar cantos de páginas e não apoiar braços sujos sobre o pergaminho.",
+        "errosDasDemais": {
+          "A": "A imprensa europeia de tipos móveis metálicos surgiu apenas um século depois.",
+          "C": "A Pedra de Roseta foi descoberta em 1799 e decifrada em 1822.",
+          "D": "Ricardo de Bury defendia entusiasticamente os livros e os estudantes universitários."
+        },
+        "fonteArtigo": {
+          "referencia": "BURY, Ricardo de. Philobiblon (1345 — Domínio Público)",
+          "localizacao": "Unidade II · Conservação Medieval",
+          "trechoOriginal": "Redigido em 1345 por Ricardo de Bury, o Philobiblon reúne diretrizes pioneiras sobre formação de bibliotecas, empréstimo controlado e cuidados físicos na conservação de manuscritos.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    }
+  ]
+}

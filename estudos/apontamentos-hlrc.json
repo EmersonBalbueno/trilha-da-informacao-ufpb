@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "1.0.0",
+  "atualizadoEm": "2026-12-19",
+  "notas": [
+    {
+      "id": "hlrc-ficha-01",
+      "tipo": "resumo",
+      "disciplina": "História da Leitura e dos Registros do Conhecimento",
+      "titulo": "Unidade I — Quadro Comparativo de Suportes Antigos (Argila, Papiro, Pergaminho)",
+      "citacao": "",
+      "referencia": "Síntese autoral em domínio público (Unidade I)",
+      "pagina": "Quadro-Síntese 1",
+      "conteudo": "• ARGILA (Mesopotâmia, IV milênio a.C.): escrita cuneiforme com estilete de junco; pesada, mas altamente durável (milênios). Ex.: Ebla e Nínive (Assurbanipal).\n• PAPIRO (Egito Antigo e Mediterrâneo): tiras cruzadas da planta Cyperus papyrus coladas em rolo (volumen); leve, mas frágil à umidade e às dobras; dependia da exportação egípcia.\n• PERGAMINHO (aperfeiçoado em Pérgamo): pele animal limpa, esticada e raspada; produção local possível na Europa, muito resistente a dobras (ideal para o códice) e reutilizável via palimpsesto.\n• SUPORTES EFÊMEROS: tabuletas de cera (tabulae ceratae) reutilizáveis para escola/rascunho e óstracos (cacos de cerâmica) para notas e recibos.",
+      "tags": [
+        "Unidade I",
+        "suportes",
+        "quadro-comparativo"
+      ]
+    },
+    {
+      "id": "hlrc-ficha-02",
+      "tipo": "fichamento",
+      "disciplina": "História da Leitura e dos Registros do Conhecimento",
+      "titulo": "Unidade I — Do Volumen ao Códice e o Nascimento da Leitura Silenciosa",
+      "citacao": "No Livro VI das Confissões, Santo Agostinho descreve sua admiração ao observar Santo Ambrósio lendo sem mover os lábios nem emitir voz — indício de que a leitura em voz alta ainda era o padrão na Antiguidade Tardia.",
+      "referencia": "AGOSTINHO DE HIPONA. Confissões, Livro VI, cap. 3 (c. 397–400 d.C. — Domínio Público)",
+      "pagina": "Unidade I · Práticas de Leitura",
+      "conteudo": "Vantagens do códice (sécs. I–IV d.C.) sobre o volumen:\n1) Escrita em frente e verso (maior densidade textual por volume);\n2) Acesso não linear (abrir diretamente em passagens/artigos — decisivo para comunidades cristãs e juristas romanos);\n3) Melhor portabilidade e proteção física por capas;\n4) Libera uma mão do leitor para tomar notas.\nObs.: A leitura silenciosa só se generalizou séculos depois, quando escribas insulares (sécs. VII–VIII) abandonaram a scriptio continua e passaram a separar palavras com espaços.",
+      "tags": [
+        "Unidade I",
+        "codice",
+        "leitura-silenciosa"
+      ]
+    },
+    {
+      "id": "hlrc-ficha-03",
+      "tipo": "resumo",
+      "disciplina": "História da Leitura e dos Registros do Conhecimento",
+      "titulo": "Unidade II — Cultura Escrita Medieval: Mosteiros, Universidades e Mundo Islâmico",
+      "citacao": "",
+      "referencia": "Síntese autoral em domínio público (Unidade II)",
+      "pagina": "Quadro-Síntese 2",
+      "conteudo": "• ALTA IDADE MÉDIA (Mosteiros): scriptoria beneditinos preservam clássicos e textos patrísticos; minúscula carolíngia (sécs. VIII–IX) padroniza legibilidade; iluminuras e rubricas funcionam como sinalização visual; palimpsestos reaproveitam pergaminho caro.\n• BAIXA IDADE MÉDIA (Universidades, sécs. XII–XIII): deslocamento para oficinas urbanas laicas; sistema da pecia (cadernos avulsos alugados por estacionários para cópia paralela); leitura escolástica analítica com glosas, sumários e índices alfabéticos.\n• MUNDO ISLÂMICO: adoção precoce do papel (Samarcanda → Bagdá → Córdoba), Casa da Sabedoria e tradução/preservação de obras gregas, persas e indianas retransmitidas à Europa.",
+      "tags": [
+        "Unidade II",
+        "idade-media",
+        "pecia",
+        "scriptorium"
+      ]
+    },
+    {
+      "id": "hlrc-ficha-04",
+      "tipo": "resumo",
+      "disciplina": "História da Leitura e dos Registros do Conhecimento",
+      "titulo": "Unidade II — Linha do Tempo: Papel, Imprensa de Gutenberg e Imprensa no Brasil",
+      "citacao": "",
+      "referencia": "Síntese autoral em domínio público (Unidade II)",
+      "pagina": "Linha do Tempo",
+      "conteudo": "• c. 105 d.C. — Papel sistematizado na China (Cai Lun).\n• 868 d.C. — Sutra do Diamante (xilogravura na China).\n• c. 1040 — Tipos móveis de argila por Bi Sheng (China); 1377 — Jikji em tipos metálicos móveis (Coreia).\n• Séc. XIII — Papel em Fabriano (Itália): colagem animal e marca-d'água.\n• c. 1450–1455 — Gutenberg (Mainz): molde manual + liga metálica + tinta oleosa + prensa de parafuso (Bíblia de 42 linhas).\n• Até 1500 — Incunábulos. 1501 — Aldo Manúcio (livro portátil in-octavo e tipo itálico).\n• 1545 — Conrad Gessner (Bibliotheca Universalis); 1627 — Gabriel Naudé (Advis pour dresser une bibliothèque); 1710 — Estatuto da Rainha Ana.\n• 1751–1772 — Encyclopédie (Diderot & d'Alembert); avanço da leitura extensiva.\n• 1808 — Impressão Régia no Rio de Janeiro, Gazeta do Rio de Janeiro e Correio Braziliense (Londres).\n• 29 out. 1810 — Fundação oficial da Real Biblioteca (Biblioteca Nacional do Brasil).",
+      "tags": [
+        "Unidade II",
+        "linha-do-tempo",
+        "gutenberg",
+        "brasil"
+      ]
+    },
+    {
+      "id": "hlrc-ficha-05",
+      "tipo": "resumo",
+      "disciplina": "História da Leitura e dos Registros do Conhecimento",
+      "titulo": "Unidade III — Industrialização, Organização Moderna e Documentação",
+      "citacao": "",
+      "referencia": "DEWEY (1876) · CUTTER (1876) · OTLET (1934) — Domínio Público",
+      "pagina": "Quadro-Síntese 3",
+      "conteudo": "• INDUSTRIALIZAÇÃO (Séc. XIX): prensa cilíndrica a vapor de Koenig (1814), papel contínuo de polpa de madeira (barato, mas ácido/frágil), estereotipia + rotativa e Linotipo de Mergenthaler (1886). Explosão dos jornais populares e romances-folhetins.\n• BIBLIOTECAS PÚBLICAS: Public Libraries Act (Reino Unido, 1850) — gratuidade e financiamento público local.\n• ORGANIZAÇÃO DO CONHECIMENTO: Melvil Dewey (CDD, 1876 — localização relativa 000–999); Charles Ammi Cutter (Rules for a Dictionary Catalog, 1876 — encontrar, reunir, escolher); S. R. Ranganathan (Cinco Leis, 1931; Colon Classification facetada PMEST, 1933).\n• DOCUMENTAÇÃO: Paul Otlet e Henri La Fontaine (IIB 1895, RBU, CDU, Mundaneum, Traité de Documentation 1934) — qualquer suporte que registra informação é documento.",
+      "tags": [
+        "Unidade III",
+        "documentacao",
+        "otlet",
+        "dewey"
+      ]
+    },
+    {
+      "id": "hlrc-ficha-06",
+      "tipo": "fichamento",
+      "disciplina": "História da Leitura e dos Registros do Conhecimento",
+      "titulo": "Unidade III — Era Digital, Preservação de Longo Prazo e Domínio Público (Lei nº 9.610/1998)",
+      "citacao": "Na Lei nº 9.610/1998, direitos patrimoniais duram 70 anos a partir de 1º de janeiro do ano seguinte ao falecimento do autor (art. 41); ideias, fatos históricos e sistemas não são objeto de proteção autoral (art. 8º).",
+      "referencia": "BRASIL. Lei nº 9.610/1998 · Marcos Digitais (1945–2002)",
+      "pagina": "Quadro-Síntese 4",
+      "conteudo": "• MARCOS DIGITAIS: Memex de Vannevar Bush (1945) → Formato MARC (Henriette Avram, anos 1960) → Hipertexto (Ted Nelson, 1965) → Projeto Gutenberg (Michael Hart, 1971) → World Wide Web (Tim Berners-Lee, 1989–1991) → Movimento do Acesso Aberto (Budapeste, 2002: Via Verde e Via Dourada).\n• PRESERVAÇÃO DIGITAL: paradoxo da durabilidade (registros digitais são mais frágeis que argila ou papel de trapo por dependerem de hardware/software); distinção entre nato-digital e digitalizado; estratégias de migração e emulação; pacotes OAIS (SIP, AIP, DIP); preferência por formatos abertos (UTF-8, XML, EPUB, PDF/A).",
+      "tags": [
+        "Unidade III",
+        "preservacao-digital",
+        "acesso-aberto",
+        "dominio-publico"
+      ]
+    }
+  ]
+}

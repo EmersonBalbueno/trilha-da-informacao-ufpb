@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60" fill="none">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF0B8"/>
+      <stop offset="45%" stop-color="#DCA636"/>
+      <stop offset="100%" stop-color="#9A6914"/>
+    </linearGradient>
+    <linearGradient id="s" x1="0" y1="0" x2="60" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2F7FC"/>
+      <stop offset="50%" stop-color="#9BB0C4"/>
+      <stop offset="100%" stop-color="#5B6E82"/>
+    </linearGradient>
+    <linearGradient id="t" x1="0" y1="0" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E7936E"/>
+      <stop offset="100%" stop-color="#A64622"/>
+    </linearGradient>
+  </defs>
+  <!-- Chassi chanfrado em grafite preto metálico -->
+  <path d="M3 54V15L15 3H54" stroke="#1E252F" stroke-width="3.6" stroke-linecap="square"/>
+  <!-- Filete prateado metálico sobre o chanfro -->
+  <path d="M5 50V16.5L16.5 5H50" stroke="url(#s)" stroke-width="1.6" stroke-linecap="square"/>
+  <!-- Circuito interno em terracota metálica -->
+  <path d="M11 40V20L20 11H40" stroke="url(#t)" stroke-width="1.7" stroke-linecap="square"/>
+  <!-- Segmentos de precisão em ouro metálico -->
+  <path d="M16 28V20L20 16H28" stroke="url(#g)" stroke-width="1.8" stroke-linecap="square"/>
+  <polygon points="15,3 20,8 15,13 10,8" fill="#1E252F" stroke="url(#g)" stroke-width="1.6"/>
+  <polygon points="15,6 17,8 15,10 13,8" fill="url(#g)"/>
+  <rect x="44" y="2" width="8" height="3" rx="1" fill="url(#g)"/>
+  <rect x="2" y="44" width="3" height="8" rx="1" fill="url(#g)"/>
+</svg>

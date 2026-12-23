@@ -1,0 +1,96 @@
+{
+  "schemaVersion": "1.0.0",
+  "atualizadoEm": "2026-12-19",
+  "baralhos": [
+    {
+      "id": "hlrc-u1-antiguidade",
+      "arquivo": "./estudos/baralho-hlrc-u1-antiguidade.json",
+      "titulo": "História da Leitura e dos Registros — Unidade I: Oralidade, Escritas e Antiguidade",
+      "disciplina": "História da Leitura e dos Registros do Conhecimento",
+      "periodo": "Graduação · Biblioteconomia",
+      "prova": "Unidade I",
+      "tags": [
+        "história da leitura",
+        "escrita antiga",
+        "suportes",
+        "cuneiforme",
+        "papiro",
+        "pergaminho",
+        "códice",
+        "alexandria"
+      ],
+      "totalCartas": 30,
+      "atualizadoEm": "2026-12-19"
+    },
+    {
+      "id": "hlrc-u2-media-imprensa",
+      "arquivo": "./estudos/baralho-hlrc-u2-media-imprensa.json",
+      "titulo": "História da Leitura e dos Registros — Unidade II: Idade Média, Imprensa e Livro Moderno",
+      "disciplina": "História da Leitura e dos Registros do Conhecimento",
+      "periodo": "Graduação · Biblioteconomia",
+      "prova": "Unidade II",
+      "tags": [
+        "idade média",
+        "scriptorium",
+        "papel",
+        "gutenberg",
+        "incunábulos",
+        "leitura extensiva",
+        "impressão régia",
+        "biblioteca nacional"
+      ],
+      "totalCartas": 30,
+      "atualizadoEm": "2026-12-19"
+    },
+    {
+      "id": "hlrc-u3-modernidade-digital",
+      "arquivo": "./estudos/baralho-hlrc-u3-modernidade-digital.json",
+      "titulo": "História da Leitura e dos Registros — Unidade III: Industrialização, Documentação e Era Digital",
+      "disciplina": "História da Leitura e dos Registros do Conhecimento",
+      "periodo": "Graduação · Biblioteconomia",
+      "prova": "Unidade III",
+      "tags": [
+        "industrialização",
+        "paul otlet",
+        "documentação",
+        "cdd",
+        "hipertexto",
+        "web",
+        "preservação digital",
+        "domínio público"
+      ],
+      "totalCartas": 30,
+      "atualizadoEm": "2026-12-19"
+    },
+    {
+      "id": "cartas-brancas-biblio-memoria-v1",
+      "arquivo": "./estudos/baralho-cartas-brancas-biblio-memoria.json",
+      "titulo": "Cartas Brancas — Curiosidades da Biblioteconomia & Técnicas de Memorização",
+      "disciplina": "Curiosidades & Memorização",
+      "periodo": "Livre",
+      "prova": "Apoio ao Estudo",
+      "tags": [
+        "cartas-brancas",
+        "curiosidades",
+        "memorizacao",
+        "biblioteconomia"
+      ],
+      "totalCartas": 16,
+      "atualizadoEm": "2026-12-16"
+    },
+    {
+      "id": "exemplo-modelo-v1",
+      "arquivo": "./estudos/exemplo-modelo.json",
+      "titulo": "Baralho Modelo — Demonstração da Estrutura JSON",
+      "disciplina": "Modelo Estrutural",
+      "periodo": "2026.2",
+      "prova": "P1",
+      "tags": [
+        "modelo",
+        "teste-pwa"
+      ],
+      "totalCartas": 3,
+      "atualizadoEm": "2026-12-16"
+    }
+  ]
+}

@@ -1,0 +1,532 @@
+{
+  "schemaVersion": "1.0.0",
+  "atualizadoEm": "2026-12-19",
+  "cruzadas": [
+    {
+      "id": "cw-hlrc-u1-antiguidade",
+      "titulo": "História da Leitura (Unidade I) — Antiguidade, Escritas e Suportes",
+      "disciplina": "História da Leitura e dos Registros do Conhecimento",
+      "nivel": "Unidade I · 15 termos",
+      "baralhoId": "hlrc-u1-antiguidade",
+      "descricao": "Da oralidade e da escrita cuneiforme em argila ao papiro, pergaminho, códice e Biblioteca de Alexandria.",
+      "termos": [
+        {
+          "palavra": "CUNEIFORME",
+          "exibicao": "CUNEIFORME",
+          "dica": "Escrita mesopotâmica em forma de cunha gravada em argila úmida.",
+          "fonte": "Unidade I · Mesopotâmia",
+          "localizacao": "IV milênio a.C."
+        },
+        {
+          "palavra": "HIEROGLIFO",
+          "exibicao": "HIERÓGLIFO",
+          "dica": "Signo da escrita monumental e sagrada do Egito Antigo, decifrada em 1822.",
+          "fonte": "Unidade I · Egito Antigo",
+          "localizacao": "Pedra de Roseta"
+        },
+        {
+          "palavra": "PERGAMINHO",
+          "exibicao": "PERGAMINHO",
+          "dica": "Suporte de pele animal tratada e raspada, aperfeiçoado em Pérgamo.",
+          "fonte": "Unidade I · Suportes",
+          "localizacao": "Pérgamo"
+        },
+        {
+          "palavra": "ALEXANDRIA",
+          "exibicao": "ALEXANDRIA",
+          "dica": "Cidade egípcia que abrigou a célebre biblioteca helenística dos Ptolomeus.",
+          "fonte": "Unidade I · Bibliotecas",
+          "localizacao": "Séc. III a.C."
+        },
+        {
+          "palavra": "ORALIDADE",
+          "exibicao": "ORALIDADE",
+          "dica": "Forma de transmissão do saber baseada na fala, ritmo e memória antes da escrita.",
+          "fonte": "Unidade I · Sociedades Ágrafas",
+          "localizacao": "Memória Social"
+        },
+        {
+          "palavra": "FILOLOGIA",
+          "exibicao": "FILOLOGIA",
+          "dica": "Estudo e crítica textual desenvolvidos em Alexandria para depurar manuscritos.",
+          "fonte": "Unidade I · Crítica Textual",
+          "localizacao": "Museu de Alexandria"
+        },
+        {
+          "palavra": "DEMOTICA",
+          "exibicao": "DEMÓTICA",
+          "dica": "Modalidade cursiva tardia da escrita egípcia usada em documentos cotidianos e na Pedra de Roseta.",
+          "fonte": "Unidade I · Escrita Egípcia",
+          "localizacao": "Egito Antigo"
+        },
+        {
+          "palavra": "VOLUMEN",
+          "exibicao": "VOLUMEN",
+          "dica": "Livro em formato de rolo contínuo, típico da Antiguidade greco-romana.",
+          "fonte": "Unidade I · Suportes",
+          "localizacao": "Rolo de Papiro"
+        },
+        {
+          "palavra": "PINAKES",
+          "exibicao": "PINAKES",
+          "dica": "Catálogo sistemático elaborado por Calímaco na Biblioteca de Alexandria.",
+          "fonte": "Unidade I · Catalogação Antiga",
+          "localizacao": "Calímaco"
+        },
+        {
+          "palavra": "ESCRIBA",
+          "exibicao": "ESCRIBA",
+          "dica": "Profissional letrado encarregado da escrita e cópia de registros na Antiguidade.",
+          "fonte": "Unidade I · Ofício Escrito",
+          "localizacao": "Oriente Antigo"
+        },
+        {
+          "palavra": "PAPIRO",
+          "exibicao": "PAPIRO",
+          "dica": "Suporte vegetal fabricado com tiras cruzadas da planta aquática do rio Nilo.",
+          "fonte": "Unidade I · Egito Antigo",
+          "localizacao": "Cyperus papyrus"
+        },
+        {
+          "palavra": "ARGILA",
+          "exibicao": "ARGILA",
+          "dica": "Suporte mineral moldado em tabuinhas na Suméria, Ebla e Nínive.",
+          "fonte": "Unidade I · Mesopotâmia",
+          "localizacao": "Tabuinhas"
+        },
+        {
+          "palavra": "CODICE",
+          "exibicao": "CÓDICE",
+          "dica": "Formato de cadernos dobrados e costurados que superou o rolo nos sécs. I–IV d.C.",
+          "fonte": "Unidade I · Revolução do Codex",
+          "localizacao": "Sécs. I–IV d.C."
+        },
+        {
+          "palavra": "FEDRO",
+          "exibicao": "FEDRO",
+          "dica": "Diálogo em que Platão discute a escrita como phármakon (remédio e veneno).",
+          "fonte": "Unidade I · Platão",
+          "localizacao": "Séc. IV a.C."
+        },
+        {
+          "palavra": "EBLA",
+          "exibicao": "EBLA",
+          "dica": "Cidade antiga na Síria cujo palácio preservou arquivos cuneiformes e listas bilíngues.",
+          "fonte": "Unidade I · Arquivos Antigos",
+          "localizacao": "III milênio a.C."
+        }
+      ]
+    },
+    {
+      "id": "cw-hlrc-u2-media-imprensa",
+      "titulo": "História da Leitura (Unidade II) — Idade Média, Imprensa e Brasil",
+      "disciplina": "História da Leitura e dos Registros do Conhecimento",
+      "nivel": "Unidade II · 15 termos",
+      "baralhoId": "hlrc-u2-media-imprensa",
+      "descricao": "Dos scriptoria monásticos e universidades medievais à imprensa de Gutenberg, Iluminismo e Impressão Régia.",
+      "termos": [
+        {
+          "palavra": "PALIMPSESTO",
+          "exibicao": "PALIMPSESTO",
+          "dica": "Pergaminho raspado ou lavado para receber um novo texto por cima do anterior.",
+          "fonte": "Unidade II · Codicologia",
+          "localizacao": "Idade Média"
+        },
+        {
+          "palavra": "SCRIPTORIUM",
+          "exibicao": "SCRIPTORIUM",
+          "dica": "Oficina monástica medieval dedicada à cópia e preservação de manuscritos.",
+          "fonte": "Unidade II · Mosteiros",
+          "localizacao": "Alta Idade Média"
+        },
+        {
+          "palavra": "INCUNABULO",
+          "exibicao": "INCUNÁBULO",
+          "dica": "Livro impresso com tipos móveis nos primórdios da imprensa europeia (até 1500).",
+          "fonte": "Unidade II · Tipografia",
+          "localizacao": "Séc. XV"
+        },
+        {
+          "palavra": "GUTENBERG",
+          "exibicao": "GUTENBERG",
+          "dica": "Inventor alemão que consolidou em Mainz o sistema de tipos móveis metálicos.",
+          "fonte": "Unidade II · Imprensa",
+          "localizacao": "Mainz, c. 1455"
+        },
+        {
+          "palavra": "EXTENSIVA",
+          "exibicao": "EXTENSIVA",
+          "dica": "Prática de leitura variada e rápida de muitos títulos e periódicos no século XVIII.",
+          "fonte": "Unidade II · Revolução da Leitura",
+          "localizacao": "Séc. XVIII"
+        },
+        {
+          "palavra": "FILIGRANA",
+          "exibicao": "FILIGRANA",
+          "dica": "Marca-d'água criada em moinhos papeleiros como Fabriano para identificar a origem do papel.",
+          "fonte": "Unidade II · Papel Europeu",
+          "localizacao": "Séc. XIII"
+        },
+        {
+          "palavra": "FABRIANO",
+          "exibicao": "FABRIANO",
+          "dica": "Centro papeleiro italiano famoso pela colagem gelatinosa e pela marca-d'água.",
+          "fonte": "Unidade II · Rota do Papel",
+          "localizacao": "Séc. XIII"
+        },
+        {
+          "palavra": "RUBRICA",
+          "exibicao": "RUBRICA",
+          "dica": "Título ou inicial em tinta vermelha usada para guiar a leitura nos manuscritos.",
+          "fonte": "Unidade II · Organização da Página",
+          "localizacao": "Idade Média"
+        },
+        {
+          "palavra": "MANUCIO",
+          "exibicao": "MANÚCIO",
+          "dica": "Aldo _____, impressor veneziano que difundiu o livro portátil e o tipo itálico.",
+          "fonte": "Unidade II · Renascimento",
+          "localizacao": "Veneza, 1501"
+        },
+        {
+          "palavra": "ITALICO",
+          "exibicao": "ITÁLICO",
+          "dica": "Tipo inclinado e compacto criado para economizar espaço nas edições de bolso venezianas.",
+          "fonte": "Unidade II · Tipografia",
+          "localizacao": "Oficina Aldina"
+        },
+        {
+          "palavra": "GAZETA",
+          "exibicao": "GAZETA",
+          "dica": "_____ do Rio de Janeiro, primeiro jornal impresso no Brasil em 1808.",
+          "fonte": "Unidade II · Imprensa no Brasil",
+          "localizacao": "1808"
+        },
+        {
+          "palavra": "MAINZ",
+          "exibicao": "MAINZ",
+          "dica": "Cidade alemã (Mogúncia) onde Gutenberg desenvolveu a imprensa tipográfica.",
+          "fonte": "Unidade II · Gutenberg",
+          "localizacao": "c. 1450–1455"
+        },
+        {
+          "palavra": "PAPEL",
+          "exibicao": "PAPEL",
+          "dica": "Suporte de fibras vegetais maceradas associado a Cai Lun na China (c. 105 d.C.).",
+          "fonte": "Unidade II · Suportes",
+          "localizacao": "China → Europa"
+        },
+        {
+          "palavra": "PECIA",
+          "exibicao": "PECIA",
+          "dica": "Sistema universitário medieval de aluguel de cadernos avulsos para cópia paralela.",
+          "fonte": "Unidade II · Universidades",
+          "localizacao": "Sécs. XII–XIII"
+        },
+        {
+          "palavra": "GLOSA",
+          "exibicao": "GLOSA",
+          "dica": "Comentário ou anotação explicativa escrita nas margens dos códices escolásticos.",
+          "fonte": "Unidade II · Escolástica",
+          "localizacao": "Leitura Analítica"
+        }
+      ]
+    },
+    {
+      "id": "cw-hlrc-u3-modernidade-digital",
+      "titulo": "História da Leitura (Unidade III) — Documentação, Web e Preservação",
+      "disciplina": "História da Leitura e dos Registros do Conhecimento",
+      "nivel": "Unidade III · 15 termos",
+      "baralhoId": "hlrc-u3-modernidade-digital",
+      "descricao": "Da prensa a vapor, Dewey e Paul Otlet ao formato MARC, hipertexto, acesso aberto e preservação digital.",
+      "termos": [
+        {
+          "palavra": "DOCUMENTACAO",
+          "exibicao": "DOCUMENTAÇÃO",
+          "dica": "Movimento impulsionado por Paul Otlet e La Fontaine para organizar registros de qualquer suporte.",
+          "fonte": "Unidade III · Paul Otlet",
+          "localizacao": "IIB (1895) / 1934"
+        },
+        {
+          "palavra": "HIPERTEXTO",
+          "exibicao": "HIPERTEXTO",
+          "dica": "Termo cunhado por Ted Nelson (1965) para textos conectados por links não lineares.",
+          "fonte": "Unidade III · Leitura Digital",
+          "localizacao": "1965"
+        },
+        {
+          "palavra": "MICROFILME",
+          "exibicao": "MICROFILME",
+          "dica": "Suporte fotográfico miniaturizado usado no séc. XX para compactar e preservar jornais ácidos.",
+          "fonte": "Unidade III · Reprografia",
+          "localizacao": "Século XX"
+        },
+        {
+          "palavra": "MUNDANEUM",
+          "exibicao": "MUNDANEUM",
+          "dica": "Centro universal de documentação idealizado por Otlet e La Fontaine na Bélgica.",
+          "fonte": "Unidade III · Redes do Saber",
+          "localizacao": "Anos 1920–1930"
+        },
+        {
+          "palavra": "LINOTIPO",
+          "exibicao": "LINOTIPO",
+          "dica": "Máquina de composição por teclado que fundia linhas inteiras de tipos metálicos.",
+          "fonte": "Unidade III · Industrialização",
+          "localizacao": "Mergenthaler, 1886"
+        },
+        {
+          "palavra": "FOLHETIM",
+          "exibicao": "FOLHETIM",
+          "dica": "Romance publicado em capítulos seriados no rodapé de jornais do século XIX.",
+          "fonte": "Unidade III · Leitura de Massa",
+          "localizacao": "Século XIX"
+        },
+        {
+          "palavra": "MIGRACAO",
+          "exibicao": "MIGRAÇÃO",
+          "dica": "Estratégia de preservação digital que converte arquivos periodicamente para formatos atuais.",
+          "fonte": "Unidade III · Preservação Digital",
+          "localizacao": "Longo Prazo"
+        },
+        {
+          "palavra": "EMULACAO",
+          "exibicao": "EMULAÇÃO",
+          "dica": "Estratégia que mantém o objeto digital original e simula em software o ambiente antigo.",
+          "fonte": "Unidade III · Preservação Digital",
+          "localizacao": "Longo Prazo"
+        },
+        {
+          "palavra": "CUTTER",
+          "exibicao": "CUTTER",
+          "dica": "Charles Ammi _____, autor das Rules for a Dictionary Catalog (1876).",
+          "fonte": "Unidade III · Catalogação",
+          "localizacao": "1876"
+        },
+        {
+          "palavra": "DEWEY",
+          "exibicao": "DEWEY",
+          "dica": "Melvil _____, criador da Classificação Decimal (000–999) e da localização relativa.",
+          "fonte": "Unidade III · Classificação",
+          "localizacao": "1876"
+        },
+        {
+          "palavra": "OTLET",
+          "exibicao": "OTLET",
+          "dica": "Paul _____, autor do Traité de Documentation (1934) e coautor da CDU.",
+          "fonte": "Unidade III · Documentação",
+          "localizacao": "1868–1944"
+        },
+        {
+          "palavra": "MEMEX",
+          "exibicao": "MEMEX",
+          "dica": "Dispositivo eletromecânico com trilhas associativas concebido por Vannevar Bush em 1945.",
+          "fonte": "Unidade III · Ciência da Informação",
+          "localizacao": "1945"
+        },
+        {
+          "palavra": "MARC",
+          "exibicao": "MARC",
+          "dica": "Formato de catalogação legível por computador desenvolvido na Biblioteca do Congresso (anos 1960).",
+          "fonte": "Unidade III · Automação",
+          "localizacao": "Henriette Avram"
+        },
+        {
+          "palavra": "OAIS",
+          "exibicao": "OAIS",
+          "dica": "Modelo de referência de arquivo digital aberto que define os pacotes SIP, AIP e DIP.",
+          "fonte": "Unidade III · Preservação Digital",
+          "localizacao": "Arquitetura"
+        },
+        {
+          "palavra": "EPUB",
+          "exibicao": "EPUB",
+          "dica": "Padrão aberto e reflutável amplamente adotado para livros eletrônicos acessíveis.",
+          "fonte": "Unidade III · Livros Digitais",
+          "localizacao": "Formatos Abertos"
+        }
+      ]
+    },
+    {
+      "id": "cw-fundamentos-biblioteconomia",
+      "titulo": "Fundamentos da Biblioteconomia & Organização do Conhecimento",
+      "disciplina": "Biblioteconomia Clássica & Contemporânea",
+      "nivel": "Fundamentos · 12 termos",
+      "baralhoId": "cartas-brancas-biblio-memoria-v1",
+      "descricao": "Dos Pinakes de Alexandria ao IFLA LRM: conceitos essenciais de catalogação, classificação e linguagens documentárias.",
+      "termos": [
+        {
+          "palavra": "RANGANATHAN",
+          "exibicao": "RANGANATHAN",
+          "dica": "Bibliotecário indiano formulador das Cinco Leis da Biblioteconomia (1931).",
+          "fonte": "RANGANATHAN (1931)",
+          "localizacao": "Curiosidade Histórica"
+        },
+        {
+          "palavra": "INDEXACAO",
+          "exibicao": "INDEXAÇÃO",
+          "dica": "Análise documental e tradução de conceitos de um documento para termos de uma linguagem documentária.",
+          "fonte": "Organização do Conhecimento",
+          "localizacao": "Representação Temática"
+        },
+        {
+          "palavra": "CATALOGO",
+          "exibicao": "CATÁLOGO",
+          "dica": "Instrumento que registra, descreve e permite localizar os documentos pertencentes a um acervo.",
+          "fonte": "IFLA LRM (2017)",
+          "localizacao": "Representação Descritiva"
+        },
+        {
+          "palavra": "TESAURO",
+          "exibicao": "TESAURO",
+          "dica": "Vocabulário controlado estruturado por relações de equivalência (USE/UP), hierarquia (TG/TE) e associação (TR).",
+          "fonte": "ISO 25964",
+          "localizacao": "Linguagens Documentárias"
+        },
+        {
+          "palavra": "PINAKES",
+          "exibicao": "PINAKES",
+          "dica": "Monumental catálogo sistemático elaborado por Calímaco na Biblioteca de Alexandria (séc. III a.C.).",
+          "fonte": "História da Biblioteconomia",
+          "localizacao": "Antiguidade"
+        },
+        {
+          "palavra": "LOMBADA",
+          "exibicao": "LOMBADA",
+          "dica": "Parte do livro voltada para fora na estante onde se aplica a etiqueta com o número de chamada.",
+          "fonte": "Processamento Técnico",
+          "localizacao": "Preparação Física"
+        },
+        {
+          "palavra": "ACERVO",
+          "exibicao": "ACERVO",
+          "dica": "Conjunto organizado de documentos físicos e digitais mantido e preservado por uma biblioteca.",
+          "fonte": "Desenvolvimento de Coleções",
+          "localizacao": "Conceito Base"
+        },
+        {
+          "palavra": "DEWEY",
+          "exibicao": "DEWEY",
+          "dica": "Autor da Classificação Decimal (1876) que revolucionou a ordenação com a localização relativa por assunto.",
+          "fonte": "DEWEY (1876)",
+          "localizacao": "Classificação Decimal"
+        },
+        {
+          "palavra": "OTLET",
+          "exibicao": "OTLET",
+          "dica": "Documentalista belga cocriador do Mundaneum e da CDU, autor do Traité de Documentation (1934).",
+          "fonte": "OTLET (1934)",
+          "localizacao": "Documentação"
+        },
+        {
+          "palavra": "MARC",
+          "exibicao": "MARC",
+          "dica": "Padrão internacional de registro bibliográfico legível por máquina surgido na década de 1960.",
+          "fonte": "Library of Congress",
+          "localizacao": "Catalogação Automatizada"
+        },
+        {
+          "palavra": "ISBN",
+          "exibicao": "ISBN",
+          "dica": "Identificador internacional de livros em 13 dígitos cujo último algarismo funciona como verificador matemático.",
+          "fonte": "ISO 2108",
+          "localizacao": "Controle Bibliográfico"
+        },
+        {
+          "palavra": "OBRA",
+          "exibicao": "OBRA",
+          "dica": "Primeiro nível da cadeia conceitual OEMI (Obra, Expressão, Manifestação, Item) no IFLA LRM.",
+          "fonte": "IFLA LRM (2017)",
+          "localizacao": "Modelagem Bibliográfica"
+        }
+      ]
+    },
+    {
+      "id": "cw-ciencia-memorizacao",
+      "titulo": "Ciência da Memorização & Estudo Ativo",
+      "disciplina": "Estratégias Cognitivas para Provas",
+      "nivel": "Estudo Ativo · 11 termos",
+      "baralhoId": "cartas-brancas-biblio-memoria-v1",
+      "descricao": "Revise os princípios científicos que sustentam o Caderno de Estudo: recordação ativa, espaçamento, foco e consolidação.",
+      "termos": [
+        {
+          "palavra": "FICHAMENTO",
+          "exibicao": "FICHAMENTO",
+          "dica": "Registro estruturado de citações literais, referências e comentários críticos na pesquisa universitária.",
+          "fonte": "Metodologia Científica",
+          "localizacao": "Aba Apontamentos"
+        },
+        {
+          "palavra": "HIPOCAMPO",
+          "exibicao": "HIPOCAMPO",
+          "dica": "Estrutura cerebral essencial à memória espacial e à consolidação inicial das lembranças declarativas.",
+          "fonte": "Neurociência da Memória",
+          "localizacao": "Palácio da Memória"
+        },
+        {
+          "palavra": "ESPACADA",
+          "exibicao": "ESPAÇADA",
+          "dica": "Repetição distribuída em intervalos crescentes que combate a curva do esquecimento de Ebbinghaus.",
+          "fonte": "EBBINGHAUS / DUNLOSKY et al.",
+          "localizacao": "Repetição Espaçada"
+        },
+        {
+          "palavra": "POMODORO",
+          "exibicao": "POMODORO",
+          "dica": "Técnica de foco em blocos cronometrados (25 ou 50 min) alternados com pausas breves sem celular.",
+          "fonte": "CIRILLO",
+          "localizacao": "Cronômetro do Caderno"
+        },
+        {
+          "palavra": "RECORDA",
+          "exibicao": "RECORDA",
+          "dica": "Ação central do Active Recall: buscar a resposta na memória antes de consultar o gabarito.",
+          "fonte": "ROEDIGER; KARPICKE (2006)",
+          "localizacao": "Efeito de Testagem"
+        },
+        {
+          "palavra": "FEYNMAN",
+          "exibicao": "FEYNMAN",
+          "dica": "Técnica que propõe explicar o assunto com palavras simples para identificar lacunas reais de domínio.",
+          "fonte": "Autoexplicação",
+          "localizacao": "Aprendizagem Ativa"
+        },
+        {
+          "palavra": "PALACIO",
+          "exibicao": "PALÁCIO",
+          "dica": "Metáfora espacial do Método de Loci: associar conceitos a cômodos ou percursos bem conhecidos.",
+          "fonte": "Mnemônica Clássica",
+          "localizacao": "Método de Loci"
+        },
+        {
+          "palavra": "REVISAO",
+          "exibicao": "REVISÃO",
+          "dica": "Etapa final do SQ3R e fila automática do app para cartas erradas ou respondidas com ajuda.",
+          "fonte": "ROBINSON (1946)",
+          "localizacao": "Fila antes da prova"
+        },
+        {
+          "palavra": "MEMORIA",
+          "exibicao": "MEMÓRIA",
+          "dica": "Capacidade cognitiva reforçada pelo esforço ativo de evocação e estabilizada durante o sono.",
+          "fonte": "Psicologia Cognitiva",
+          "localizacao": "Consolidação"
+        },
+        {
+          "palavra": "RESUMO",
+          "exibicao": "RESUMO",
+          "dica": "Síntese autoral e concisa das ideias principais de um artigo sem cópia mecânica.",
+          "fonte": "Leitura Acadêmica",
+          "localizacao": "Aba Apontamentos"
+        },
+        {
+          "palavra": "SONO",
+          "exibicao": "SONO",
+          "dica": "Processo biológico indispensável na véspera da prova para consolidar memórias de longo prazo.",
+          "fonte": "DIEKELMANN; BORN (2010)",
+          "localizacao": "Véspera da Prova"
+        }
+      ]
+    }
+  ]
+}

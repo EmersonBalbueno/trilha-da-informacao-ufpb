@@ -1,0 +1,1257 @@
+{
+  "schemaVersion": "1.0.0",
+  "baralho": {
+    "id": "hlrc-u1-antiguidade",
+    "titulo": "História da Leitura e dos Registros — Unidade I: Oralidade, Escritas e Antiguidade",
+    "disciplina": "História da Leitura e dos Registros do Conhecimento",
+    "periodo": "Graduação · Biblioteconomia",
+    "prova": "Unidade I",
+    "artigoBase": {
+      "referencia": "Síntese autoral em domínio público baseada na historiografia consolidada da escrita, dos suportes documentais e das bibliotecas da Antiguidade (Mesopotâmia, Egito, Grécia e Roma).",
+      "observacao": "Conteúdo 100% livre de direitos autorais de terceiros; ideal para Quiz, Flashcard (Feynman), Simulado e Cruzadas."
+    },
+    "tags": [
+      "história da leitura",
+      "escrita antiga",
+      "suportes",
+      "cuneiforme",
+      "papiro",
+      "pergaminho",
+      "códice",
+      "alexandria"
+    ],
+    "atualizadoEm": "2026-12-19"
+  },
+  "cartas": [
+    {
+      "id": "hlrc1-001",
+      "codigo": "HLRC1-01",
+      "tema": "Oralidade e Memória Social",
+      "dificuldade": "facil",
+      "enunciado": "Antes do surgimento da escrita, como as sociedades ágrafas preservavam leis, mitos, genealogias e saberes técnicos ao longo das gerações?",
+      "respostaAberta": "Por meio da tradição oral apoiada em recursos mnemônicos, como ritmo, métrica, repetição formular, cantos e rituais coletivos.",
+      "quiz": {
+        "alternativas": {
+          "A": "Por meio da tradição oral apoiada em ritmo, métrica, fórmulas repetitivas, cantos e rituais comunitários.",
+          "B": "Exclusivamente por meio de livros impressos em xilogravura trocados entre aldeias.",
+          "C": "Pela catalogação alfabética em fichas padronizadas de pergaminho.",
+          "D": "Apenas por decretos gravados em placas metálicas distribuídas a toda a população."
+        },
+        "gabarito": "A",
+        "eliminarNo5050": [
+          "B",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Pense nos recursos sonoros e poéticos que facilitam guardar longas narrativas na memória.",
+        "pistaArtigo": "Unidade I — Sociedades ágrafas e tradição oral."
+      },
+      "verso": {
+        "justificativaCorreta": "Nas culturas de oralidade primária, a preservação do conhecimento dependia da memória humana treinada com apoio de versos, cadência musical, fórmulas repetitivas e performance pública (como aedos e griots).",
+        "errosDasDemais": {
+          "B": "A xilogravura surgiu muito depois, já em sociedades letradas do Leste Asiático.",
+          "C": "Fichas catalográficas e pergaminho são técnicas posteriores ligadas à escrita.",
+          "D": "Sociedades ágrafas, por definição, não utilizavam sistemas de escrita."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Escrita e dos Registros (Domínio Público)",
+          "localizacao": "Unidade I · Oralidade Primária",
+          "trechoOriginal": "Antes da escrita, a transmissão de saberes nas culturas orais baseava-se na memória coletiva estruturada por ritmo, fórmulas verbais, cantos e performance ritual.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc1-002",
+      "codigo": "HLRC1-02",
+      "tema": "Arte Rupestre e Protoescrita",
+      "dificuldade": "facil",
+      "enunciado": "Qual é a diferença conceitual entre pinturas rupestres pré-históricas e um sistema de escrita propriamente dito?",
+      "respostaAberta": "Pinturas rupestres comunicam ideias e cenas de forma visual e simbólica, mas não codificam sistematicamente os sons ou a estrutura gramatical de uma língua falada.",
+      "quiz": {
+        "alternativas": {
+          "A": "Pinturas rupestres usam apenas argila cozida, enquanto a escrita usa apenas papel.",
+          "B": "Pinturas rupestres comunicam visualmente sem representar de modo sistemático uma língua falada, ao contrário da escrita plena.",
+          "C": "Não existe diferença: toda pintura em caverna já constitui um alfabeto completo.",
+          "D": "A escrita surgiu antes da arte rupestre para registrar rotas marítimas."
+        },
+        "gabarito": "B",
+        "eliminarNo5050": [
+          "A",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Considere se uma pintura de caça corresponde palavra por palavra a uma frase falada em uma língua específica.",
+        "pistaArtigo": "Unidade I — Protoescrita e registros pré-históricos."
+      },
+      "verso": {
+        "justificativaCorreta": "A arte rupestre e os sinais mnemônicos são formas de registro visual e protoescrita; a escrita plena só se configura quando signos convencionais passam a representar sistematicamente elementos de uma língua falada.",
+        "errosDasDemais": {
+          "A": "A diferença não está no material físico, mas na relação sistemática entre signo e linguagem falada.",
+          "C": "Um alfabeto exige correspondência sistemática com fonemas, ausente nas pinturas rupestres.",
+          "D": "A arte rupestre precede a escrita em dezenas de milhares de anos."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Escrita e dos Registros (Domínio Público)",
+          "localizacao": "Unidade I · Protoescrita",
+          "trechoOriginal": "Registros rupestres expressam significados simbólicos e narrativos, mas distinguem-se da escrita plena por não codificarem sistematicamente a estrutura de uma língua falada.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc1-003",
+      "codigo": "HLRC1-03",
+      "tema": "Escrita Cuneiforme",
+      "dificuldade": "facil",
+      "enunciado": "Em qual região e com qual função inicial principal desenvolveu-se a escrita cuneiforme por volta do final do IV milênio a.C.?",
+      "respostaAberta": "Na Mesopotâmia (Suméria), inicialmente ligada ao controle contábil, administrativo e econômico de estoques, tributos e templos.",
+      "quiz": {
+        "alternativas": {
+          "A": "Na Grécia Clássica, criada exclusivamente para registrar peças de teatro.",
+          "B": "No Império Romano, desenvolvida para redigir cartas pessoais em papel.",
+          "C": "Na Mesopotâmia (Suméria), nascida sobretudo para registros contábeis, administrativos e econômicos.",
+          "D": "Na Península Ibérica, inventada para numerar navios mercantes."
+        },
+        "gabarito": "C",
+        "eliminarNo5050": [
+          "A",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Lembre dos templos de Uruk e da necessidade de controlar grãos, rebanhos e impostos.",
+        "pistaArtigo": "Unidade I — Suméria e escrita cuneiforme."
+      },
+      "verso": {
+        "justificativaCorreta": "Os mais antigos registros sumérios em argila (como em Uruk) estão ligados à contabilidade de produtos agrícolas, gado e tributos administrados pelos templos e palácios.",
+        "errosDasDemais": {
+          "A": "Os gregos desenvolveram seu alfabeto milênios depois, a partir da matriz fenícia.",
+          "B": "O Império Romano é muito posterior e o papel chegou à Europa somente na Idade Média.",
+          "D": "A escrita cuneiforme não se originou na Península Ibérica."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Escrita e dos Registros (Domínio Público)",
+          "localizacao": "Unidade I · Mesopotâmia",
+          "trechoOriginal": "Na Suméria (Mesopotâmia), a escrita cuneiforme emergiu no final do IV milênio a.C. a partir de demandas contábeis e administrativas de templos e cidades-Estado.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc1-004",
+      "codigo": "HLRC1-04",
+      "tema": "Suporte da Escrita Cuneiforme",
+      "dificuldade": "facil",
+      "enunciado": "Qual suporte material e qual instrumento caracterizavam a produção da escrita cuneiforme na Mesopotâmia?",
+      "respostaAberta": "Tabuinhas de argila úmida marcadas com um estilete de junco (cálamo) cuja ponta produzia traços em forma de cunha.",
+      "quiz": {
+        "alternativas": {
+          "A": "Folhas de papiro escritas com pena de ganso e tinta ferrogálica.",
+          "B": "Peles de carneiro raspadas gravadas com tipos metálicos móveis.",
+          "C": "Folhas de papel de trapo impressas em prensa de madeira.",
+          "D": "Tabuinhas de argila úmida pressionadas com um estilete de junco que deixava marcas em forma de cunha."
+        },
+        "gabarito": "D",
+        "eliminarNo5050": [
+          "B",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "O próprio nome 'cuneiforme' vem do formato geométrico deixado pela ponta do instrumento no barro mole.",
+        "pistaArtigo": "Unidade I — Suportes da Antiguidade: argila."
+      },
+      "verso": {
+        "justificativaCorreta": "A palavra cuneiforme deriva do latim 'cuneus' (cunha), em referência às incisões triangulares feitas com estilete de junco sobre argila mole, depois seca ao sol ou cozida em forno.",
+        "errosDasDemais": {
+          "A": "Papiro era o suporte típico do Egito; pena de ganso e tinta ferrogálica pertencem sobretudo à tradição medieval.",
+          "B": "Tipos metálicos móveis surgiram milênios depois.",
+          "C": "Papel de trapo e prensa tipográfica são posteriores à Antiguidade mesopotâmica."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Escrita e dos Registros (Domínio Público)",
+          "localizacao": "Unidade I · Tabuinhas de Argila",
+          "trechoOriginal": "A escrita cuneiforme utilizava um estilete de junco pressionado sobre tabuinhas de argila úmida, produzindo sinais em forma de cunha que endureciam após secagem ou cozimento.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc1-005",
+      "codigo": "HLRC1-05",
+      "tema": "Papiro e Volumen",
+      "dificuldade": "facil",
+      "enunciado": "Como era obtido o papiro, principal suporte da escrita no Egito Antigo e amplamente difundido no mundo greco-romano?",
+      "respostaAberta": "A partir do caule da planta aquática Cyperus papyrus, cortado em tiras finas sobrepostas em camadas cruzadas, prensadas e secas ao sol.",
+      "quiz": {
+        "alternativas": {
+          "A": "A partir do caule da planta Cyperus papyrus, fatiado em tiras sobrepostas em camadas perpendiculares, prensadas e secas.",
+          "B": "Pelo curtimento químico de peles de ovelha mergulhadas em cal.",
+          "C": "Pela trituração de trapos de linho cozidos em moinhos hidráulicos.",
+          "D": "Pela fundição de finas lâminas de bronze revestidas com cera."
+        },
+        "gabarito": "A",
+        "eliminarNo5050": [
+          "C",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Trata-se de uma planta típica das margens do rio Nilo, sem maceração em polpa como no papel.",
+        "pistaArtigo": "Unidade I — Papiro egípcio."
+      },
+      "verso": {
+        "justificativaCorreta": "O suporte de papiro era fabricado colando folhas obtidas de tiras cruzadas da medula da planta Cyperus papyrus, formando longos rolos (volumen) enrolados em hastes.",
+        "errosDasDemais": {
+          "B": "O tratamento de peles animais com cal produz o pergaminho, não o papiro.",
+          "C": "A maceração de fibras vegetais e trapos em polpa caracteriza a fabricação do papel.",
+          "D": "Lâminas de bronze não constituem papiro."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Escrita e dos Registros (Domínio Público)",
+          "localizacao": "Unidade I · Papiro",
+          "trechoOriginal": "Fabricado no Egito com tiras cruzadas da medula da planta aquática Cyperus papyrus prensadas e secas, o papiro era colado em rolos contínuos chamados volumen.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc1-006",
+      "codigo": "HLRC1-06",
+      "tema": "Hieróglifos e Pedra de Roseta",
+      "dificuldade": "facil",
+      "enunciado": "Por que a Pedra de Roseta (encontrada em 1799) foi decisiva para a decifração dos hieróglifos egípcios por Jean-François Champollion em 1822?",
+      "respostaAberta": "Porque trazia o mesmo decreto gravado em três escritas distintas (hieroglífica, demótica e grego antigo), permitindo a comparação entre signos egípcios e o grego já conhecido.",
+      "quiz": {
+        "alternativas": {
+          "A": "Porque continha um dicionário alfabético bilíngue escrito em latim e sumério.",
+          "B": "Porque apresentava o mesmo decreto em três escritas — hieroglífica, demótica e grega — possibilitando a decifração comparativa.",
+          "C": "Porque era o único exemplar sobrevivente da Biblioteca de Alexandria.",
+          "D": "Porque trazia as instruções técnicas de fabricação do pergaminho em Pérgamo."
+        },
+        "gabarito": "B",
+        "eliminarNo5050": [
+          "C",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Um texto paralelo em uma língua já conhecida (o grego) serviu de chave para decifrar as outras duas grafias.",
+        "pistaArtigo": "Unidade I — Escrita egípcia e decifração."
+      },
+      "verso": {
+        "justificativaCorreta": "O Decreto de Mênfis (196 a.C.) gravado na Pedra de Roseta em hieróglifos, escrita demótica e grego antigo permitiu a Champollion demonstrar o caráter misto (fonético e ideográfico) dos hieróglifos.",
+        "errosDasDemais": {
+          "A": "Não há latim nem sumério na Pedra de Roseta.",
+          "C": "A estela provém de um templo ligado a Mênfis/Rachid e não é um livro de Alexandria.",
+          "D": "O conteúdo da estela é um decreto sacerdotal em honra a Ptolomeu V, não um manual técnico."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Escrita e dos Registros (Domínio Público)",
+          "localizacao": "Unidade I · Egito Antigo",
+          "trechoOriginal": "Gravada em 196 a.C. em hieróglifos, demótico e grego antigo, a Pedra de Roseta forneceu a base comparativa que permitiu a Champollion decifrar a escrita egípcia em 1822.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc1-007",
+      "codigo": "HLRC1-07",
+      "tema": "Pergaminho",
+      "dificuldade": "facil",
+      "enunciado": "Qual é a origem material do pergaminho e a qual cidade da Antiguidade seu nome tradicionalmente se associa?",
+      "respostaAberta": "É confeccionado a partir de pele animal (como ovelha, cabra ou bezerro) limpa, esticada e raspada sem curtimento com taninos, associado historicamente à cidade de Pérgamo.",
+      "quiz": {
+        "alternativas": {
+          "A": "Casca de árvore cozida em cinzas, associada a Atenas.",
+          "B": "Fibras de algodão prensadas em telas de bambu, associadas a Cartago.",
+          "C": "Pele animal tratada, esticada e raspada, associada historicamente à cidade de Pérgamo.",
+          "D": "Placas finas de mármore polido, associadas a Esparta."
+        },
+        "gabarito": "C",
+        "eliminarNo5050": [
+          "A",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "O nome em latim 'charta pergamena' remete a um grande centro cultural rival de Alexandria na Ásia Menor.",
+        "pistaArtigo": "Unidade I — Pergaminho e Pérgamo."
+      },
+      "verso": {
+        "justificativaCorreta": "Embora o uso de peles para escrita seja anterior, Pérgamo aperfeiçoou o tratamento de peles animais (pergaminho), criando um suporte muito mais durável e flexível que o papiro e ideal para dobras em códice.",
+        "errosDasDemais": {
+          "A": "Casca de árvore não é pergaminho.",
+          "B": "Fibras em telas de bambu descrevem o processo chinês do papel.",
+          "D": "Mármore é suporte epigráfico monumental, não pergaminho."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Escrita e dos Registros (Domínio Público)",
+          "localizacao": "Unidade I · Pergaminho",
+          "trechoOriginal": "O pergaminho consiste em pele animal preparada por lavagem, estiramento e raspagem; seu nome deriva de Pérgamo, centro que aperfeiçoou sua produção na Antiguidade.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc1-008",
+      "codigo": "HLRC1-08",
+      "tema": "Alfabeto Fenício e Vogais Gregas",
+      "dificuldade": "facil",
+      "enunciado": "Qual inovação decisiva os gregos introduziram ao adaptar o sistema de escrita consonantal dos fenícios por volta do século VIII a.C.?",
+      "respostaAberta": "A criação de sinais gráficos específicos e sistemáticos para representar as vogais, originando o primeiro alfabeto pleno.",
+      "quiz": {
+        "alternativas": {
+          "A": "A substituição de todas as letras por desenhos figurativos de animais.",
+          "B": "A proibição de registrar textos literários em suportes portáteis.",
+          "C": "A exclusão das consoantes para economizar espaço nos rolos de papiro.",
+          "D": "A representação sistemática das vogais por meio de letras próprias, formando um alfabeto completo."
+        },
+        "gabarito": "D",
+        "eliminarNo5050": [
+          "A",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "O sistema fenício registrava apenas consoantes (abjad); faltava um grupo fundamental de sons da fala.",
+        "pistaArtigo": "Unidade I — Origem do alfabeto."
+      },
+      "verso": {
+        "justificativaCorreta": "Ao reaproveitar signos fenícios de consoantes inexistentes no grego para notar as vogais (como alfa, épsilon, iota, ómicron), os gregos criaram um alfabeto fonético pleno de alta precisão e fácil aprendizagem.",
+        "errosDasDemais": {
+          "A": "Isso descreveria uma regressão pictográfica, o oposto da abstração alfabética.",
+          "B": "Os gregos registraram amplamente poesia, filosofia e teatro em rolos de papiro.",
+          "C": "As consoantes foram preservadas e combinadas às novas letras vocálicas."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Escrita e dos Registros (Domínio Público)",
+          "localizacao": "Unidade I · Alfabeto Grego",
+          "trechoOriginal": "A partir do sistema consonantal fenício, os gregos introduziram signos fixos para as vogais, consolidando o alfabeto pleno que influenciou o alfabeto latino.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc1-009",
+      "codigo": "HLRC1-09",
+      "tema": "Biblioteca de Alexandria e Pinakes",
+      "dificuldade": "facil",
+      "enunciado": "O que foram os Pinakes elaborados por Calímaco de Cirene na Biblioteca de Alexandria no século III a.C.?",
+      "respostaAberta": "Um vasto catálogo bibliográfico e biográfico sistemático em cerca de 120 rolos que organizava os autores e obras da biblioteca por áreas do conhecimento e ordem alfabética.",
+      "quiz": {
+        "alternativas": {
+          "A": "Um vasto catálogo bibliográfico sistemático que classificava autores e obras da Biblioteca de Alexandria por gêneros e áreas do saber.",
+          "B": "Os estiletes de ferro usados para gravar tábuas de argila na Mesopotâmia.",
+          "C": "As estantes móveis inventadas na Inglaterra durante a Revolução Industrial.",
+          "D": "Um conjunto de leis romanas que proibia o empréstimo de livros fora do Senado."
+        },
+        "gabarito": "A",
+        "eliminarNo5050": [
+          "B",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Na história da Biblioteconomia, Calímaco é frequentemente lembrado como pioneiro da catalogação e da bibliografia.",
+        "pistaArtigo": "Unidade I — Biblioteca de Alexandria."
+      },
+      "verso": {
+        "justificativaCorreta": "Os Pinakes ('Tábuas dos que se destacaram em todos os ramos da cultura e do que escreveram') constituem o marco inaugural da catalogação sistemática e da bibliografia crítica no Ocidente.",
+        "errosDasDemais": {
+          "B": "Na Mesopotâmia usavam-se estiletes de junco, não os Pinakes.",
+          "C": "Trata-se de uma obra bibliográfica do período helenístico, não mobiliário industrial.",
+          "D": "Não era uma legislação romana, mas o catálogo da Biblioteca de Alexandria."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Escrita e dos Registros (Domínio Público)",
+          "localizacao": "Unidade I · Calímaco e Alexandria",
+          "trechoOriginal": "Na Biblioteca de Alexandria (séc. III a.C.), Calímaco organizou os Pinakes, extenso catálogo sistemático que listava autores, gêneros, incipits e extensão das obras do acervo.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc1-010",
+      "codigo": "HLRC1-10",
+      "tema": "Biblioteca de Nínive",
+      "dificuldade": "facil",
+      "enunciado": "Qual governante assírio reuniu no século VII a.C., em Nínive, uma das mais célebres bibliotecas reais da Antiguidade, composta por milhares de tabuinhas de argila organizadas por assunto?",
+      "respostaAberta": "Assurbanipal.",
+      "quiz": {
+        "alternativas": {
+          "A": "Júlio César.",
+          "B": "Assurbanipal.",
+          "C": "Carlos Magno.",
+          "D": "Ptolomeu V."
+        },
+        "gabarito": "B",
+        "eliminarNo5050": [
+          "A",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Foi um rei letrado do Império Neoassírio cujas tabuinhas preservaram versões da Epopeia de Gilgamesh.",
+        "pistaArtigo": "Unidade I — Bibliotecas da Mesopotâmia."
+      },
+      "verso": {
+        "justificativaCorreta": "A Biblioteca Real de Assurbanipal em Nínive reuniu dezenas de milhares de tabuinhas e fragmentos de argila contendo textos religiosos, médicos, astronômicos, jurídicos e literários, com colofões identificadores.",
+        "errosDasDemais": {
+          "A": "Júlio César pertence à Roma do século I a.C., muito posterior à Assíria.",
+          "C": "Carlos Magno reinou na Europa medieval (sécs. VIII–IX).",
+          "D": "Ptolomeu V governou o Egito helenístico (séc. II a.C.), não a Assíria."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Escrita e dos Registros (Domínio Público)",
+          "localizacao": "Unidade I · Nínive",
+          "trechoOriginal": "No século VII a.C., o rei assírio Assurbanipal formou em Nínive uma grande biblioteca de tabuinhas cuneiformes dotadas de colofões e organização temática, onde se preservou a Epopeia de Gilgamesh.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc1-011",
+      "codigo": "HLRC1-11",
+      "tema": "Escritas Egípcias: Hieroglífica, Hierática e Demótica",
+      "dificuldade": "media",
+      "enunciado": "No Egito Antigo, por que coexistiam três modalidades de escrita — hieroglífica, hierática e demótica?",
+      "respostaAberta": "Porque atendiam a funções sociais e velocidades de uso distintas: a hieroglífica era monumental e sagrada, a hierática era cursiva sacerdotal/administrativa e a demótica era ainda mais simplificada para o uso cotidiano e jurídico.",
+      "quiz": {
+        "alternativas": {
+          "A": "Porque cada modalidade correspondia a um idioma estrangeiro imposto por invasores.",
+          "B": "Porque a escrita hieroglífica era usada apenas por crianças e a demótica apenas por escultores.",
+          "C": "Porque serviam a usos distintos: a hieroglífica para inscrições monumentais/sagradas, a hierática como forma cursiva em papiro e a demótica como cursiva tardia para a vida administrativa e cotidiana.",
+          "D": "Porque os egípcios trocavam obrigatoriamente de alfabeto a cada troca de faraó."
+        },
+        "gabarito": "C",
+        "eliminarNo5050": [
+          "A",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Compare a diferença entre gravar um monumento em pedra e redigir depressa um recibo no papiro.",
+        "pistaArtigo": "Unidade I — Modalidades da escrita egípcia."
+      },
+      "verso": {
+        "justificativaCorreta": "As três grafias registravam a língua egípcia em diferentes graus de estilização e função: o hieróglifo solene para templos e tumbas; o hierático cursivo para textos religiosos e administrativos em papiro; e o demótico para contratos e documentos cotidianos a partir do século VII a.C.",
+        "errosDasDemais": {
+          "A": "Todas registravam estágios da própria língua egípcia.",
+          "B": "Inverte completamente os papéis: hieróglifos eram monumentais/rituais e o demótico era cursivo cotidiano.",
+          "D": "Não havia substituição obrigatória de escrita a cada reinado."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Escrita e dos Registros (Domínio Público)",
+          "localizacao": "Unidade I · Escrita Egípcia",
+          "trechoOriginal": "Hieróglifos, escrita hierática e escrita demótica representavam a língua egípcia em níveis crescentes de cursividade, adaptando-se respectivamente ao uso monumental, sacerdotal/administrativo e cotidiano.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc1-012",
+      "codigo": "HLRC1-12",
+      "tema": "Da Contabilidade à Escrita: Tokens Mesopotâmicos",
+      "dificuldade": "media",
+      "enunciado": "Na gênese da escrita na Mesopotâmia, qual foi o papel das fichas de argila modeladas (tokens) e dos envelopes ocos de argila (bullae)?",
+      "respostaAberta": "Serviram como sistema concreto de contagem e garantia de mercadorias; ao se imprimir na superfície externa da bulla as marcas das fichas internas, abriu-se caminho para o registro gráfico bidimensional em tabuinhas.",
+      "quiz": {
+        "alternativas": {
+          "A": "Eram brinquedos infantis sem relação com a contabilidade ou o surgimento da escrita.",
+          "B": "Funcionavam como moedas de ouro usadas para comprar pergaminhos no Egito.",
+          "C": "Serviram como ferramentas exclusivas de tradução entre o grego e o latim.",
+          "D": "Atuavam como sistema contábil tridimensional cujas impressões externas sobre envelopes de argila (bullae) impulsionaram a passagem para signos bidimensionais em tabuinhas."
+        },
+        "gabarito": "D",
+        "eliminarNo5050": [
+          "A",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Pense na transição de contar objetos físicos de argila para apenas imprimir seus formatos em uma superfície plana.",
+        "pistaArtigo": "Unidade I — Origens contábeis da escrita."
+      },
+      "verso": {
+        "justificativaCorreta": "A arqueologia do Oriente Próximo mostra que a impressão de fichas contábeis (tokens) na face externa das bullae tornou desnecessário quebrar o envelope para conferir quantidades, catalisando a transição para registros gráficos em tabuinhas planas.",
+        "errosDasDemais": {
+          "A": "Eram instrumentos econômicos e administrativos de controle de bens.",
+          "B": "Eram peças de argila, não moedas de ouro.",
+          "C": "Precedem em milhares de anos o contato entre grego e latim."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Escrita e dos Registros (Domínio Público)",
+          "localizacao": "Unidade I · Origens da Escrita",
+          "trechoOriginal": "As fichas de argila (tokens) seladas em envelopes (bullae) na Mesopotâmia evoluíram para impressões na superfície externa, passo decisivo rumo à escrita bidimensional em tabuinhas.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc1-013",
+      "codigo": "HLRC1-13",
+      "tema": "Prática de Leitura no Volumen",
+      "dificuldade": "media",
+      "enunciado": "De que modo a materialidade do volumen (rolo de papiro) condicionava o gesto físico e intelectual da leitura na Antiguidade greco-romana?",
+      "respostaAberta": "Exigia as duas mãos para desenrolar e reenrolar o rolo, favorecia uma leitura sequencial/linear, dificultava a consulta rápida a passagens isoladas e impedia anotações simultâneas confortáveis.",
+      "quiz": {
+        "alternativas": {
+          "A": "Exigia ambas as mãos para manusear o rolo, impondo leitura predominantemente sequencial e dificultando consulta pontual ou anotações simultâneas.",
+          "B": "Permitia folhear instantaneamente qualquer página numerada com uma só mão.",
+          "C": "Possibilitava escrever normalmente nos dois lados do papiro sem risco de desgaste.",
+          "D": "Dispensava a leitura em voz alta por trazer índices remissivos automáticos."
+        },
+        "gabarito": "A",
+        "eliminarNo5050": [
+          "B",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Imagine segurar um rolo aberto com a mão esquerda enrolando o trecho lido enquanto a direita desenrola o próximo.",
+        "pistaArtigo": "Unidade I — Materialidade do volumen."
+      },
+      "verso": {
+        "justificativaCorreta": "O manuseio do volumen mobilizava as duas mãos e obrigava o leitor a percorrer o texto de modo linear; além disso, em regra escrevia-se apenas no lado interno (reto), onde as fibras horizontais facilitavam a pena.",
+        "errosDasDemais": {
+          "B": "O folhear aleatório e a paginação são vantagens trazidas pelo códice, não pelo rolo.",
+          "C": "No rolo de papiro, a escrita concentrava-se habitualmente na face interna (os raros opistógrafos eram exceção).",
+          "D": "O volumen não possuía índices remissivos padronizados nem eliminou a leitura oralizada."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Escrita e dos Registros (Domínio Público)",
+          "localizacao": "Unidade I · Leitura no Rolo",
+          "trechoOriginal": "Por exigir as duas mãos no desenrolar contínuo, o volumen favorecia a leitura linear, dificultava o salto rápido entre trechos e restringia a tomada simultânea de notas pelo leitor.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc1-014",
+      "codigo": "HLRC1-14",
+      "tema": "Transição do Volumen para o Códice",
+      "dificuldade": "media",
+      "enunciado": "Entre os séculos I e IV d.C., quais vantagens práticas explicam a vitória gradual do codex (códice de cadernos dobrados e costurados) sobre o volumen?",
+      "respostaAberta": "Permitia escrever frente e verso com maior capacidade de texto por volume, facilitava a consulta não linear por passagens, oferecia melhor portabilidade, proteção por capas e liberava uma das mãos do leitor.",
+      "quiz": {
+        "alternativas": {
+          "A": "O códice só podia ser lido por governantes e proibia a cópia de textos religiosos.",
+          "B": "Maior capacidade textual (uso de frente e verso), acesso rápido a trechos específicos, melhor portabilidade, proteção pelas capas e uma mão livre para apontamentos.",
+          "C": "O códice era impresso automaticamente por prensas hidráulicas romanas.",
+          "D": "O códice eliminava a necessidade de tintas porque era gravado apenas em pedra."
+        },
+        "gabarito": "B",
+        "eliminarNo5050": [
+          "C",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Compare abrir um livro moderno em um capítulo específico versus desenrolar vários metros de papiro.",
+        "pistaArtigo": "Unidade I — Revolução do códice."
+      },
+      "verso": {
+        "justificativaCorreta": "O formato de códice (folhas dobradas em cadernos e costuradas) revolucionou a ergonomia da leitura: condensava obras extensas em um único volume, permitia localizar passagens rapidamente (decisivo para juristas e comunidades cristãs) e deixava uma mão livre.",
+        "errosDasDemais": {
+          "A": "Pelo contrário, o códice foi amplamente adotado por viajantes, juristas e comunidades cristãs primitivas.",
+          "C": "Não havia prensas tipográficas na Roma Antiga; os códices eram integralmente manuscritos.",
+          "D": "O códice utilizava folhas de pergaminho ou papiro escritas a tinta."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Escrita e dos Registros (Domínio Público)",
+          "localizacao": "Unidade I · Do Rolo ao Códice",
+          "trechoOriginal": "A passagem do volumen ao codex (sécs. I–IV d.C.) ampliou a capacidade por volume (frente e verso), viabilizou a leitura não linear, facilitou o transporte e liberou uma mão do leitor.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc1-015",
+      "codigo": "HLRC1-15",
+      "tema": "Scriptio Continua",
+      "dificuldade": "media",
+      "enunciado": "O que era a scriptio continua, amplamente empregada em manuscritos gregos e latinos da Antiguidade, e qual seu efeito sobre o ato de ler?",
+      "respostaAberta": "Era a escrita sem espaços entre as palavras e com escassa pontuação, o que tornava a oralização (ler em voz alta ou murmurando) um recurso quase indispensável para decifrar onde cada palavra começava e terminava.",
+      "quiz": {
+        "alternativas": {
+          "A": "A prática de ilustrar todas as margens dos livros com miniaturas douradas.",
+          "B": "A escrita de palavras separadas por espaços largos e pontuação moderna.",
+          "C": "A escrita contínua sem separação de espaços entre palavras, que exigia decodificação sonora para segmentar o sentido das frases.",
+          "D": "Um método romano de encadernação em couro vermelho."
+        },
+        "gabarito": "C",
+        "eliminarNo5050": [
+          "A",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Tente ler mentalmente 'ALEITURASEMESPACOSFICAQUASEINDECIFRAVEL': pronunciar em voz baixa ajuda a separar os termos.",
+        "pistaArtigo": "Unidade I — Scriptio continua e oralização."
+      },
+      "verso": {
+        "justificativaCorreta": "Na scriptio continua, as letras sucediam-se ininterruptamente sem intervalos entre palavras. Decifrar o texto exigia frequentemente o apoio da voz (lectio), pois o ouvido reconhecia as fronteiras lexicais que o olho sozinho não segmentava com rapidez.",
+        "errosDasDemais": {
+          "A": "Refere-se a iluminuras, não à disposição contínua das letras.",
+          "B": "Descreve exatamente o oposto da scriptio continua.",
+          "D": "Trata-se de uma convenção gráfica de escrita, não de encadernação."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Escrita e dos Registros (Domínio Público)",
+          "localizacao": "Unidade I · Scriptio Continua",
+          "trechoOriginal": "A scriptio continua apresentava as letras sem espaços entre palavras, exigindo com frequência a pronúncia em voz alta ou murmurada para segmentar corretamente as unidades de sentido.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc1-016",
+      "codigo": "HLRC1-16",
+      "tema": "Platão e a Crítica à Escrita no Fedro",
+      "dificuldade": "media",
+      "enunciado": "No diálogo Fedro, de Platão (século IV a.C.), qual ambiguidade Sócrates aponta ao comparar a escrita a um phármakon (ao mesmo tempo remédio e veneno)?",
+      "respostaAberta": "Argumenta que a escrita pode auxiliar como lembrete externo, mas ameaça enfraquecer a memória viva e oferece apenas aparência de sabedoria, pois o texto escrito não responde a perguntas como o diálogo oral.",
+      "quiz": {
+        "alternativas": {
+          "A": "Afirma que a escrita substitui integralmente o pensamento filosófico e elimina qualquer risco de erro.",
+          "B": "Critica exclusivamente o alto preço do papel chinês importado por Atenas.",
+          "C": "Defende que todos os cidadãos devem abandonar a fala para comunicar-se apenas por cartas.",
+          "D": "Aponta que a escrita atua como lembrete externo, mas pode enfraquecer a memória ativa e permanece muda diante das indagações do leitor, ao contrário do diálogo vivo."
+        },
+        "gabarito": "D",
+        "eliminarNo5050": [
+          "B",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "No mito de Teuth e Thamus, o rei egípcio desconfia de que o presente da escrita trará esquecimento em vez de memória verdadeira.",
+        "pistaArtigo": "Unidade I — Platão, Fedro (Domínio Público)."
+      },
+      "verso": {
+        "justificativaCorreta": "No Fedro (obra clássica em domínio público), Platão registra a tensão histórica da transição da oralidade para a cultura escrita: o texto fixa o discurso, mas não dialoga nem se defende sozinho de interpretações equivocadas.",
+        "errosDasDemais": {
+          "A": "Sócrates sustenta o contrário: a escrita não substitui a dialética viva.",
+          "B": "O papel chinês só surgiria séculos depois de Platão.",
+          "C": "Platão valorizava justamente o diálogo falado e a dialética presencial."
+        },
+        "fonteArtigo": {
+          "referencia": "PLATÃO. Fedro (séc. IV a.C. — Domínio Público)",
+          "localizacao": "Unidade I · Transição Oralidade–Escrita",
+          "trechoOriginal": "No diálogo Fedro, Platão caracteriza a escrita como phármakon ambivalente: funciona como apoio externo de rememoração, mas pode enfraquecer a memória interior e não responde às perguntas do leitor.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc1-017",
+      "codigo": "HLRC1-17",
+      "tema": "O Relato de Santo Agostinho sobre Santo Ambrósio",
+      "dificuldade": "media",
+      "enunciado": "Nas Confissões (Livro VI, c. 397–400 d.C.), por que Santo Agostinho registra com espanto a maneira como o bispo Santo Ambrósio lia?",
+      "respostaAberta": "Porque Ambrósio lia em completo silêncio — seus olhos percorriam as páginas e seu coração buscava o sentido, enquanto sua voz e sua língua permaneciam imóveis, algo incomum para a norma da leitura em voz alta.",
+      "quiz": {
+        "alternativas": {
+          "A": "Porque Ambrósio lia em total silêncio, sem mover os lábios nem emitir som, contrastando com o hábito predominante da leitura em voz alta.",
+          "B": "Porque Ambrósio utilizava óculos bifocais e uma prensa tipográfica pessoal.",
+          "C": "Porque Ambrósio lia exclusivamente tabuinhas cuneiformes em sumério.",
+          "D": "Porque Ambrósio recusava qualquer códice e lia apenas inscrições em paredes."
+        },
+        "gabarito": "A",
+        "eliminarNo5050": [
+          "B",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Esse episódio famoso mostra o quão habitual era ler em voz alta na Antiguidade Tardia.",
+        "pistaArtigo": "Unidade I — Santo Agostinho, Confissões, Livro VI (Domínio Público)."
+      },
+      "verso": {
+        "justificativaCorreta": "O testemunho de Agostinho é uma das fontes primárias mais citadas da história da leitura: evidencia que, embora a leitura silenciosa já existisse pontualmente, ela ainda causava estranhamento diante da prática dominante da leitura oralizada.",
+        "errosDasDemais": {
+          "B": "Óculos surgiram no final do século XIII e a prensa tipográfica no século XV.",
+          "C": "Ambrósio lia textos latinos e gregos em Milão, não cuneiforme sumério.",
+          "D": "Agostinho descreve explicitamente Ambrósio lendo páginas de livros (códices)."
+        },
+        "fonteArtigo": {
+          "referencia": "AGOSTINHO DE HIPONA. Confissões, Livro VI, cap. 3 (c. 397–400 d.C. — Domínio Público)",
+          "localizacao": "Unidade I · Leitura Silenciosa",
+          "trechoOriginal": "No Livro VI das Confissões, Agostinho observa admirado que Santo Ambrósio lia em silêncio — olhos correndo pelas páginas, voz e língua imóveis —, revelando o quanto a leitura oralizada ainda era a regra.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc1-018",
+      "codigo": "HLRC1-18",
+      "tema": "Arquivos e Bibliotecas de Ebla",
+      "dificuldade": "media",
+      "enunciado": "Qual é a importância histórica das descobertas arqueológicas no palácio real de Ebla (atual Síria, c. 2400–2250 a.C.) para a história dos registros do conhecimento?",
+      "respostaAberta": "Revelaram um amplo acervo de milhares de tabuinhas cuneiformes dispostas de forma organizada em prateleiras de madeira (por assunto e formato), incluindo listas lexicais bilíngues.",
+      "quiz": {
+        "alternativas": {
+          "A": "Foram as primeiras bibliotecas públicas gratuitas construídas pelo Império Britânico.",
+          "B": "Revelaram um arquivo-biblioteca real com milhares de tabuinhas de argila organizadas em estantes e listas lexicais bilíngues no III milênio a.C.",
+          "C": "Preservaram os primeiros livros impressos em papel com tipos móveis metálicos.",
+          "D": "Comprovaram que não existiam registros administrativos antes de Alexandria."
+        },
+        "gabarito": "B",
+        "eliminarNo5050": [
+          "A",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Pense na organização física das tabuinhas em estantes reais e nos vocabulários bilíngues sumério-eblaíta.",
+        "pistaArtigo": "Unidade I — Arquivos e bibliotecas do Oriente Antigo."
+      },
+      "verso": {
+        "justificativaCorreta": "O acervo do Palácio G de Ebla demonstrou práticas muito precoces de arquivamento, classificação espacial de suportes em argila e produção de glossários bilíngues para formação de escribas.",
+        "errosDasDemais": {
+          "A": "As bibliotecas públicas britânicas modernas remontam ao século XIX.",
+          "C": "Trata-se de argila cuneiforme do III milênio a.C., não de imprensa.",
+          "D": "Ao contrário, Ebla comprova a existência de arquivos organizados dois milênios antes de Alexandria."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Escrita e dos Registros (Domínio Público)",
+          "localizacao": "Unidade I · Ebla",
+          "trechoOriginal": "O arquivo real de Ebla (III milênio a.C.) preservou milhares de tabuinhas cuneiformes organizadas em prateleiras, abrangendo registros administrativos, tratados e listas lexicais bilíngues.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc1-019",
+      "codigo": "HLRC1-19",
+      "tema": "Bibliotecas Públicas na Roma Antiga",
+      "dificuldade": "media",
+      "enunciado": "Qual característica estrutural marcou as bibliotecas públicas fundadas em Roma a partir do final da República e durante o Império (como a de Asínio Polião e a Biblioteca Ulpia de Trajano)?",
+      "respostaAberta": "A divisão arquitetônica em duas seções separadas — uma para obras em grego e outra para obras em latim — frequentemente integradas a fóruns, templos ou complexos de termas.",
+      "quiz": {
+        "alternativas": {
+          "A": "O empréstimo domiciliar obrigatório de todos os rolos a qualquer viajante.",
+          "B": "A proibição absoluta de manter qualquer obra escrita em língua grega.",
+          "C": "A organização em duas alas complementares (uma grega e outra latina), frequentemente acopladas a templos, fóruns ou termas públicas.",
+          "D": "O uso exclusivo de estantes metálicas climatizadas e fichas eletrônicas."
+        },
+        "gabarito": "C",
+        "eliminarNo5050": [
+          "B",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "A cultura letrada romana era bilíngue e concebia a biblioteca pública como espaço cívico junto a outros equipamentos urbanos.",
+        "pistaArtigo": "Unidade I — Bibliotecas romanas."
+      },
+      "verso": {
+        "justificativaCorreta": "Desde o projeto de Júlio César (concretizado por Asínio Polião em 39 a.C.) até as bibliotecas imperiais (Palatina, Ulpia e as anexas às termas), o modelo romano separava acervos gregos e latinos e articulava leitura, lazer e prestígio estatal.",
+        "errosDasDemais": {
+          "A": "O empréstimo domiciliar era exceção restrita; o acesso era sobretudo de consulta local.",
+          "B": "O grego era língua central da erudição romana e possuía seção própria.",
+          "D": "Estantes metálicas climatizadas e fichas eletrônicas são contemporâneas."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Escrita e dos Registros (Domínio Público)",
+          "localizacao": "Unidade I · Roma Antiga",
+          "trechoOriginal": "As bibliotecas públicas romanas estruturavam-se tipicamente em duas seções — uma grega e outra latina — integradas a fóruns, templos ou termas públicas.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc1-020",
+      "codigo": "HLRC1-20",
+      "tema": "Suportes Cotidianos: Ostraca e Tabuletas de Cera",
+      "dificuldade": "media",
+      "enunciado": "Além do papiro e do pergaminho, para que serviam as tabuletas de cera (tabulae ceratae) e os óstracos (ostraca) na Antiguidade?",
+      "respostaAberta": "Para escrita cotidiana, efêmera e de baixo custo: tabuletas de madeira encerada eram reutilizáveis (rascunhos, escola, contas) e óstracos eram cacos de cerâmica ou pedra usados em recibos, notas e votações.",
+      "quiz": {
+        "alternativas": {
+          "A": "Eram exclusivamente monumentos funerários de grandes dimensões.",
+          "B": "Serviam apenas para embalar livros raros nas viagens marítimas.",
+          "C": "Eram suportes luxuosos reservados apenas a decretos imperiais definitivos.",
+          "D": "Funcionavam como suportes cotidianos e econômicos: tabuletas enceradas reutilizáveis para estudo/rascunhos e óstracos (cacos de cerâmica) para recibos, notas e registros breves."
+        },
+        "gabarito": "D",
+        "eliminarNo5050": [
+          "A",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Pense no equivalente antigo de um caderno de rascunho apagável e de um pedaço de papel de recado barato.",
+        "pistaArtigo": "Unidade I — Suportes efêmeros da Antiguidade."
+      },
+      "verso": {
+        "justificativaCorreta": "Na história dos registros, o suporte caro (papiro/pergaminho) convivia com suportes acessíveis: o estilo metálico ou de osso escrevia e alisava a cera das tabulae ceratae (inclusive reunidas em dípticos e polípticos, ancestrais do códice), enquanto cacos de cerâmica (ostraca) serviam a notas fiscais e até ao ostracismo ateniense.",
+        "errosDasDemais": {
+          "A": "Eram objetos portáteis e de uso diário, não monumentos funerários.",
+          "B": "Sua função era servir de superfície de escrita, não de embalagem.",
+          "C": "Justamente o oposto: eram suportes baratos e informais para a escrita corriqueira."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Escrita e dos Registros (Domínio Público)",
+          "localizacao": "Unidade I · Suportes Efêmeros",
+          "trechoOriginal": "Tabuletas de madeira revestidas de cera (reutilizáveis) e óstracos (cacos de cerâmica ou lascas de pedra) atendiam às demandas escolares, comerciais e cotidianas de escrita na Antiguidade.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc1-021",
+      "codigo": "HLRC1-21",
+      "tema": "Evolução dos Sistemas de Escrita",
+      "dificuldade": "dificil",
+      "enunciado": "Na classificação tipológica dos sistemas de escrita antigos, qual sequência descreve corretamente o movimento de abstração que reduziu milhares de sinais a poucas dezenas de caracteres?",
+      "respostaAberta": "De signos pictográficos/ideográficos e logográficos (associados a objetos e palavras) para sistemas silábicos e consonantal-alfabéticos (associados a unidades sonoras da língua).",
+      "quiz": {
+        "alternativas": {
+          "A": "De signos pictográficos e logográficos (ligados a objetos e palavras) para sistemas fonográficos (silábicos, consonantais e alfabéticos), reduzindo drasticamente o número de signos.",
+          "B": "De alfabetos de 24 letras para sistemas pictográficos com milhares de desenhos.",
+          "C": "De códigos binários digitais para hieróglifos monumentais e depois cuneiforme.",
+          "D": "De sistemas exclusivamente vocálicos para sinais sem vínculo com a fala."
+        },
+        "gabarito": "A",
+        "eliminarNo5050": [
+          "B",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Pense no princípio do rébus (usar o desenho de um objeto pelo seu som) como ponte para a fonetização.",
+        "pistaArtigo": "Unidade I — Fonetização da escrita."
+      },
+      "verso": {
+        "justificativaCorreta": "A introdução do princípio fonético (rébus) permitiu que sinais passassem a notar sílabas e, posteriormente, fonemas isolados (abjad fenício e alfabeto grego), reduzindo o repertório de milhares de caracteres para cerca de duas a três dezenas de letras.",
+        "errosDasDemais": {
+          "B": "Inverte o sentido histórico da simplificação do repertório gráfico.",
+          "C": "Códigos binários digitais são do século XX.",
+          "D": "Não existiram sistemas antigos puramente vocálicos anteriores às consoantes."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Escrita e dos Registros (Domínio Público)",
+          "localizacao": "Unidade I · Tipologia da Escrita",
+          "trechoOriginal": "A fonetização da escrita promoveu a passagem de vastos repertórios pictográficos/logográficos para sistemas silábicos e alfabéticos muito mais econômicos em número de caracteres.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc1-022",
+      "codigo": "HLRC1-22",
+      "tema": "Política de Aquisição da Biblioteca de Alexandria",
+      "dificuldade": "dificil",
+      "enunciado": "Que prática célebre os Ptolomeus adotaram no porto de Alexandria para ampliar o acervo da Biblioteca visando reunir 'todos os livros do mundo'?",
+      "respostaAberta": "Inspecionavam os navios que atracavam no porto, confiscavam os rolos encontrados a bordo para copiá-los no Museu e devolviam as cópias aos proprietários, retendo os originais ('fundo dos navios').",
+      "quiz": {
+        "alternativas": {
+          "A": "Queimavam os livros estrangeiros trazidos por mercadores para preservar apenas textos egípcios.",
+          "B": "Retinham os rolos encontrados nos navios atracados para copiá-los, incorporando os originais ao acervo ('fundo dos navios') e devolvendo as cópias aos viajantes.",
+          "C": "Exigiam que todo marinheiro imprimisse gratuitamente mil exemplares antes de desembarcar.",
+          "D": "Proibiam a entrada de obras gregas e aceitavam somente tabuinhas assírias."
+        },
+        "gabarito": "B",
+        "eliminarNo5050": [
+          "A",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Galeno relata o célebre 'fundo dos navios' (ta ek ploion), estratégia agressiva de desenvolvimento de coleções.",
+        "pistaArtigo": "Unidade I — Desenvolvimento de coleções em Alexandria."
+      },
+      "verso": {
+        "justificativaCorreta": "A política ptolomaica combinava compras diplomáticas, empréstimos (como o dos manuscritos oficiais dos trágicos de Atenas) e a apreensão portuária com cópia, registrando a procedência nos rolos para controle filológico.",
+        "errosDasDemais": {
+          "A": "Alexandria buscava justamente a universalidade do saber, traduzindo e coletando textos estrangeiros.",
+          "C": "Não havia impressão mecânica na Antiguidade helenística.",
+          "D": "O acervo de Alexandria era predominantemente escrito em grego, embora incluísse traduções."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Escrita e dos Registros (Domínio Público)",
+          "localizacao": "Unidade I · Acervo de Alexandria",
+          "trechoOriginal": "Sob os Ptolomeus, a Biblioteca de Alexandria adotou políticas sistemáticas de coleta e cópia, incluindo o registro de rolos recolhidos nos navios que chegavam ao porto.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc1-023",
+      "codigo": "HLRC1-23",
+      "tema": "Colofões e Controle Bibliográfico na Mesopotâmia",
+      "dificuldade": "dificil",
+      "enunciado": "Qual era a função técnica dos colofões gravados ao final das tabuinhas da Biblioteca de Assurbanipal em Nínive?",
+      "respostaAberta": "Registrar metadados essenciais para identificação e ordenação da obra: título (incipit), número da tabuinha na série, nome do escriba, procedência do original copiado e propriedade real.",
+      "quiz": {
+        "alternativas": {
+          "A": "Indicar o preço de venda da tabuinha em feiras populares europeias.",
+          "B": "Substituir o texto principal por imagens decorativas coloridas.",
+          "C": "Fornecer metadados de controle bibliográfico — como incipit (título), numeração na série, nome do escriba, fonte copiada e marca de propriedade do palácio.",
+          "D": "Servir como código de barras óptico para empréstimo automático."
+        },
+        "gabarito": "C",
+        "eliminarNo5050": [
+          "A",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Na falta de folha de rosto, as informações de identificação ficavam gravadas no encerramento da tabuinha.",
+        "pistaArtigo": "Unidade I — Metadados antigos e colofão."
+      },
+      "verso": {
+        "justificativaCorreta": "Os colofões mesopotâmicos funcionavam como registros de controle bibliográfico e de autenticidade: garantiam a sequência correta de séries extensas (como a Epopeia de Gilgamesh) e atestavam a fidelidade da cópia.",
+        "errosDasDemais": {
+          "A": "As tabuinhas pertenciam ao acervo real assírio, não a feiras europeias.",
+          "B": "O colofão era textual e técnico, não decorativo.",
+          "D": "Códigos ópticos são tecnologias digitais modernas."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Escrita e dos Registros (Domínio Público)",
+          "localizacao": "Unidade I · Colofões Antigos",
+          "trechoOriginal": "Os colofões das tabuinhas de Nínive registravam título (incipit), ordem na série, escriba, procedência e posse real, constituindo um dos primeiros sistemas de metadados bibliográficos.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc1-024",
+      "codigo": "HLRC1-24",
+      "tema": "Opistógrafo e Anatomia do Rolo de Papiro",
+      "dificuldade": "dificil",
+      "enunciado": "Na terminologia da história do livro antigo, o que designam respectivamente os termos 'protocolo' (protokollon), 'umbilicus' e 'opistógrafo' no volumen de papiro?",
+      "respostaAberta": "Protocolo é a primeira folha colada do rolo (que protege o início); umbilicus é a haste central em torno da qual o papiro se enrola; opistógrafo é o rolo excepcionalmente escrito nos dois lados (reto e verso).",
+      "quiz": {
+        "alternativas": {
+          "A": "Protocolo é a capa de couro; umbilicus é o índice final; opistógrafo é o livro impresso em papel.",
+          "B": "Protocolo é a tinta vermelha; umbilicus é o selo de cera; opistógrafo é o bibliotecário-chefe.",
+          "C": "Protocolo é o nome do copista; umbilicus é o estilete de junco; opistógrafo é uma tabuinha de argila.",
+          "D": "Protocolo é a primeira folha colada do rolo; umbilicus é a haste em que o rolo gira; opistógrafo é o rolo escrito excepcionalmente no reto e no verso."
+        },
+        "gabarito": "D",
+        "eliminarNo5050": [
+          "A",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Lembre a etimologia grega: 'protos' (primeiro) + 'kolla' (cola); 'opisthen' (atrás) + 'grapho' (escrever).",
+        "pistaArtigo": "Unidade I — Anatomia do volumen."
+      },
+      "verso": {
+        "justificativaCorreta": "A estrutura material do volumen explica vários termos que sobreviveram na Arquivologia e na Biblioteconomia: o protokollon era a folha inicial de abertura/autenticação, o umbilicus facilitava o enrolamento e os opistógrafos representavam reaproveitamento econômico do verso.",
+        "errosDasDemais": {
+          "A": "Capa de couro pertence ao códice e livro impresso não é opistógrafo.",
+          "B": "Tinta vermelha liga-se à rubrica, não ao protocolo.",
+          "C": "Nenhum dos três termos refere-se a pessoas ou argila."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Escrita e dos Registros (Domínio Público)",
+          "localizacao": "Unidade I · Anatomia do Volumen",
+          "trechoOriginal": "No volumen de papiro, protokollon nomeava a primeira folha colada, umbilicus a haste de enrolamento e opistógrafo o rolo escrito excepcionalmente em ambas as faces.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc1-025",
+      "codigo": "HLRC1-25",
+      "tema": "Bíblia, Direito e Difusão do Códice",
+      "dificuldade": "dificil",
+      "enunciado": "Quais dois grupos sociais e intelectuais foram decisivos para acelerar a substituição do rolo pelo códice entre os séculos II e IV d.C.?",
+      "respostaAberta": "As comunidades cristãs primitivas (para reunir e consultar comparativamente as Escrituras com portabilidade) e os juristas romanos (para compilar e localizar rapidamente códigos de leis).",
+      "quiz": {
+        "alternativas": {
+          "A": "As comunidades cristãs primitivas e os juristas romanos, ambos beneficiados pela portabilidade, capacidade condensada e consulta não linear de passagens.",
+          "B": "Os tipógrafos alemães e os enciclopedistas franceses.",
+          "C": "Os escribas sumérios de Uruk e os navegadores portugueses.",
+          "D": "Os bibliotecários da BBC e os editores de jornais industriais."
+        },
+        "gabarito": "A",
+        "eliminarNo5050": [
+          "B",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Pense em quem precisava abrir o livro rapidamente em um trecho numerado (um versículo ou uma lei) durante debates e viagens.",
+        "pistaArtigo": "Unidade I — Adoção social do códice."
+      },
+      "verso": {
+        "justificativaCorreta": "Enquanto a literatura pagã clássica manteve prestígio no rolo de papiro por mais tempo, o cristianismo primitivo adotou precocemente o códice para as Escrituras e o direito romano consolidou o termo 'codex' justamente em grandes compilações jurídicas.",
+        "errosDasDemais": {
+          "B": "Tipógrafos alemães (séc. XV) e enciclopedistas franceses (séc. XVIII) são muito posteriores.",
+          "C": "Sumérios usavam argila e navegadores portugueses pertencem à Era Moderna.",
+          "D": "Instituições contemporâneas, anacrônicas para os séculos II–IV d.C."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Escrita e dos Registros (Domínio Público)",
+          "localizacao": "Unidade I · Consolidação do Códice",
+          "trechoOriginal": "A rápida adoção do códice pelas comunidades cristãs e pelos compiladores de leis romanas impulsionou o declínio definitivo do volumen entre os séculos II e IV d.C.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc1-026",
+      "codigo": "HLRC1-26",
+      "tema": "Queda da Biblioteca de Alexandria — Rigor Historiográfico",
+      "dificuldade": "dificil",
+      "enunciado": "Do ponto de vista historiográfico rigoroso, como deve ser explicado o desaparecimento da Biblioteca de Alexandria?",
+      "respostaAberta": "Não como um único incêndio isolado, mas como um processo gradual de declínio ao longo de séculos, marcado por episódios sucessivos (guerra de César em 48 a.C., crises do séc. III, conflitos no Serapeu em 391 d.C. e perda de financiamento estatal).",
+      "quiz": {
+        "alternativas": {
+          "A": "Como resultado exclusivo de uma única explosão acidental ocorrida em 1455.",
+          "B": "Como um declínio prolongado ao longo de séculos, combinando danos parciais em diferentes conflitos (como 48 a.C., séc. III e 391 d.C.), deterioração física do papiro e corte de mecenato estatal.",
+          "C": "Pela transferência intacta de 100% dos rolos originais para a Biblioteca Nacional do Brasil.",
+          "D": "Porque a Biblioteca de Alexandria nunca existiu e é apenas uma lenda medieval."
+        },
+        "gabarito": "B",
+        "eliminarNo5050": [
+          "A",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Evite o mito simplificador de um único culpado: a preservação de acervos em papiro depende de recópia contínua e apoio institucional.",
+        "pistaArtigo": "Unidade I — Historiografia de Alexandria."
+      },
+      "verso": {
+        "justificativaCorreta": "Os historiadores rejeitam a narrativa de uma única destruição catastrófica: a Biblioteca sofreu perdas em momentos distintos (incêndio no porto sob Júlio César, destruição do bairro real sob Aureliano no séc. III, fechamento do Serapeu sob Teodósio em 391 d.C.) somadas à fragilidade do papiro e ao fim do financiamento imperial.",
+        "errosDasDemais": {
+          "A": "1455 é a época da Bíblia de Gutenberg, milênio depois.",
+          "C": "Nenhum rolo original de Alexandria foi transferido para a Biblioteca Nacional do Brasil.",
+          "D": "A existência da Biblioteca de Alexandria é amplamente atestada por fontes antigas."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Escrita e dos Registros (Domínio Público)",
+          "localizacao": "Unidade I · Declínio de Alexandria",
+          "trechoOriginal": "O desaparecimento da Biblioteca de Alexandria resultou de um processo secular de danos parciais em diferentes conflitos, perda de financiamento público e fragilidade material dos rolos de papiro.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc1-027",
+      "codigo": "HLRC1-27",
+      "tema": "Papiro vs. Pergaminho na Preservação Histórica",
+      "dificuldade": "dificil",
+      "enunciado": "Qual fator material explica por que o pergaminho superou o papiro na preservação de textos na Europa medieval, especialmente em climas úmidos?",
+      "respostaAberta": "O pergaminho é muito mais resistente à umidade, a dobras repetidas em cadernos costurados e à raspagem/correção, enquanto o papiro exigia importação do Egito e deteriorava-se rapidamente em ambientes úmidos.",
+      "quiz": {
+        "alternativas": {
+          "A": "O papiro era proibido por lei em todo o Mediterrâneo desde o ano 100 a.C.",
+          "B": "O pergaminho podia ser fabricado apenas com água da chuva, sem qualquer matéria-prima animal.",
+          "C": "O pergaminho resistia melhor à umidade e às dobras do códice, permitia correções por raspagem e podia ser produzido localmente em toda a Europa, sem depender das rotas do Egito.",
+          "D": "O papiro não aceitava nenhum tipo de tinta à base de carbono."
+        },
+        "gabarito": "C",
+        "eliminarNo5050": [
+          "A",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Considere tanto a geopolítica do abastecimento (Egito) quanto a resistência mecânica às dobras de um livro costurado.",
+        "pistaArtigo": "Unidade I — Transição de suportes materiais."
+      },
+      "verso": {
+        "justificativaCorreta": "O papiro ressecava e quebrava ao ser dobrado repetidamente e apodrecia na umidade europeia; além disso, o abastecimento dependia do Egito. O pergaminho podia ser fabricado localmente onde houvesse rebanhos e suportava séculos de manuseio em códice.",
+        "errosDasDemais": {
+          "A": "Não houve proibição legal universal do papiro em 100 a.C.; ele continuou usado por séculos.",
+          "B": "O pergaminho depende diretamente de peles animais.",
+          "D": "A tinta de carbono (fuligem e goma) era justamente a tinta tradicional do papiro."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Escrita e dos Registros (Domínio Público)",
+          "localizacao": "Unidade I · Durabilidade de Suportes",
+          "trechoOriginal": "A superior resistência do pergaminho à umidade e às dobras do códice, somada à possibilidade de produção local na Europa, assegurou sua predominância sobre o papiro importado do Egito.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc1-028",
+      "codigo": "HLRC1-28",
+      "tema": "Filologia e Crítica Textual em Alexandria",
+      "dificuldade": "dificil",
+      "enunciado": "Além de armazenar rolos, qual papel intelectual os eruditos do Museu de Alexandria (como Zenódoto, Aristófanes de Bizâncio e Aristarco) desempenharam na história dos registros do conhecimento?",
+      "respostaAberta": "Inauguraram a crítica textual sistemática: comparavam múltiplas versões manuscritas de uma obra (como os poemas de Homero), corrigiam erros de cópia e introduziram sinais críticos, acentos e divisões em cantos.",
+      "quiz": {
+        "alternativas": {
+          "A": "Criaram a impressão offset colorida e o formato digital PDF.",
+          "B": "Proibiram a comparação de manuscritos para evitar qualquer revisão de textos antigos.",
+          "C": "Atuaram apenas como guardas armados sem ler ou organizar os textos.",
+          "D": "Desenvolveram a filologia e a crítica textual, cotejando variantes manuscritas, estabelecendo edições confiáveis e criando sinais diacríticos e divisões textuais."
+        },
+        "gabarito": "D",
+        "eliminarNo5050": [
+          "A",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Na cultura manuscrita, cada cópia introduz erros; os bibliotecários alexandrinos criaram métodos para depurar os textos.",
+        "pistaArtigo": "Unidade I — Filologia alexandrina."
+      },
+      "verso": {
+        "justificativaCorreta": "Os bibliotecários de Alexandria fundaram o trabalho editorial científico: ao confrontar cópias divergentes de Homero e outros autores, criaram aparatos críticos (como o óbelo para versos suspeitos) e sinais de acentuação e pontuação para preservar a leitura correta.",
+        "errosDasDemais": {
+          "A": "São tecnologias dos séculos XX e XXI.",
+          "B": "A comparação de manuscritos era justamente o núcleo do método filológico alexandrino.",
+          "C": "Os diretores de Alexandria eram grandes eruditos, filólogos e cientistas (como Eratóstenes)."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Escrita e dos Registros (Domínio Público)",
+          "localizacao": "Unidade I · Crítica Textual",
+          "trechoOriginal": "Os bibliotecários do Museu de Alexandria fundaram a crítica textual, comparando cópias divergentes, estabelecendo edições de referência e desenvolvendo sinais críticos e diacríticos.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc1-029",
+      "codigo": "HLRC1-29",
+      "tema": "Comércio de Livros e Librarii em Roma",
+      "dificuldade": "dificil",
+      "enunciado": "Na Roma Antiga, como funcionavam as oficinas de multiplicação de livros antes da imprensa (como a de Ático, amigo de Cícero)?",
+      "respostaAberta": "Por meio da cópia manuscrita organizada em oficinas com vários escribas (librarii) — frequentemente escravizados instruídos ou libertos — que copiavam obras a partir de um exemplar ou sob ditado simultâneo.",
+      "quiz": {
+        "alternativas": {
+          "A": "Por oficinas de cópia manuscrita com equipes de escribas (librarii) que multiplicavam rolos simultaneamente, viabilizando livrarias (tabernae librariae) no espaço urbano.",
+          "B": "Por máquinas tipográficas movidas a vapor instaladas no Fórum Romano.",
+          "C": "Por distribuição estatal gratuita de códices impressos a todos os camponeses.",
+          "D": "Exclusivamente por monges beneditinos antes da existência do cristianismo."
+        },
+        "gabarito": "A",
+        "eliminarNo5050": [
+          "B",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Mesmo sem imprensa mecânica, Roma conheceu um ativo mercado editorial manuscrito.",
+        "pistaArtigo": "Unidade I — Mercado do livro em Roma."
+      },
+      "verso": {
+        "justificativaCorreta": "Em Roma, editores-livreiros organizavam a produção em escala manuscrita com equipes de librarii e vendiam rolos nas tabernae librariae, embora sem proteção moderna de direitos autorais patrimoniais.",
+        "errosDasDemais": {
+          "B": "Prensas a vapor surgiram somente no século XIX.",
+          "C": "Não havia impressão nem distribuição universal gratuita no Império Romano.",
+          "D": "A Ordem Beneditina surgiu apenas no século VI d.C., na Idade Média."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Escrita e dos Registros (Domínio Público)",
+          "localizacao": "Unidade I · Edição Manuscrita Romana",
+          "trechoOriginal": "Na Roma Antiga, oficinas com equipes de escribas (librarii) multiplicavam obras manuscritas para abastecer bibliotecas particulares e livrarias (tabernae librariae).",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc1-030",
+      "codigo": "HLRC1-30",
+      "tema": "Oralidade Secundária e Leitura Pública na Antiguidade",
+      "dificuldade": "dificil",
+      "enunciado": "Como se articulavam escrita e oralidade nos recitais públicos (recitationes) e nos banquetes letrados da Antiguidade greco-romana?",
+      "respostaAberta": "A escrita não eliminou a oralidade: os livros eram frequentemente compostos para serem ouvidos em leituras públicas por leitores especializados (anagnostes ou lectores), tornando a recepção textual uma experiência coletiva e sonora.",
+      "quiz": {
+        "alternativas": {
+          "A": "A partir do século V a.C., era ilegal ler qualquer texto em voz alta em público.",
+          "B": "A cultura escrita convivia estreitamente com a oralidade: obras eram divulgadas em leituras coletivas (recitationes) conduzidas pelo autor ou por leitores treinados (lectores).",
+          "C": "Apenas textos científicos podiam ser lidos em voz alta, jamais poesia ou história.",
+          "D": "Os livros antigos só eram lidos individualmente em cabines à prova de som."
+        },
+        "gabarito": "B",
+        "eliminarNo5050": [
+          "A",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Lembre que mesmo autores célebres testavam suas obras lendo-as em voz alta para plateias convidadas.",
+        "pistaArtigo": "Unidade I — Leitura coletiva na Antiguidade."
+      },
+      "verso": {
+        "justificativaCorreta": "Na Antiguidade, a fronteira entre oral e escrito era porosa: a leitura em voz alta em círculos sociais (symposia gregos, recitationes romanas) funcionava como meio de publicação, avaliação crítica e acesso ao texto mesmo por quem não dominava a leitura autônoma.",
+        "errosDasDemais": {
+          "A": "A leitura pública em voz alta era valorizada e amplamente praticada.",
+          "C": "Poesia, tragédia, oratória e historiografia eram gêneros intensamente lidos em voz alta.",
+          "D": "Cabines isoladas de leitura silenciosa não existiam na Antiguidade."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Escrita e dos Registros (Domínio Público)",
+          "localizacao": "Unidade I · Oralidade e Leitura Pública",
+          "trechoOriginal": "Na Antiguidade greco-romana, a publicação e a recepção de livros passavam frequentemente por leituras públicas em voz alta (recitationes), integrando escrita e performance sonora.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    }
+  ]
+}

@@ -1,0 +1,1257 @@
+{
+  "schemaVersion": "1.0.0",
+  "baralho": {
+    "id": "hlrc-u3-modernidade-digital",
+    "titulo": "História da Leitura e dos Registros — Unidade III: Industrialização, Documentação e Era Digital",
+    "disciplina": "História da Leitura e dos Registros do Conhecimento",
+    "periodo": "Graduação · Biblioteconomia",
+    "prova": "Unidade III",
+    "artigoBase": {
+      "referencia": "Síntese autoral em domínio público baseada na historiografia da imprensa industrial, bibliotecas públicas, organização moderna do conhecimento (Dewey, Cutter, Otlet, Ranganathan), cultura digital, preservação digital e legislação de domínio público.",
+      "observacao": "Conteúdo 100% livre de direitos autorais de terceiros; ideal para Quiz, Flashcard (Feynman), Simulado e Cruzadas."
+    },
+    "tags": [
+      "industrialização",
+      "paul otlet",
+      "documentação",
+      "cdd",
+      "hipertexto",
+      "web",
+      "preservação digital",
+      "domínio público"
+    ],
+    "atualizadoEm": "2026-12-19"
+  },
+  "cartas": [
+    {
+      "id": "hlrc3-001",
+      "codigo": "HLRC3-01",
+      "tema": "Revolução Industrial na Imprensa",
+      "dificuldade": "facil",
+      "enunciado": "Qual inovação de Friedrich Koenig, adotada pelo jornal londrino The Times em 1814, inaugurou a produção industrial em massa de impressos no século XIX?",
+      "respostaAberta": "A prensa cilíndrica movida a vapor, que multiplicou rapidamente a velocidade de tiragem por hora em comparação às prensas manuais.",
+      "quiz": {
+        "alternativas": {
+          "A": "A prensa cilíndrica movida a vapor, que acelerou drasticamente a tiragem de jornais e livros.",
+          "B": "O estilete de junco em argila úmida.",
+          "C": "O leitor portátil de tinta eletrônica (e-ink).",
+          "D": "A cópia manuscrita em scriptoria monásticos."
+        },
+        "gabarito": "A",
+        "eliminarNo5050": [
+          "B",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "A força muscular do tipógrafo foi substituída pela máquina a vapor típica da Revolução Industrial.",
+        "pistaArtigo": "Unidade III — Industrialização do livro (séc. XIX)."
+      },
+      "verso": {
+        "justificativaCorreta": "Em novembro de 1814, a prensa cilíndrica a vapor de Koenig imprimiu mais de mil folhas por hora para o The Times, rompendo o ritmo artesanal que vigorava desde Gutenberg.",
+        "errosDasDemais": {
+          "B": "Refere-se à escrita cuneiforme da Mesopotâmia.",
+          "C": "Leitores de e-ink surgiram apenas no final do século XX / início do século XXI.",
+          "D": "Scriptoria monásticos pertencem à Idade Média."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia Industrial do Livro (Domínio Público)",
+          "localizacao": "Unidade III · Imprensa a Vapor (1814)",
+          "trechoOriginal": "A adoção da prensa cilíndrica movida a vapor de Friedrich Koenig pelo The Times em 1814 marcou a passagem da imprensa artesanal para a produção industrial em massa.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc3-002",
+      "codigo": "HLRC3-02",
+      "tema": "Papel de Polpa de Madeira",
+      "dificuldade": "facil",
+      "enunciado": "Por que a substituição dos trapos de linho e algodão pela polpa de madeira na fabricação industrial de papel (século XIX) transformou o mercado editorial e trouxe um desafio de preservação?",
+      "respostaAberta": "Barateou enormemente o papel e viabilizou tiragens populares massivas, mas a presença de lignina e processos ácidos provocou amarelecimento e fragilização acelerada dos livros dos séculos XIX e XX.",
+      "quiz": {
+        "alternativas": {
+          "A": "Tornou o papel tão caro que apenas reis podiam comprar livros.",
+          "B": "Barateou o custo e viabilizou edições de massa, mas introduziu acidez e lignina que aceleraram a deterioração física dos livros.",
+          "C": "Tornou todos os livros à prova de fogo e de umidade por dez mil anos.",
+          "D": "Impediu completamente a impressão de jornais diários."
+        },
+        "gabarito": "B",
+        "eliminarNo5050": [
+          "A",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Em bibliotecas históricas, livros do século XVI em papel de trapo costumam estar mais brancos e flexíveis que livros de 1920 em papel ácido.",
+        "pistaArtigo": "Unidade III — Papel industrial e preservação."
+      },
+      "verso": {
+        "justificativaCorreta": "Enquanto o papel de trapos de linho/algodão tinha fibras longas e alcalinas muito duráveis, o papel de polpa mecânica de madeira barateou o livro, mas originou o grande problema da 'fragilidade do papel ácido' nas bibliotecas modernas.",
+        "errosDasDemais": {
+          "A": "Ocorreu o contrário: o papel de madeira reduziu drasticamente os custos.",
+          "C": "Ao contrário, o papel ácido deteriora-se em décadas (torna-se quebradiço).",
+          "D": "O papel barato de polpa de madeira foi justamente o motor da explosão dos jornais populares."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia do Papel e Conservação (Domínio Público)",
+          "localizacao": "Unidade III · Papel de Polpa de Madeira",
+          "trechoOriginal": "A fabricação industrial de papel a partir de polpa de madeira no século XIX democratizou o preço do impresso, mas a acidez e a lignina criaram severos desafios de conservação em bibliotecas.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc3-003",
+      "codigo": "HLRC3-03",
+      "tema": "Linotipo (1886)",
+      "dificuldade": "facil",
+      "enunciado": "O que foi a máquina Linotipo, patenteada por Ottmar Mergenthaler na década de 1880, e qual seu efeito na produção de livros e jornais?",
+      "respostaAberta": "Uma máquina de composição tipográfica operada por teclado que fundia linhas inteiras de texto em metal quente ('line o' type'), eliminando a composição manual letra por letra.",
+      "quiz": {
+        "alternativas": {
+          "A": "Um software de editoração eletrônica lançado em 1995.",
+          "B": "Um catálogo em fichas perfuradas usado na Biblioteca de Alexandria.",
+          "C": "Uma máquina de composição por teclado que fundia linhas inteiras de tipos metálicos, revolucionando a velocidade de produção de jornais e livros.",
+          "D": "Uma tinta especial feita de papiro triturado."
+        },
+        "gabarito": "C",
+        "eliminarNo5050": [
+          "A",
+          "B"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Seu nome vem da expressão inglesa 'line of type' (linha inteira de tipos).",
+        "pistaArtigo": "Unidade III — Composição mecânica (séc. XIX)."
+      },
+      "verso": {
+        "justificativaCorreta": "Até a Linotipo (1886), embora a impressão já fosse mecânica, cada letra ainda era montada manualmente pelo compositor; mecanizar a composição completou a industrialização da palavra impressa.",
+        "errosDasDemais": {
+          "A": "É uma máquina mecânica do século XIX, não software da década de 1990.",
+          "B": "Alexandria pertence à Antiguidade.",
+          "D": "Não era uma tinta, mas um equipamento tipográfico."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia Técnica da Imprensa (Domínio Público)",
+          "localizacao": "Unidade III · Linotipo",
+          "trechoOriginal": "Patenteada por Ottmar Mergenthaler na década de 1880, a Linotipo mecanizou a composição tipográfica por teclado, fundindo linhas completas em metal e acelerando a imprensa de massa.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc3-004",
+      "codigo": "HLRC3-04",
+      "tema": "Classificação Decimal de Dewey (1876)",
+      "dificuldade": "facil",
+      "enunciado": "Qual princípio organizacional Melvil Dewey consolidou ao publicar a Classificação Decimal de Dewey (CDD) em 1876?",
+      "respostaAberta": "A localização relativa dos livros nas estantes por assunto (em dez grandes classes decimais de 000 a 999), substituindo a localização fixa ligada a uma prateleira imutável.",
+      "quiz": {
+        "alternativas": {
+          "A": "A ordenação fixa por ordem de chegada e tamanho físico do livro na prateleira.",
+          "B": "A proibição de usar números decimais na organização de bibliotecas.",
+          "C": "A separação dos livros exclusivamente pela cor da encadernação.",
+          "D": "A localização relativa por assunto em dez classes decimais (000–999), permitindo expandir a coleção sem renumerar toda a biblioteca."
+        },
+        "gabarito": "D",
+        "eliminarNo5050": [
+          "B",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Na localização fixa, mudar um livro de estante mudava seu número; na relativa, o número acompanha o assunto do livro.",
+        "pistaArtigo": "Unidade III — Organização moderna do conhecimento (Dewey, 1876)."
+      },
+      "verso": {
+        "justificativaCorreta": "Em 1876 (obra em domínio público — Dewey faleceu em 1931), a CDD revolucionou as bibliotecas ao vincular a notação ao assunto do documento e não ao endereço físico da prateleira, permitindo crescimento contínuo do acervo.",
+        "errosDasDemais": {
+          "A": "A localização fixa por prateleira era justamente o modelo antigo superado por Dewey.",
+          "B": "A notação decimal hierárquica é a marca registrada da CDD.",
+          "C": "Cor da encadernação não é critério temático de classificação bibliográfica."
+        },
+        "fonteArtigo": {
+          "referencia": "DEWEY, Melvil. A Classification and Subject Index for Cataloguing and Arranging the Books and Pamphlets of a Library (1876 — Domínio Público)",
+          "localizacao": "Unidade III · CDD (1876)",
+          "trechoOriginal": "Lançada por Melvil Dewey em 1876, a Classificação Decimal dividiu o saber em dez classes (000–999) e consagrou a localização relativa por assunto nas estantes.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc3-005",
+      "codigo": "HLRC3-05",
+      "tema": "Paul Otlet, Henri La Fontaine e a Documentação",
+      "dificuldade": "facil",
+      "enunciado": "Qual movimento intelectual e técnico foi impulsionado pelos juristas belgas Paul Otlet e Henri La Fontaine a partir da fundação do Instituto Internacional de Bibliografia (IIB) em 1895?",
+      "respostaAberta": "A Documentação moderna, voltada à organização universal de todos os registros do conhecimento — inclusive além do livro impresso — por meio do Repertório Bibliográfico Universal (RBU) e da Classificação Decimal Universal (CDU).",
+      "quiz": {
+        "alternativas": {
+          "A": "A Documentação, propondo a organização universal de livros e documentos de qualquer suporte, o Repertório Bibliográfico Universal (RBU) e a criação da CDU.",
+          "B": "O fechamento de todas as bibliotecas públicas europeias no século XIX.",
+          "C": "A volta exclusiva aos rolos de papiro em língua grega.",
+          "D": "A invenção comercial da televisão em cores."
+        },
+        "gabarito": "A",
+        "eliminarNo5050": [
+          "B",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Eles sonhavam reunir em fichas padronizadas (12,5 × 7,5 cm) todo o conhecimento registrado pela humanidade no Mundaneum.",
+        "pistaArtigo": "Unidade III — Nascimento da Documentação (Otlet e La Fontaine)."
+      },
+      "verso": {
+        "justificativaCorreta": "Paul Otlet (1868–1944) e Henri La Fontaine (1854–1943) — ambos em domínio público — expandiram o horizonte bibliográfico tradicional para abranger artigos, fotografias, filmes, mapas, discos e objetos, fundando as bases da Documentação e influenciando a Ciência da Informação.",
+        "errosDasDemais": {
+          "B": "Eles lutaram justamente pela cooperação internacional e acesso universal ao conhecimento.",
+          "C": "Ao contrário, incorporaram tecnologias modernas como fichas padronizadas e microfilme.",
+          "D": "Otlet vislumbrou redes de consulta à distância, mas não inventou a TV em cores comercial."
+        },
+        "fonteArtigo": {
+          "referencia": "OTLET, Paul. Traité de Documentation (1934 — Domínio Público)",
+          "localizacao": "Unidade III · Documentação",
+          "trechoOriginal": "A partir do IIB (1895), Paul Otlet e Henri La Fontaine estruturaram a Documentação, o Repertório Bibliográfico Universal (RBU) e a CDU, ampliando o conceito de documento para além do livro.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc3-006",
+      "codigo": "HLRC3-06",
+      "tema": "Microfilme e Reprografia no Século XX",
+      "dificuldade": "facil",
+      "enunciado": "Qual problema prático das bibliotecas e arquivos do século XX o uso do microfilme buscou resolver?",
+      "respostaAberta": "Reduzir drasticamente o espaço físico de armazenamento e preservar o conteúdo de acervos volumosos ou frágeis (especialmente jornais em papel ácido), facilitando também a reprodução e o intercâmbio à distância.",
+      "quiz": {
+        "alternativas": {
+          "A": "Substituir o alfabeto latino por sinais cuneiformes.",
+          "B": "Economizar espaço físico de armazenamento e preservar o conteúdo de documentos frágeis e volumosos (como jornais em papel ácido) em suporte fotográfico miniaturizado.",
+          "C": "Eliminar a necessidade de qualquer aparelho de leitura ou ampliação.",
+          "D": "Imprimir livros coloridos em relevo para uso sem luz."
+        },
+        "gabarito": "B",
+        "eliminarNo5050": [
+          "A",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Pense em décadas de edições de um jornal diário que ocupariam dezenas de estantes e estão se desfazendo em papel ácido.",
+        "pistaArtigo": "Unidade III — Microfilmagem e conservação."
+      },
+      "verso": {
+        "justificativaCorreta": "A microfilmagem (já defendida por Otlet e Goldschmidt no início do século XX e consolidada a partir dos anos 1930) permitiu compactar enormes hemerotecas e preservar informações ameaçadas pela acidez do papel, sendo ainda hoje reconhecida por sua estabilidade de longo prazo quando bem acondicionada.",
+        "errosDasDemais": {
+          "A": "O microfilme fotografa o documento original sem alterar o sistema de escrita.",
+          "C": "O microfilme depende de leitores ópticos ampliadores para visualização.",
+          "D": "Trata-se de reprodução fotográfica miniaturizada, não impressão tátil em relevo."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Documentação e Reprografia (Domínio Público)",
+          "localizacao": "Unidade III · Microfilme",
+          "trechoOriginal": "No século XX, o microfilme tornou-se tecnologia estratégica para compactar grandes acervos, preservar jornais de papel ácido e viabilizar o intercâmbio de cópias entre instituições.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc3-007",
+      "codigo": "HLRC3-07",
+      "tema": "Projeto Gutenberg (1971)",
+      "dificuldade": "facil",
+      "enunciado": "Qual marco histórico dos registros digitais foi inaugurado em 1971 por Michael Hart ao digitar e disponibilizar eletronicamente a Declaração de Independência dos Estados Unidos?",
+      "respostaAberta": "O Projeto Gutenberg, iniciativa pioneira de biblioteca digital dedicada à criação e distribuição gratuita de livros eletrônicos (e-books) de obras em domínio público.",
+      "quiz": {
+        "alternativas": {
+          "A": "A fundação da Biblioteca de Alexandria no Egito.",
+          "B": "A invenção da prensa de tipos móveis metálicos em Mainz.",
+          "C": "O Projeto Gutenberg, biblioteca digital pioneira dedicada a disponibilizar gratuitamente textos eletrônicos de obras em domínio público.",
+          "D": "A publicação da primeira edição impressa da Encyclopédie."
+        },
+        "gabarito": "C",
+        "eliminarNo5050": [
+          "A",
+          "B"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "O nome homenageia o inventor da imprensa europeia, transferindo sua missão de difusão para o ambiente computacional.",
+        "pistaArtigo": "Unidade III — Origem dos livros digitais."
+      },
+      "verso": {
+        "justificativaCorreta": "Iniciado em julho de 1971 na Universidade de Illinois, o Projeto Gutenberg antecipou em décadas o mercado de e-books, apostando em formatos de texto aberto e simples para garantir longevidade e acesso universal a obras em domínio público.",
+        "errosDasDemais": {
+          "A": "Alexandria é do século III a.C.",
+          "B": "A prensa de Gutenberg é de meados do século XV.",
+          "D": "A Encyclopédie foi publicada entre 1751 e 1772."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia das Bibliotecas Digitais (Domínio Público)",
+          "localizacao": "Unidade III · Projeto Gutenberg (1971)",
+          "trechoOriginal": "Fundado em 1971 por Michael Hart, o Projeto Gutenberg inaugurou a difusão gratuita de livros eletrônicos em formatos simples a partir de acervos em domínio público.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc3-008",
+      "codigo": "HLRC3-08",
+      "tema": "World Wide Web (1989–1991)",
+      "dificuldade": "facil",
+      "enunciado": "O que Tim Berners-Lee propôs no CERN em 1989 e colocou em funcionamento em 1990–1991, transformando radicalmente o acesso e a publicação de registros do conhecimento?",
+      "respostaAberta": "A World Wide Web (WWW), um sistema global de documentos hipertextuais interligados sobre a Internet por meio de URLs, protocolo HTTP e linguagem HTML.",
+      "quiz": {
+        "alternativas": {
+          "A": "A primeira máquina de papel contínuo Fourdrinier.",
+          "B": "O catálogo impresso em 120 rolos de papiro.",
+          "C": "A Classificação Decimal Universal em fichas de cartolina.",
+          "D": "A World Wide Web (WWW), integrando Internet e hipertexto por meio de padrões abertos como URL, HTTP e HTML."
+        },
+        "gabarito": "D",
+        "eliminarNo5050": [
+          "A",
+          "B"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Seu propósito inicial era justamente resolver o problema informacional de compartilhar documentos entre pesquisadores do CERN.",
+        "pistaArtigo": "Unidade III — Web e cultura digital."
+      },
+      "verso": {
+        "justificativaCorreta": "Ao combinar a infraestrutura de rede da Internet com o hipertexto e liberar os padrões (HTTP, HTML, URL) sem cobrança de royalties em 1993, a Web converteu-se no maior ambiente mundial de publicação, ligação e recuperação de registros.",
+        "errosDasDemais": {
+          "A": "Fourdrinier é uma invenção industrial de papel do início do século XIX.",
+          "B": "Trata-se dos Pinakes de Calímaco na Antiguidade.",
+          "C": "A CDU em fichas foi desenvolvida por Otlet e La Fontaine na virada do século XIX para o XX."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Web e Informação Digital (Domínio Público)",
+          "localizacao": "Unidade III · World Wide Web",
+          "trechoOriginal": "Proposta por Tim Berners-Lee em 1989 no CERN, a World Wide Web uniu Internet e hipertexto por meio de URL, HTTP e HTML, revolucionando o acesso global aos registros do conhecimento.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc3-009",
+      "codigo": "HLRC3-09",
+      "tema": "Hipertexto e Leitura Não Linear",
+      "dificuldade": "facil",
+      "enunciado": "Qual característica define essencialmente o hipertexto — termo cunhado por Ted Nelson em 1965 e popularizado pela Web — em comparação com a leitura estritamente linear?",
+      "respostaAberta": "A organização do texto em nós interligados por vínculos (links) que permitem ao leitor navegar de forma não linear, associativa e multidirecional entre documentos e mídias.",
+      "quiz": {
+        "alternativas": {
+          "A": "A interconexão de blocos textuais e multimídia por links, viabilizando percursos não lineares e associativos escolhidos pelo leitor.",
+          "B": "A exigência de ler um texto obrigatoriamente da primeira à última palavra sem pular nenhuma linha.",
+          "C": "A impressão exclusiva de textos com letras gigantes em cartazes de rua.",
+          "D": "A eliminação de qualquer ligação entre fontes citadas e documentos originais."
+        },
+        "gabarito": "A",
+        "eliminarNo5050": [
+          "B",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Pense na diferença entre seguir a sequência fixa de um rolo e saltar instantaneamente de uma referência para outra por um clique.",
+        "pistaArtigo": "Unidade III — Hipertexto e leitura digital."
+      },
+      "verso": {
+        "justificativaCorreta": "Embora dispositivos de consulta não linear já existissem no códice (índices, notas de rodapé, remissivas da Encyclopédie), o hipertexto digital tornou a ligação entre textos instantânea, dinâmica e capaz de integrar áudio, imagem e vídeo.",
+        "errosDasDemais": {
+          "B": "Descreve a leitura estritamente sequencial, oposta à lógica hipertextual.",
+          "C": "O prefixo 'hiper' não se refere ao tamanho físico da fonte, mas à estrutura além da linearidade.",
+          "D": "O hipertexto justamente potencializa a ligação direta entre citações e documentos."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Leitura Digital (Domínio Público)",
+          "localizacao": "Unidade III · Hipertexto",
+          "trechoOriginal": "Cunhado por Ted Nelson em 1965, o hipertexto estrutura informações em nós ligados por conexões eletrônicas, expandindo a leitura não linear e associativa.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc3-010",
+      "codigo": "HLRC3-10",
+      "tema": "Direito Autoral e Domínio Público no Brasil",
+      "dificuldade": "facil",
+      "enunciado": "Segundo a Lei Brasileira de Direitos Autorais (Lei nº 9.610/1998), qual é a regra geral de duração dos direitos patrimoniais de uma obra literária ou científica antes de sua entrada em domínio público?",
+      "respostaAberta": "70 anos contados a partir de 1º de janeiro do ano subsequente ao do falecimento do autor.",
+      "quiz": {
+        "alternativas": {
+          "A": "5 anos contados da data de compra do livro na livraria.",
+          "B": "70 anos contados de 1º de janeiro do ano subsequente ao do falecimento do autor.",
+          "C": "Proteção perpétua e infinita: nenhuma obra entra jamais em domínio público no Brasil.",
+          "D": "Apenas 12 meses após a primeira impressão."
+        },
+        "gabarito": "B",
+        "eliminarNo5050": [
+          "A",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "O prazo começa a contar em 1º de janeiro do ano seguinte à morte do autor (art. 41 da Lei nº 9.610/1998).",
+        "pistaArtigo": "Unidade III — Domínio público e legislação brasileira."
+      },
+      "verso": {
+        "justificativaCorreta": "Conforme o art. 41 da Lei nº 9.610/1998, os direitos patrimoniais perduram por 70 anos a partir de 1º de janeiro do ano seguinte ao falecimento do autor; já o art. 8º exclui da proteção ideias, fatos históricos e sistemas em si, protegendo apenas a forma de expressão.",
+        "errosDasDemais": {
+          "A": "O prazo vincula-se ao falecimento do autor, não à compra de exemplares.",
+          "C": "Os direitos patrimoniais são temporários; apenas os direitos morais de paternidade e integridade permanecem defendidos.",
+          "D": "O prazo legal é de 70 anos pós-morte, não 12 meses."
+        },
+        "fonteArtigo": {
+          "referencia": "BRASIL. Lei nº 9.610, de 19 de fevereiro de 1998 (Arts. 8º e 41 — Legislação Federal)",
+          "localizacao": "Unidade III · Domínio Público",
+          "trechoOriginal": "Na Lei nº 9.610/1998, os direitos patrimoniais do autor vigoram por 70 anos a contar de 1º de janeiro do ano seguinte ao seu falecimento, entrando então a obra em domínio público; ideias e fatos históricos não são protegidos.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc3-011",
+      "codigo": "HLRC3-11",
+      "tema": "Bibliotecas Públicas Modernas (Século XIX)",
+      "dificuldade": "media",
+      "enunciado": "Qual transformação institucional foi simbolizada pelo Public Libraries Act britânico de 1850 e pelos movimentos congêneres nos Estados Unidos e na Europa do século XIX?",
+      "respostaAberta": "A consolidação da biblioteca pública moderna financiada por impostos locais, gratuita, aberta a toda a população (e não apenas a elites ou sócios pagantes) e voltada à educação continuada e cidadania.",
+      "quiz": {
+        "alternativas": {
+          "A": "A proibição do acesso de trabalhadores e mulheres às bibliotecas urbanas.",
+          "B": "A substituição de todas as bibliotecas por arquivos secretos militares.",
+          "C": "O surgimento da biblioteca pública mantida por recursos públicos locais, gratuita e aberta a todos os cidadãos, rompendo o modelo restrito de clubes de assinatura.",
+          "D": "A cobrança obrigatória de joia de ouro para retirar qualquer livro emprestado."
+        },
+        "gabarito": "C",
+        "eliminarNo5050": [
+          "A",
+          "B"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Antes de meados do século XIX, predominavam bibliotecas eruditas, privadas ou gabinetes de leitura pagos por assinatura.",
+        "pistaArtigo": "Unidade III — Democratização das bibliotecas públicas."
+      },
+      "verso": {
+        "justificativaCorreta": "A urbanização, a expansão da escolarização e a industrialização do livro no século XIX criaram as condições para a biblioteca pública gratuita financiada por tributação municipal — marco que redefiniu o papel social do bibliotecário.",
+        "errosDasDemais": {
+          "A": "O movimento das bibliotecas públicas buscou justamente incluir operários, mulheres e jovens leitores.",
+          "B": "Tratava-se de equipamento cívico e educacional aberto, não arquivo militar.",
+          "D": "A gratuidade de acesso era princípio central da nova legislação."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia das Bibliotecas Públicas (Domínio Público)",
+          "localizacao": "Unidade III · Bibliotecas Públicas (1850)",
+          "trechoOriginal": "O Public Libraries Act (1850) consolidou o modelo da biblioteca pública financiada por impostos locais, gratuita e aberta a toda a comunidade.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc3-012",
+      "codigo": "HLRC3-12",
+      "tema": "Folhetim e Massificação da Leitura no Século XIX",
+      "dificuldade": "media",
+      "enunciado": "Como o gênero do romance-folhetim publicado em rodapés de jornais no século XIX (na França, na Inglaterra e no Brasil) influenciou os hábitos de leitura?",
+      "respostaAberta": "Barateou o acesso à ficção, criou expectativa episódica ('continua no próximo número'), atraiu novos públicos — incluindo mulheres e camadas urbanas médias — e integrou leitura individual e comentários coletivos cotidianos.",
+      "quiz": {
+        "alternativas": {
+          "A": "Restringiu a leitura exclusivamente a tratados de latim dentro das universidades.",
+          "B": "Impediu que escritores brasileiros publicassem romances no país.",
+          "C": "Eliminou o uso de capítulos nos romances modernos.",
+          "D": "Aproximou a literatura do cotidiano urbano por meio de capítulos seriados em jornais baratos, formando novos leitores e estimulando a leitura acompanhada e comentada em grupo."
+        },
+        "gabarito": "D",
+        "eliminarNo5050": [
+          "A",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Grandes clássicos brasileiros (como obras de José de Alencar e Machado de Assis) nasceram primeiro em rodapés de jornais.",
+        "pistaArtigo": "Unidade III — Imprensa periódica e folhetim."
+      },
+      "verso": {
+        "justificativaCorreta": "O rodapé do jornal (feuilleton) combinou a escala da prensa industrial com narrativas seriadas de suspense, funcionando como grande escola de formação de público leitor no século XIX.",
+        "errosDasDemais": {
+          "A": "Os folhetins eram escritos em línguas vernáculas acessíveis ao grande público urbano.",
+          "B": "Pelo contrário, viabilizaram a carreira e a circulação dos principais romancistas brasileiros do séc. XIX.",
+          "C": "A lógica do folhetim justamente reforçou a divisão em capítulos curtos com gancho final."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Leitura no Século XIX (Domínio Público)",
+          "localizacao": "Unidade III · Folhetim",
+          "trechoOriginal": "Os romances-folhetins publicados em rodapés de jornais no século XIX baratearam o acesso à ficção, ampliaram o público leitor urbano e moldaram a narrativa seriada em capítulos.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc3-013",
+      "codigo": "HLRC3-13",
+      "tema": "Traité de Documentation de Paul Otlet (1934)",
+      "dificuldade": "media",
+      "enunciado": "Em seu Traité de Documentation (1934), como Paul Otlet ampliou a noção tradicional de 'livro' e 'documento'?",
+      "respostaAberta": "Propôs que qualquer suporte material capaz de registrar, representar ou transmitir informação e evidência — textos, artigos, mapas, fotografias, filmes, discos, selos e objetos tridimensionais de museu — constitui um documento passível de organização.",
+      "quiz": {
+        "alternativas": {
+          "A": "Expandiu o conceito de documento para incluir qualquer registro material de conhecimento — de artigos e fotografias a discos, filmes e objetos tridimensionais.",
+          "B": "Limitou o conceito de documento estritamente a livros encadernados em couro com mais de 200 páginas.",
+          "C": "Declarou que fotografias e filmes nunca poderiam ser catalogados.",
+          "D": "Propôs abandonar toda forma de classificação sistemática."
+        },
+        "gabarito": "A",
+        "eliminarNo5050": [
+          "B",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Otlet chegou a falar em 'substitutos do livro' para descrever os novos registros audiovisuais e fotográficos do século XX.",
+        "pistaArtigo": "Unidade III — Conceito ampliado de documento (Otlet, 1934)."
+      },
+      "verso": {
+        "justificativaCorreta": "O Traité de Documentation (1934, em domínio público) antecipou discussões contemporâneas da Ciência da Informação ao tratar o livro apenas como uma das espécies dentro do universo mais amplo dos documentos e ao imaginar uma rede universal de acesso remoto à informação.",
+        "errosDasDemais": {
+          "B": "Otlet superou justamente a visão restrita ao códice impresso tradicional.",
+          "C": "Ele dedicou seções inteiras à documentação fotográfica, cinematográfica e fonográfica.",
+          "D": "Otlet foi justamente coautor da Classificação Decimal Universal (CDU)."
+        },
+        "fonteArtigo": {
+          "referencia": "OTLET, Paul. Traité de Documentation (1934 — Domínio Público)",
+          "localizacao": "Unidade III · Conceito de Documento",
+          "trechoOriginal": "No Traité de Documentation (1934), Paul Otlet ampliou o conceito de documento para abranger qualquer registro físico do pensamento ou da realidade — textos, periódicos, imagens, sons, filmes e objetos.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc3-014",
+      "codigo": "HLRC3-14",
+      "tema": "Regras de Charles Ammi Cutter (1876)",
+      "dificuldade": "media",
+      "enunciado": "Quais objetivos fundamentais do catálogo bibliográfico Charles Ammi Cutter formulou em suas Rules for a Dictionary Catalog (1876), ainda hoje referência na Biblioteconomia?",
+      "respostaAberta": "Permitir ao usuário encontrar um livro conhecido (por autor, título ou assunto), mostrar o que a biblioteca possui (de um autor, assunto ou gênero) e auxiliar na escolha de uma obra (quanto à edição ou caráter).",
+      "quiz": {
+        "alternativas": {
+          "A": "Esconder o acervo dos leitores para evitar desgaste das capas.",
+          "B": "Permitir encontrar um livro conhecido, mostrar o conjunto que a biblioteca possui por autor/assunto/gênero e auxiliar na escolha da edição adequada.",
+          "C": "Classificar livros apenas pelo peso em gramas e pelo número de ilustrações.",
+          "D": "Substituir todos os autores humanos por códigos numéricos anônimos."
+        },
+        "gabarito": "B",
+        "eliminarNo5050": [
+          "A",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Os três grandes verbos/funções de Cutter (encontrar, reunir/mostrar e ajudar a escolher) ecoam diretamente nos modelos modernos como FRBR e IFLA LRM.",
+        "pistaArtigo": "Unidade III — Catalogação moderna (Cutter, 1876)."
+      },
+      "verso": {
+        "justificativaCorreta": "As regras de Cutter (1876, em domínio público — Cutter faleceu em 1903) consolidaram o catálogo-dicionário e colocaram a conveniência do usuário no centro da descrição bibliográfica, servindo de alicerce para as normas do século XX e XXI.",
+        "errosDasDemais": {
+          "A": "O catálogo de Cutter visava maximizar o acesso e a autonomia do leitor.",
+          "C": "Peso físico nunca foi objetivo do catálogo bibliográfico.",
+          "D": "O nome do autor era ponto de acesso central no sistema de Cutter."
+        },
+        "fonteArtigo": {
+          "referencia": "CUTTER, Charles Ammi. Rules for a Dictionary Catalog (1876 — Domínio Público)",
+          "localizacao": "Unidade III · Objetivos do Catálogo",
+          "trechoOriginal": "Em 1876, Charles Ammi Cutter definiu os objetivos clássicos do catálogo: localizar obra conhecida, reunir o que a biblioteca possui por autor/assunto/gênero e auxiliar na escolha da edição.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc3-015",
+      "codigo": "HLRC3-15",
+      "tema": "Vannevar Bush e o Conceito do Memex (1945)",
+      "dificuldade": "media",
+      "enunciado": "No ensaio 'As We May Think' (1945), que problema o engenheiro Vannevar Bush diagnosticou e que dispositivo conceitual propôs para enfrentá-lo?",
+      "respostaAberta": "Diagnosticou a explosão exponencial de publicações científicas difícil de acompanhar pelos métodos de indexação tradicionais e idealizou o Memex — uma mesa eletromecânica com microfilmes capaz de criar 'trilhas associativas' entre documentos.",
+      "quiz": {
+        "alternativas": {
+          "A": "Diagnosticou falta total de artigos científicos e propôs o retorno à tabuinha de argila.",
+          "B": "Propôs o fim das bibliotecas universitárias e a proibição de microfilmes.",
+          "C": "Diagnosticou a explosão informacional científica e concebeu o Memex, dispositivo baseado em microfilmes capaz de interligar registros por trilhas associativas, inspirando o hipertexto.",
+          "D": "Construiu comercialmente o primeiro smartphone com tela sensível ao toque em 1945."
+        },
+        "gabarito": "C",
+        "eliminarNo5050": [
+          "A",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "A ideia das 'trilhas associativas' (associative trails) no Memex antecipa o raciocínio dos links na Web.",
+        "pistaArtigo": "Unidade III — Explosão informacional e Memex (1945)."
+      },
+      "verso": {
+        "justificativaCorreta": "O Memex nunca chegou a ser construído fisicamente como descrito, mas seu conceito de indexação associativa (imitando o funcionamento associativo da mente humana) influenciou diretamente pioneiros da computação, do hipertexto e da Ciência da Informação.",
+        "errosDasDemais": {
+          "A": "O problema apontado por Bush era justamente o excesso crescente de registros científicos.",
+          "B": "O Memex apoiava-se exatamente na tecnologia de microfilme e visava potencializar a pesquisa.",
+          "D": "O Memex era um projeto conceitual eletromecânico de mesa, não um smartphone."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Ciência da Informação (Domínio Público)",
+          "localizacao": "Unidade III · Memex (1945)",
+          "trechoOriginal": "Em 1945, Vannevar Bush alertou para a explosão informacional e propôs conceitualmente o Memex, sistema de microfilmes interligados por trilhas associativas que inspirou o hipertexto.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc3-016",
+      "codigo": "HLRC3-16",
+      "tema": "Automação de Bibliotecas e Formato MARC (Anos 1960)",
+      "dificuldade": "media",
+      "enunciado": "Qual foi o impacto da criação do formato MARC (Machine-Readable Cataloging), liderado por Henriette Avram na Biblioteca do Congresso dos EUA na década de 1960?",
+      "respostaAberta": "Permitiu codificar registros bibliográficos em formato legível por computador, viabilizando a catalogação cooperativa, o intercâmbio padronizado entre bibliotecas e o surgimento dos catálogos online (OPACs).",
+      "quiz": {
+        "alternativas": {
+          "A": "Eliminou o uso de metadados nas bibliotecas.",
+          "B": "Substituiu os livros impressos por fichas de papel manuscritas.",
+          "C": "Serviu apenas para editar fotografias artísticas em revistas.",
+          "D": "Viabilizou o registro bibliográfico legível por computador, permitindo o intercâmbio automatizado de catálogos, redes cooperativas e os futuros OPACs."
+        },
+        "gabarito": "D",
+        "eliminarNo5050": [
+          "A",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "A sigla MARC significa literalmente 'Catalogação Legível por Máquina'.",
+        "pistaArtigo": "Unidade III — Automação de catálogos (MARC)."
+      },
+      "verso": {
+        "justificativaCorreta": "Antes do MARC, cada biblioteca precisava redigitar fichas para o mesmo livro; ao padronizar campos e subcampos legíveis por máquina, o projeto MARC inaugurou a era da catalogação compartilhada em rede (como a OCLC) e dos catálogos eletrônicos.",
+        "errosDasDemais": {
+          "A": "O MARC estruturou e padronizou justamente os metadados bibliográficos.",
+          "B": "Fez a transição inversa: das fichas de papel para registros digitais em computador.",
+          "C": "Sua finalidade específica é o intercâmbio de dados bibliográficos e de autoridades."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Automação de Bibliotecas (Domínio Público)",
+          "localizacao": "Unidade III · Formato MARC",
+          "trechoOriginal": "Desenvolvido nos anos 1960 sob liderança de Henriette Avram na Biblioteca do Congresso, o formato MARC tornou os registros catalográficos legíveis por computador e impulsionou redes cooperativas e OPACs.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc3-017",
+      "codigo": "HLRC3-17",
+      "tema": "Livro Eletrônico (E-book) e Tinta Eletrônica (E-ink)",
+      "dificuldade": "media",
+      "enunciado": "Qual característica técnica diferencia os leitores dedicados de tinta eletrônica (e-readers com tela e-ink) das telas LCD/OLED comuns de celulares e tablets na experiência de leitura prolongada?",
+      "respostaAberta": "A tela e-ink forma caracteres por microcápsulas físicas que refletem a luz ambiente (como o papel), reduzindo o cansaço visual, evitando reflexo intenso sob luz solar e consumindo bateria quase apenas ao virar a página.",
+      "quiz": {
+        "alternativas": {
+          "A": "A tela e-ink reflete a luz ambiente por microcápsulas pigmentadas (sem emissão direta contínua como LCD/OLED), favorecendo leitura prolongada com baixo consumo de energia.",
+          "B": "Os e-readers imprimem fisicamente uma folha de papel nova a cada página virada.",
+          "C": "A tela e-ink funciona apenas conectada permanentemente à tomada elétrica.",
+          "D": "E-books não permitem ajustar o tamanho da fonte nem realizar buscas por palavras."
+        },
+        "gabarito": "A",
+        "eliminarNo5050": [
+          "B",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Pense na diferença entre olhar para uma superfície iluminada por fora (papel/e-ink) e olhar para uma fonte de luz voltada para seus olhos.",
+        "pistaArtigo": "Unidade III — Suportes digitais de leitura."
+      },
+      "verso": {
+        "justificativaCorreta": "Além de simular a legibilidade refletiva do papel, o ecossistema de livros digitais (especialmente formatos reflutáveis como o EPUB) introduziu busca textual instantânea, ajuste tipográfico para acessibilidade e transporte de milhares de volumes num só dispositivo.",
+        "errosDasDemais": {
+          "B": "Não há impressão em papel; a imagem muda eletronicamente na mesma tela.",
+          "C": "Justamente o oposto: a bateria dura semanas porque só consome energia significativa na troca de página.",
+          "D": "Ajuste de fonte e busca textual são vantagens centrais dos livros eletrônicos reflutáveis."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia dos Suportes Digitais (Domínio Público)",
+          "localizacao": "Unidade III · E-books e E-ink",
+          "trechoOriginal": "Leitores com tinta eletrônica (e-ink) exibem texto refletindo a luz ambiente com baixo consumo energético, aproximando a ergonomia da leitura em tela à do papel impresso.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc3-018",
+      "codigo": "HLRC3-18",
+      "tema": "Movimento do Acesso Aberto (Budapeste, 2002)",
+      "dificuldade": "media",
+      "enunciado": "O que propôs a Iniciativa de Acesso Aberto de Budapeste (BOAI, 2002) em resposta às barreiras econômicas de assinatura de periódicos científicos?",
+      "respostaAberta": "A disponibilização gratuita, pública e irrestrita na Internet da literatura científica revisada por pares, principalmente por duas vias complementares: autoarquivamento em repositórios (Via Verde) e periódicos abertos sem cobrança de leitura (Via Dourada).",
+      "quiz": {
+        "alternativas": {
+          "A": "A cobrança de taxas mais altas de assinatura para impedir a leitura por estudantes.",
+          "B": "A livre disponibilização online da literatura científica revisada por pares por meio de repositórios digitais (Via Verde) e periódicos de acesso aberto (Via Dourada).",
+          "C": "A proibição de publicar artigos científicos em formato digital.",
+          "D": "O fechamento de todas as revistas universitárias brasileiras."
+        },
+        "gabarito": "B",
+        "eliminarNo5050": [
+          "A",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Pense nas duas vias clássicas do Acesso Aberto: repositórios institucionais/temáticos e periódicos gratuitos para o leitor.",
+        "pistaArtigo": "Unidade III — Comunicação científica e Acesso Aberto."
+      },
+      "verso": {
+        "justificativaCorreta": "A crise dos periódicos (aumento vertiginoso dos preços de assinaturas) motivou o Movimento do Acesso Aberto, formalizado em Budapeste (2002), Bethesda e Berlim (2003), com forte expressão no Brasil via SciELO, BDTD e Oasisbr.",
+        "errosDasDemais": {
+          "A": "O movimento surgiu exatamente para superar as barreiras de pagamento para leitura.",
+          "C": "O Acesso Aberto baseia-se precisamente nas potencialidades da publicação digital em rede.",
+          "D": "O Brasil é referência internacional em revistas universitárias abertas."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Comunicação Científica (Domínio Público)",
+          "localizacao": "Unidade III · Acesso Aberto",
+          "trechoOriginal": "A Iniciativa de Acesso Aberto de Budapeste (2002) consolidou a defesa do acesso gratuito e online à pesquisa revisada por pares por meio da Via Verde (repositórios) e da Via Dourada (periódicos abertos).",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc3-019",
+      "codigo": "HLRC3-19",
+      "tema": "Mutações da Leitura em Tela",
+      "dificuldade": "media",
+      "enunciado": "Na comparação histórica entre o códice impresso e a tela conectada à rede, qual mudança cognitiva e comportamental costuma ser apontada nos estudos sobre leitura contemporânea?",
+      "respostaAberta": "A leitura em tela favorece práticas mais fragmentadas, rápidas, seletivas (varredura/skimming), hipertextuais e multimodais, enquanto a leitura profunda e imersiva exige estratégias conscientes contra distrações e interrupções.",
+      "quiz": {
+        "alternativas": {
+          "A": "A leitura em tela eliminou totalmente a existência de livros impressos no século XXI.",
+          "B": "Os textos em tela não podem conter links, imagens ou busca interna.",
+          "C": "A leitura digital tende a estimular varredura rápida, navegação hipertextual e alternância entre estímulos, demandando atenção deliberada para manter leitura profunda e analítica.",
+          "D": "O ser humano perdeu biologicamente a capacidade de ler em silêncio após o surgimento da internet."
+        },
+        "gabarito": "C",
+        "eliminarNo5050": [
+          "A",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Diferencie 'ler para localizar e conectar rapidamente informações' de 'ler profundamente um texto longo e argumentativo'.",
+        "pistaArtigo": "Unidade III — Práticas de leitura na cultura digital."
+      },
+      "verso": {
+        "justificativaCorreta": "Assim como ocorreu na passagem do rolo ao códice e do manuscrito ao impresso, o suporte digital não é neutro: sua arquitetura de janelas, hiperlinks e notificações reorganiza gestos, ritmos e modos de apropriação do texto, coexistindo com o papel.",
+        "errosDasDemais": {
+          "A": "Livros impressos e digitais coexistem amplamente no século XXI.",
+          "B": "Links, busca e multimodalidade são justamente traços marcantes dos textos digitais.",
+          "D": "A leitura silenciosa continua sendo a prática predominante tanto no papel quanto na tela."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Leitura Contemporânea (Domínio Público)",
+          "localizacao": "Unidade III · Leitura em Tela",
+          "trechoOriginal": "A tela conectada estimula práticas de leitura mais rápidas, hipertextuais e multimodais, coexistindo com o códice impresso e exigindo estratégias específicas para leitura profunda.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc3-020",
+      "codigo": "HLRC3-20",
+      "tema": "Paradoxo da Longevidade dos Suportes",
+      "dificuldade": "media",
+      "enunciado": "O que evidencia o chamado 'paradoxo da durabilidade dos suportes' quando se compara a história dos registros desde a Argila até os arquivos digitais contemporâneos?",
+      "respostaAberta": "À medida que os suportes ganharam capacidade de armazenamento, leveza e velocidade de transmissão, sua estabilidade física e independência tecnológica diminuíram: tabuinhas de argila duram milênios a olho nu, enquanto mídias e formatos digitais podem tornar-se ilegíveis em poucos anos sem preservação ativa.",
+      "quiz": {
+        "alternativas": {
+          "A": "Quanto mais recente o suporte tecnológico, mais milênios ele sobrevive sem nenhuma manutenção.",
+          "B": "Tabuinhas de argila e pergaminho exigem softwares proprietários para serem visualizados.",
+          "C": "Arquivos digitais nunca sofrem corrupção de bits nem obsolescência de formato.",
+          "D": "Embora os suportes digitais ofereçam imensa densidade e rapidez, são muito mais vulneráveis à degradação física e à obsolescência de hardware e software do que argila, pergaminho ou papel de trapo."
+        },
+        "gabarito": "D",
+        "eliminarNo5050": [
+          "A",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Tente abrir hoje um disquete de 1995 sem um drive antigo e sem o programa original — e compare com abrir um livro impresso de 1550.",
+        "pistaArtigo": "Unidade III — Fragilidade dos registros digitais."
+      },
+      "verso": {
+        "justificativaCorreta": "Registros analógicos duráveis (pedra, argila cozida, pergaminho, papel alcalino) são legíveis diretamente pelo olho humano; registros digitais dependem de uma cadeia mediadora (energia, mídia íntegra, hardware, sistema operacional e software decodificador).",
+        "errosDasDemais": {
+          "A": "A tendência histórica observada é inversa: maior densidade e velocidade acompanhadas de menor estabilidade passiva.",
+          "B": "Argila e pergaminho são legíveis diretamente sem intermediação de máquinas.",
+          "C": "Bit rot (corrupção de bits) e obsolescência de formatos são riscos reais e centrais da preservação digital."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia dos Suportes e Preservação (Domínio Público)",
+          "localizacao": "Unidade III · Longevidade dos Suportes",
+          "trechoOriginal": "Enquanto tabuinhas de argila e livros em papel de trapo resistem a séculos com leitura direta, registros digitais combinam altíssima capacidade com forte dependência de hardware, software e preservação contínua.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc3-021",
+      "codigo": "HLRC3-21",
+      "tema": "Migração vs. Emulação na Preservação Digital",
+      "dificuldade": "dificil",
+      "enunciado": "Na preservação digital de longo prazo, qual é a diferença técnica entre as estratégias de 'migração' e 'emulação'?",
+      "respostaAberta": "A migração converte periodicamente os arquivos para formatos e suportes mais atuais antes que fiquem obsoletos; a emulação mantém o arquivo original inalterado e usa um software (emulador) que simula o ambiente computacional antigo para executá-lo.",
+      "quiz": {
+        "alternativas": {
+          "A": "A migração transfere/converte dados para formatos e mídias atuais, enquanto a emulação preserva o objeto digital original e simula via software o hardware/sistema antigo necessário para rodá-lo.",
+          "B": "A migração imprime tudo em pedra e a emulação destrói os metadados do arquivo.",
+          "C": "Ambas são sinônimos perfeitos para apagar cópias de segurança.",
+          "D": "A emulação altera o texto original do documento e a migração proíbe o uso de novos formatos."
+        },
+        "gabarito": "A",
+        "eliminarNo5050": [
+          "B",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Pense em converter um texto antigo (.doc) para PDF/A (migração) versus rodar um jogo ou programa antigo em um emulador (emulação).",
+        "pistaArtigo": "Unidade III — Estratégias de preservação digital."
+      },
+      "verso": {
+        "justificativaCorreta": "Na preservação digital, a migração minimiza a obsolescência de formato (com o cuidado de controlar perdas de formatação), enquanto a emulação é especialmente útil para objetos digitais complexos e interativos cujo comportamento original depende do sistema antigo.",
+        "errosDasDemais": {
+          "B": "Nenhuma das duas consiste em gravar em pedra ou eliminar metadados.",
+          "C": "São estratégias distintas de conservação de longo prazo, não de descarte.",
+          "D": "Inverte os conceitos: a emulação preserva os bits originais sem alterar o arquivo."
+        },
+        "fonteArtigo": {
+          "referencia": "Fundamentos de Preservação Digital (Domínio Público)",
+          "localizacao": "Unidade III · Migração e Emulação",
+          "trechoOriginal": "Na preservação digital, a migração converte objetos para formatos e suportes vigentes, enquanto a emulação conserva o objeto original intacto e reproduz em software o ambiente tecnológico obsoleto.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc3-022",
+      "codigo": "HLRC3-22",
+      "tema": "Modelo OAIS e Pacotes de Informação (SIP, AIP, DIP)",
+      "dificuldade": "dificil",
+      "enunciado": "No modelo de referência para arquivos digitais abertos (OAIS), o que representam as siglas SIP, AIP e DIP no fluxo de preservação de registros digitais?",
+      "respostaAberta": "SIP (Pacote de Informação para Submissão, entregue pelo produtor), AIP (Pacote de Informação para Arquivamento, preservado a longo prazo com metadados) e DIP (Pacote de Informação para Disseminação, entregue ao usuário consumidor).",
+      "quiz": {
+        "alternativas": {
+          "A": "Três tipos de papel artesanal fabricados na Itália medieval.",
+          "B": "Os três pacotes informacionais do fluxo de preservação digital: Submissão (SIP), Arquivamento (AIP) e Disseminação (DIP).",
+          "C": "As três classes principais da Classificação Decimal de Dewey.",
+          "D": "Três modelos de prensa tipográfica inventados por Gutenberg."
+        },
+        "gabarito": "B",
+        "eliminarNo5050": [
+          "A",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Observe a letra inicial em inglês: Submission (S), Archival (A) e Dissemination (D).",
+        "pistaArtigo": "Unidade III — Preservação digital e arquitetura OAIS."
+      },
+      "verso": {
+        "justificativaCorreta": "O modelo OAIS (Open Archival Information System) estrutura o ciclo completo de um repositório digital confiável desde a ingestão (SIP), passando pelo armazenamento preservado com metadados de proveniência e fixidez (AIP), até o acesso pela comunidade designada (DIP).",
+        "errosDasDemais": {
+          "A": "Papel artesanal italiano remete a Fabriano (séc. XIII), não a preservação digital.",
+          "C": "A CDD divide o conhecimento em dez classes numéricas (000 a 999).",
+          "D": "Gutenberg operou no século XV com prensa manual única."
+        },
+        "fonteArtigo": {
+          "referencia": "Fundamentos de Preservação Digital — Arquitetura OAIS (Domínio Público)",
+          "localizacao": "Unidade III · Modelo OAIS",
+          "trechoOriginal": "Na arquitetura OAIS de preservação digital, o fluxo documental organiza-se nos pacotes SIP (Submissão), AIP (Arquivamento preservado) e DIP (Disseminação ao usuário).",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc3-023",
+      "codigo": "HLRC3-23",
+      "tema": "Nato-Digital vs. Digitalizado",
+      "dificuldade": "dificil",
+      "enunciado": "Qual é a distinção conceitual entre um documento 'nato-digital' e um documento 'digitalizado' na gestão de acervos contemporâneos?",
+      "respostaAberta": "O nato-digital nasce originalmente em ambiente computacional sem equivalente físico anterior (ex.: e-mails, sites, bases de dados, e-books nativos); o digitalizado é o representante digital criado a partir da captura/escaneamento de um suporte analógico preexistente.",
+      "quiz": {
+        "alternativas": {
+          "A": "O nato-digital só existe em papel reciclado e o digitalizado só existe em microfilme.",
+          "B": "Não existe diferença técnica: ambos possuem sempre um original em pergaminho guardado em cofre.",
+          "C": "O nato-digital é produzido originalmente em meio digital (sem matriz analógica prévia), enquanto o digitalizado resulta da conversão digital de um documento físico já existente.",
+          "D": "O digitalizado jamais pode ser salvo em PDF."
+        },
+        "gabarito": "C",
+        "eliminarNo5050": [
+          "A",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "A própria expressão 'nato-digital' significa literalmente 'nascido digital'.",
+        "pistaArtigo": "Unidade III — Tipologia de registros digitais."
+      },
+      "verso": {
+        "justificativaCorreta": "Essa distinção orienta políticas de preservação: num documento digitalizado ainda existe (em regra) o original físico, ao passo que num registro nato-digital a perda do arquivo ou de seus metadados representa o desaparecimento definitivo da própria fonte primária.",
+        "errosDasDemais": {
+          "A": "Ambos são objetos digitais, não papel nem microfilme.",
+          "B": "O nato-digital não possui matriz física anterior.",
+          "D": "O formato PDF/A é justamente um dos padrões mais usados para documentos digitalizados."
+        },
+        "fonteArtigo": {
+          "referencia": "Fundamentos de Preservação e Acervos Digitais (Domínio Público)",
+          "localizacao": "Unidade III · Nato-Digital e Digitalizado",
+          "trechoOriginal": "Documentos nato-digitais originam-se diretamente em ambiente eletrônico sem matriz analógica prévia, enquanto documentos digitalizados resultam da conversão de originais físicos preexistentes.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc3-024",
+      "codigo": "HLRC3-24",
+      "tema": "Classificação Facetada de Ranganathan (Colon Classification, 1933)",
+      "dificuldade": "dificil",
+      "enunciado": "Como a Classificação dos Dois Pontos (Colon Classification, 1933), criada por S. R. Ranganathan, inovou frente aos sistemas enumerativos tradicionais como a CDD?",
+      "respostaAberta": "Introduziu a abordagem analítico-sintética (facetada), decompondo assuntos complexos em facetas fundamentais — sintetizadas na fórmula PMEST (Personalidade, Matéria, Energia, Espaço e Tempo) — combinadas no momento da classificação.",
+      "quiz": {
+        "alternativas": {
+          "A": "Eliminou o uso de assuntos e classificou livros apenas pela altura da lombada.",
+          "B": "Exigiu que todos os assuntos possíveis do futuro estivessem listados previamente em uma única tabela rígida.",
+          "C": "Foi projetada exclusivamente para tabuinhas cuneiformes assírias.",
+          "D": "Inaugurou a classificação analítico-sintética (facetada), analisando o tema em facetas fundamentais (PMEST: Personalidade, Matéria, Energia, Espaço e Tempo) combinadas dinamicamente."
+        },
+        "gabarito": "D",
+        "eliminarNo5050": [
+          "A",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Lembre da sigla mnemônica clássica da Biblioteconomia: P-M-E-S-T.",
+        "pistaArtigo": "Unidade III — Teoria da Classificação Facetada."
+      },
+      "verso": {
+        "justificativaCorreta": "Enquanto sistemas puramente enumerativos tentam prever cada assunto composto de antemão, a teoria facetada de Ranganathan decompõe o conhecimento em categorias fundamentais (PMEST) e permite sintetizar notações precisas para temas novos e interdisciplinares — princípio hoje central também na arquitetura da informação na Web (filtros facetados).",
+        "errosDasDemais": {
+          "A": "A classificação facetada é profundamente voltada à análise conceitual de assuntos.",
+          "B": "Listar tudo de antemão caracteriza sistemas enumerativos, o oposto da proposta analítico-sintética.",
+          "C": "Foi criada na Índia no século XX para acervos modernos."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Organização do Conhecimento (Domínio Público)",
+          "localizacao": "Unidade III · Teoria Facetada",
+          "trechoOriginal": "A classificação analítico-sintética de Ranganathan (Colon Classification, 1933) organizou assuntos por meio da combinação dinâmica de cinco categorias fundamentais: Personalidade, Matéria, Energia, Espaço e Tempo (PMEST).",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc3-025",
+      "codigo": "HLRC3-25",
+      "tema": "Estereotipia e Prensa Rotativa na Cultura de Massa",
+      "dificuldade": "dificil",
+      "enunciado": "Qual combinação técnica do século XIX possibilitou imprimir dezenas de milhares de exemplares de jornais em poucas horas a partir de grandes bobinas contínuas de papel?",
+      "respostaAberta": "A prensa rotativa cilíndrica combinada com chapas curvas de estereotipia (moldes metálicos fundidos a partir da página composta) e rolos contínuos de papel produzidos em máquinas tipo Fourdrinier.",
+      "quiz": {
+        "alternativas": {
+          "A": "A prensa rotativa cilíndrica associada a chapas curvas de estereotipia e bobinas contínuas de papel industrial.",
+          "B": "A cópia manual simultânea por monges em pergaminho dobrado.",
+          "C": "A xilogravura artesanal em folhas soltas de papiro.",
+          "D": "O uso exclusivo de tabuletas enceradas e estiletes de osso."
+        },
+        "gabarito": "A",
+        "eliminarNo5050": [
+          "B",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Para imprimir sobre cilindros girando em alta velocidade com papel em bobina contínua, os tipos planos precisavam virar chapas metálicas curvas.",
+        "pistaArtigo": "Unidade III — Engenharia da imprensa de massa (séc. XIX)."
+      },
+      "verso": {
+        "justificativaCorreta": "A integração entre máquina de papel contínuo (Fourdrinier), estereotipia curva (clichês moldados em papelão úmido/flan e fundidos em metal curvo) e rotativa de alta velocidade criou a imprensa diária de massas no final do século XIX.",
+        "errosDasDemais": {
+          "B": "Cópia monástica pertence à Idade Média artesanal.",
+          "C": "Xilogravura em papiro não existiu como sistema industrial do século XIX.",
+          "D": "Tabuletas enceradas eram suportes efêmeros da Antiguidade."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia Industrial da Imprensa (Domínio Público)",
+          "localizacao": "Unidade III · Rotativa e Estereotipia",
+          "trechoOriginal": "A combinação de bobinas contínuas de papel, chapas curvas de estereotipia e prensas rotativas cilíndricas viabilizou tiragens diárias de dezenas de milhares de exemplares no século XIX.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc3-026",
+      "codigo": "HLRC3-26",
+      "tema": "Acesso, Formatos Abertos e Interoperabilidade (EPUB / PDF/A)",
+      "dificuldade": "dificil",
+      "enunciado": "Por que iniciativas de bibliotecas digitais e preservação de longo prazo privilegiam formatos abertos e padronizados (como TXT/UTF-8, XML, EPUB e PDF/A) em vez de formatos proprietários fechados com DRM rígido?",
+      "respostaAberta": "Porque especificações abertas e sem travas criptográficas restritivas (DRM) permitem leitura em múltiplos softwares, auditoria técnica, acessibilidade assistiva e migração futura sem depender da sobrevivência de uma única empresa.",
+      "quiz": {
+        "alternativas": {
+          "A": "Porque formatos abertos proíbem o uso de letras acentuadas em português.",
+          "B": "Porque reduzem a dependência de fabricantes únicos, favorecem interoperabilidade, acessibilidade e migração futura, ao passo que formatos fechados com DRM ampliam o risco de perda do acesso.",
+          "C": "Porque arquivos com DRM rígido nunca expiram mesmo que a plataforma feche.",
+          "D": "Porque formatos abertos ocupam obrigatoriamente mais espaço do que arquivos proprietários."
+        },
+        "gabarito": "B",
+        "eliminarNo5050": [
+          "A",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Imagine o que acontece com livros digitais trancados por DRM quando o servidor de autenticação da loja encerra suas atividades.",
+        "pistaArtigo": "Unidade III — Padrões abertos e preservação."
+      },
+      "verso": {
+        "justificativaCorreta": "A preservação de registros digitais requer independência tecnológica: o PDF/A (norma ISO de arquivamento) exige fontes embutidas e veda criptografia/recursos externos, enquanto UTF-8 e EPUB aberto garantem legibilidade multiplataforma e acessibilidade.",
+        "errosDasDemais": {
+          "A": "UTF-8, XML, EPUB e PDF/A suportam plenamente acentuação e múltiplos alfabetos.",
+          "C": "Ao contrário: se o servidor de licenças DRM sair do ar, o arquivo pode tornar-se inacessível.",
+          "D": "Formatos abertos como UTF-8 e EPUB costumam ser, inclusive, extremamente leves."
+        },
+        "fonteArtigo": {
+          "referencia": "Fundamentos de Preservação Digital e Padrões Abertos (Domínio Público)",
+          "localizacao": "Unidade III · Formatos Abertos",
+          "trechoOriginal": "Formatos abertos e documentados (como UTF-8, XML, EPUB e PDF/A) asseguram interoperabilidade, acessibilidade e preservação de longo prazo sem dependência de um único fornecedor ou DRM restritivo.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc3-027",
+      "codigo": "HLRC3-27",
+      "tema": "Biblioteconomia e Memória Social frente à Desinformação",
+      "dificuldade": "dificil",
+      "enunciado": "Ao longo da história dos registros do conhecimento — da crítica filológica de Alexandria às bases de dados e sistemas de IA do século XXI — qual problema recorrente mantém central a mediação bibliotecária?",
+      "respostaAberta": "A necessidade de verificar autenticidade, procedência, autoria e confiabilidade das fontes, distinguindo registros fidedignos de cópias corrompidas, falsificações, censuras ou referências fabricadas.",
+      "quiz": {
+        "alternativas": {
+          "A": "A ausência total de registros escritos na sociedade contemporânea.",
+          "B": "A inexistência de bibliotecas após a popularização da Internet.",
+          "C": "O desafio permanente de avaliar autenticidade, procedência e confiabilidade documental frente a erros de cópia, falsificações, enviesamentos e referências fabricadas.",
+          "D": "A obrigação de memorizar oralmente todos os livros existentes sem consultar fontes."
+        },
+        "gabarito": "C",
+        "eliminarNo5050": [
+          "A",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Dos erros de copistas antigos às citações inexistentes geradas hoje por modelos probabilísticos, o núcleo ético da profissão permanece o cuidado com a veracidade documental.",
+        "pistaArtigo": "Unidade III — Mediação crítica e autenticidade documental."
+      },
+      "verso": {
+        "justificativaCorreta": "A história dos registros mostra continuidade no desafio da confiabilidade: os filólogos alexandrinos cotejavam manuscritos contra interpolações; a era impressa criou a bibliografia crítica e a revisão por pares; a era digital e da IA renova a centralidade da competência em informação e verificação de fontes.",
+        "errosDasDemais": {
+          "A": "Vivemos justamente um cenário de abundância e sobrecarga informacional.",
+          "B": "Bibliotecas físicas e digitais seguem centrais na preservação, curadoria e mediação do acesso.",
+          "D": "O trabalho bibliotecário apoia-se em fontes verificáveis e sistemas de recuperação, não em memorização isolada."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Biblioteconomia e Informação (Domínio Público)",
+          "localizacao": "Unidade III · Autenticidade e Mediação",
+          "trechoOriginal": "Da crítica textual antiga à verificação de fontes na era digital, a avaliação de autenticidade, procedência e confiabilidade dos registros permanece eixo central da Biblioteconomia.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc3-028",
+      "codigo": "HLRC3-28",
+      "tema": "Mundaneum e Redes de Conhecimento de Paul Otlet",
+      "dificuldade": "dificil",
+      "enunciado": "Por que historiadores da Ciência da Informação associam o projeto do Mundaneum e as ideias finais de Paul Otlet (anos 1920–1930) a uma antecipação conceitual da Web e das bibliotecas digitais?",
+      "respostaAberta": "Porque Otlet imaginou uma 'rede universal de documentação' interligando centros de saber e estações de consulta remota ('telescópio elétrico') capazes de exibir à distância textos, imagens e fichas interconectadas por classificação sistemática.",
+      "quiz": {
+        "alternativas": {
+          "A": "Porque Otlet programou em linguagem Python o primeiro navegador da Internet em 1910.",
+          "B": "Porque Otlet rejeitava qualquer troca internacional de informações.",
+          "C": "Porque Otlet fabricou computadores quânticos na Bélgica.",
+          "D": "Porque Otlet concebeu uma rede internacional de documentação com consultas à distância, ligação hiperdocumental entre fichas e acesso multimídia ao conhecimento acumulado."
+        },
+        "gabarito": "D",
+        "eliminarNo5050": [
+          "A",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Em 1934, Otlet descreveu estações domésticas ligadas por telefone/televisão a grandes centros documentais para consulta remota.",
+        "pistaArtigo": "Unidade III — Mundaneum e visão de rede."
+      },
+      "verso": {
+        "justificativaCorreta": "Embora baseado em fichas de papel, microfilmes e telecomunicações analógicas da época, o projeto visionário de Otlet formulou princípios de organização em rede, padronização de metadados e acesso remoto que só se realizariam plenamente com a computação e a Web.",
+        "errosDasDemais": {
+          "A": "Python surgiu em 1991 e a Internet décadas depois da morte de Otlet (1944).",
+          "B": "Otlet era um fervoroso internacionalista e pacifista voltado à cooperação mundial.",
+          "C": "Computação quântica é um campo muito posterior à época de Otlet."
+        },
+        "fonteArtigo": {
+          "referencia": "OTLET, Paul. Traité de Documentation (1934) e Monde (1935 — Domínio Público)",
+          "localizacao": "Unidade III · Mundaneum",
+          "trechoOriginal": "Com o Mundaneum e o Traité de Documentation (1934), Paul Otlet antecipou conceitualmente a biblioteca digital em rede ao projetar consultas remotas e interligação sistemática de documentos.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc3-029",
+      "codigo": "HLRC3-29",
+      "tema": "Acesso, Alfabetização e História da Leitura no Brasil (Sécs. XIX–XX)",
+      "dificuldade": "dificil",
+      "enunciado": "Por que a história da leitura no Brasil dos séculos XIX e início do XX não pode ser medida exclusivamente pelas taxas formais de alfabetização censitária?",
+      "respostaAberta": "Porque práticas de leitura coletiva em voz alta (em famílias, oficinas, irmandades, praças e folhetos de cordel) permitiam que pessoas não alfabetizadas tivessem contato indireto com jornais, romances e textos impressos, coexistindo oralidade e cultura escrita.",
+      "quiz": {
+        "alternativas": {
+          "A": "Porque a leitura coletiva em voz alta em ambientes domésticos, comunitários e populares permitia a apropriação de textos impressos e folhetos mesmo por pessoas não escolarizadas.",
+          "B": "Porque 100% da população brasileira já possuía diploma universitário em 1850.",
+          "C": "Porque não existia nenhum jornal nem biblioteca no Brasil até 1950.",
+          "D": "Porque a alfabetização censitária incluía apenas estrangeiros residentes na Europa."
+        },
+        "gabarito": "A",
+        "eliminarNo5050": [
+          "B",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "A leitura nem sempre foi solitária e silenciosa: um único leitor alfabetizado lia jornais ou cordéis para dezenas de ouvintes.",
+        "pistaArtigo": "Unidade III — História da leitura no Brasil."
+      },
+      "verso": {
+        "justificativaCorreta": "Embora os índices de analfabetismo no Brasil oitocentista fossem elevadíssimos, a circulação social do impresso ultrapassava os limites da escola por meio da leitura em voz alta, de gabinetes de leitura (como o Real Gabinete Português de Leitura, fundado em 1837), de periódicos e da literatura de cordel.",
+        "errosDasDemais": {
+          "B": "As taxas de analfabetismo no século XIX brasileiro eram majoritárias.",
+          "C": "O Brasil possuía imprensa desde 1808, Biblioteca Nacional desde 1810 e vários gabinetes de leitura ao longo do séc. XIX.",
+          "D": "Os recenseamentos brasileiros (como o de 1872) levantavam a população residente no país."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Leitura no Brasil (Domínio Público)",
+          "localizacao": "Unidade III · Leitura e Oralidade no Brasil",
+          "trechoOriginal": "Na história da leitura no Brasil, altas taxas de analfabetismo conviveram com práticas de leitura coletiva em voz alta, gabinetes de leitura e cordéis que ampliavam o alcance social do escrito.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "hlrc3-030",
+      "codigo": "HLRC3-30",
+      "tema": "Síntese Diacrônica: As Três Grandes Revoluções do Livro e da Leitura",
+      "dificuldade": "dificil",
+      "enunciado": "Qual sequência resume as três grandes transformações estruturais da materialidade do texto e dos gestos de leitura na longa duração histórica (da Antiguidade ao século XXI)?",
+      "respostaAberta": "1) Passagem do volumen (rolo) ao codex (códice) nos sécs. I–IV; 2) passagem do manuscrito ao impresso tipográfico (séc. XV) e sua industrialização (séc. XIX); 3) passagem do suporte físico impresso para o texto eletrônico em tela e rede hipertextual (fins do séc. XX–XXI).",
+      "quiz": {
+        "alternativas": {
+          "A": "1) Do e-book ao papiro; 2) do papiro à tabuinha de argila; 3) da argila à pedra.",
+          "B": "1) Do volumen ao codex (sécs. I–IV); 2) do manuscrito à imprensa tipográfica e industrial (sécs. XV–XIX); 3) do impresso em papel ao registro eletrônico hipertextual em rede (sécs. XX–XXI).",
+          "C": "1) Da Web ao pergaminho; 2) do pergaminho à Linotipo; 3) da Linotipo aos Pinakes.",
+          "D": "1) Do microfilme ao scriptorium; 2) do scriptorium à prensa a vapor; 3) da prensa ao hieróglifo."
+        },
+        "gabarito": "B",
+        "eliminarNo5050": [
+          "A",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Acompanhe a linha cronológica: formato do objeto (rolo → códice) → modo de reprodução (manuscrito → impresso) → natureza do suporte e da leitura (papel → tela/rede).",
+        "pistaArtigo": "Unidade III — Síntese geral da disciplina."
+      },
+      "verso": {
+        "justificativaCorreta": "Note que cada mutação redefiniu simultaneamente o suporte material, a técnica de reprodução, o gesto físico do leitor e as formas institucionais de organização do conhecimento — sem apagar instantaneamente as práticas anteriores.",
+        "errosDasDemais": {
+          "A": "Inverte completamente a ordem cronológica histórica.",
+          "C": "Mistura épocas anacronicamente (Web antes de pergaminho e Pinakes no final).",
+          "D": "Coloca microfilme (séc. XX) antes de scriptorium medieval e hieróglifo no fim."
+        },
+        "fonteArtigo": {
+          "referencia": "Historiografia da Leitura e dos Registros do Conhecimento (Domínio Público)",
+          "localizacao": "Unidade III · Síntese Diacrônica",
+          "trechoOriginal": "A longa história dos registros articula três grandes mutações: a passagem do rolo ao códice, a revolução tipográfica e industrial do impresso, e a transição contemporânea ao texto eletrônico hipertextual em rede.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    }
+  ]
+}

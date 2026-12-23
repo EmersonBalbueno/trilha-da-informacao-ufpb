@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "1.0.0",
+  "baralho": {
+    "id": "exemplo-modelo-v1",
+    "titulo": "Baralho Modelo — Demonstração da Estrutura JSON",
+    "disciplina": "Modelo Estrutural",
+    "periodo": "2026.2",
+    "prova": "P1",
+    "artigoBase": {
+      "referencia": "EXEMPLO, Autor. Texto-base demonstrativo do formato de baralho. 2026.",
+      "observacao": "Baralho de validação técnica do aplicativo; substitua pelos baralhos das suas disciplinas."
+    },
+    "tags": [
+      "modelo",
+      "teste-pwa"
+    ],
+    "atualizadoEm": "2026-12-16"
+  },
+  "cartas": [
+    {
+      "id": "mod-001",
+      "codigo": "MOD-01",
+      "tema": "Fluxo de Revisão e Ajudas",
+      "dificuldade": "facil",
+      "enunciado": "Neste aplicativo, o que acontece com o status da carta na fila 'Revisar antes da prova' no instante em que o estudante aciona a ajuda 50/50?",
+      "respostaAberta": "A carta é marcada imediatamente como emRevisao = true e salva no localStorage antes mesmo do envio da resposta.",
+      "quiz": {
+        "alternativas": {
+          "A": "Nada muda até o final da rodada completa.",
+          "B": "A carta entra imediatamente em 'Revisar antes da prova' e o estado é persistido no localStorage.",
+          "C": "A carta é removida permanentemente do baralho.",
+          "D": "O modo Flashcard é ativado automaticamente."
+        },
+        "gabarito": "B",
+        "eliminarNo5050": [
+          "A",
+          "C"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "Pense na proteção contra recarregamento da página após usar uma pista.",
+        "pistaArtigo": "Seção de requisitos P1 — Regra da fila de revisão."
+      },
+      "verso": {
+        "justificativaCorreta": "Acionar qualquer ajuda (Dica, 50/50 ou Pista) marca imediatamente emRevisao = true e grava no localStorage, garantindo que o uso da ajuda não seja perdido se a página for recarregada.",
+        "errosDasDemais": {
+          "A": "A marcação ocorre no instante do clique na ajuda, sem esperar o fim da rodada.",
+          "C": "Nenhuma carta é excluída do baralho ao usar ajudas.",
+          "D": "O modo de estudo só muda quando o usuário alterna explicitamente."
+        },
+        "fonteArtigo": {
+          "referencia": "EXEMPLO (2026)",
+          "localizacao": "Seção 1, p. 1",
+          "trechoOriginal": "Acionar qualquer ajuda (Dica, 50/50 ou Pista) marca imediatamente emRevisao = true e persiste no localStorage antes mesmo de o estudante enviar a resposta.",
+          "tipoTrecho": "literal"
+        },
+        "fontesComplementares": [
+          {
+            "referencia": "MDN Web Docs — Web Storage API",
+            "observacao": "Persistência síncrona em localStorage para estado local."
+          }
+        ]
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "mod-002",
+      "codigo": "MOD-02",
+      "tema": "Campo Opcional errosDasDemais",
+      "dificuldade": "media",
+      "enunciado": "Como o aplicativo trata uma carta cujo campo 'verso.errosDasDemais' foi omitido no arquivo JSON?",
+      "respostaAberta": "O aplicativo valida o baralho normalmente e omite o bloco de erros das demais alternativas na interface sem gerar erro.",
+      "quiz": {
+        "alternativas": {
+          "A": "Rejeita o arquivo na importação por erro de esquema.",
+          "B": "Exibe uma lista vazia com aviso de erro.",
+          "C": "Aceita o baralho e oculta graciosamente o bloco de erros das demais alternativas.",
+          "D": "Substitui a justificativa principal pelo enunciado."
+        },
+        "gabarito": "C"
+      },
+      "ajudas": {
+        "dicaConceitual": "Considere o ajuste aprovado no contrato 1.0.0 para campos opcionais.",
+        "pistaArtigo": "Contrato JSON 1.0.0 — seção de campos opcionais."
+      },
+      "verso": {
+        "justificativaCorreta": "No contrato 1.0.0, 'verso.errosDasDemais' é opcional: quando ausente ou vazio, o bloco correspondente permanece oculto sem comprometer a validação ou a exibição do verso.",
+        "fonteArtigo": {
+          "referencia": "EXEMPLO (2026)",
+          "localizacao": null,
+          "trechoOriginal": "No contrato JSON 1.0.0, o campo verso.errosDasDemais é opcional: quando ausente, a interface oculta o bloco sem impedir a validação do baralho.",
+          "tipoTrecho": "sintese_fiel"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    },
+    {
+      "id": "mod-003",
+      "codigo": "MOD-03",
+      "tema": "Saída da Fila de Revisão",
+      "dificuldade": "dificil",
+      "enunciado": "Qual condição exata remove uma carta da fila 'Revisar antes da prova' após erros em sessões anteriores?",
+      "respostaAberta": "Acertar a carta na primeira resposta da rodada atual sem acionar nenhuma ajuda.",
+      "quiz": {
+        "alternativas": {
+          "A": "Acertar usando apenas a Dica conceitual.",
+          "B": "Recarregar o navegador com o baralho aberto.",
+          "C": "Acertar na primeira resposta da rodada atual sem usar nenhuma ajuda.",
+          "D": "Alternar a ordem das cartas para embaralhada."
+        },
+        "gabarito": "C",
+        "eliminarNo5050": [
+          "B",
+          "D"
+        ]
+      },
+      "ajudas": {
+        "dicaConceitual": "A condição exige domínio autônomo na tentativa da rodada atual.",
+        "pistaArtigo": "Regra P1 — Condição de saída de emRevisao."
+      },
+      "verso": {
+        "justificativaCorreta": "Independentemente de erros em sessões passadas, a carta sai da fila (emRevisao = false) quando é acertada na primeira resposta da rodada atual sem uso de Dica, 50/50 ou Pista.",
+        "errosDasDemais": {
+          "A": "Qualquer ajuda mantém a carta na fila de revisão.",
+          "B": "O recarregamento preserva o estado salvo em localStorage.",
+          "D": "Embaralhar altera apenas a ordem de apresentação, não o progresso."
+        },
+        "fonteArtigo": {
+          "referencia": "EXEMPLO (2026)",
+          "localizacao": "Seção 2, p. 4",
+          "trechoOriginal": "Uma carta só sai da fila Revisar antes da prova (emRevisao = false) quando acertada na primeira resposta da rodada atual sem uso de ajudas.",
+          "tipoTrecho": "literal"
+        },
+        "fontesComplementares": []
+      },
+      "extensoes": {}
+    }
+  ]
+}

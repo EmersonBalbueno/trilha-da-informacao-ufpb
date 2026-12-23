@@ -1,0 +1,492 @@
+:root {
+  color-scheme: light dark;
+
+  /* =====================================================================
+     METAIS FUTURISTAS UNIVERSAIS (GRAFITE PRETO, TERRACOTA, PRATA & OURO)
+     ===================================================================== */
+  --metal-texture: url("../img/ranhuras-metalicas.svg");
+
+  --graphite-deep: #13171E;
+  --graphite-mid: #232B36;
+  --graphite-sheen: linear-gradient(135deg, #2E3846 0%, #171D26 52%, #293240 100%);
+  --graphite-text: #EEF4FA;
+
+  --terracotta-bright: #E48C64;
+  --terracotta-mid: #C2582F;
+  --terracotta-deep: #8C3818;
+  --terracotta-metal: linear-gradient(135deg, #E89670 0%, #C2582F 52%, #8C3818 100%);
+  --terracotta-soft: #F7E4DC;
+  --terracotta-ink: #5E2311;
+
+  --silver-bright: #F4F8FC;
+  --silver-mid: #A8BACD;
+  --silver-deep: #6C7F94;
+  --silver-metal: linear-gradient(135deg, #F5FAFF 0%, #B7C7D8 50%, #7F93A8 100%);
+
+  --gold-light: #FFF0B8;
+  --gold-mid: #DCA534;
+  --gold-dark: #946410;
+  --gold-gradient: linear-gradient(135deg, #FFF0B8 0%, #DDA534 50%, #9E6B14 100%);
+  --gold-border: rgba(212, 158, 48, 0.72);
+  --gold-border-soft: rgba(196, 146, 46, 0.42);
+
+  /* =====================================================================
+     LAYOUT 1 (PADRÃO): PETRÓLEO — Fundo Suave Petróleo-Ciano Metálico
+     ===================================================================== */
+  --bg-page: #DCE9F0;
+  --bg-page-grad: radial-gradient(circle at 12% 8%, rgba(20, 96, 138, 0.14), transparent 46%),
+                  radial-gradient(circle at 88% 85%, rgba(194, 88, 47, 0.14), transparent 48%),
+                  linear-gradient(160deg, #E3EFF5 0%, #D2E4EE 100%);
+  --bg-surface: #EAF3F8;
+  --bg-surface-alt: #D9E8F1;
+  --bg-input: #F4F9FC;
+
+  --border-subtle: #B5CBD9;
+  --border-strong: #4F6B7E;
+  --text-primary: #101E29;
+  --text-secondary: #334C5E;
+
+  --accent-primary: #0F4668;
+  --accent-primary-end: #1E6D99;
+  --accent-primary-hover: #0A334D;
+  --accent-on-primary: #FFFFFF;
+  --accent-surface: #D2E7F4;
+  --accent-warm: #7D4412;
+  --accent-warm-bg: #F8ECD8;
+
+  --card-spine: linear-gradient(180deg, #171D26 0%, #0F4668 48%, #C2582F 100%);
+  --card-spine-trim: #E4AC34;
+  --card-ribbon: linear-gradient(180deg, #F6DC8C 0%, #B87F18 100%);
+  --card-stack-1: #D4E4EE;
+  --card-stack-2: #C2D7E5;
+
+  /* 4 PALETAS SUAVES DAS CARTAS + RANHURAS METÁLICAS */
+  --tier-facil-bg: linear-gradient(180deg, #E6F4ED 0%, #D6ECE1 100%);
+  --tier-facil-accent: #106448;
+  --tier-facil-accent-end: #1C8B66;
+  --tier-facil-pill-bg: #CDEBDD;
+  --tier-facil-pill-text: #0A4632;
+  --tier-facil-border: rgba(16, 100, 72, 0.42);
+
+  --tier-media-bg: linear-gradient(180deg, #E5EFFB 0%, #D3E4F8 100%);
+  --tier-media-accent: #14478A;
+  --tier-media-accent-end: #2468BA;
+  --tier-media-pill-bg: #CCE0FA;
+  --tier-media-pill-text: #0C3163;
+  --tier-media-border: rgba(20, 71, 138, 0.42);
+
+  --tier-dificil-bg: linear-gradient(180deg, #F8E8EE 0%, #F0D6DF 100%);
+  --tier-dificil-accent: #821936;
+  --tier-dificil-accent-end: #AE284D;
+  --tier-dificil-pill-bg: #F4CCD8;
+  --tier-dificil-pill-text: #620F26;
+  --tier-dificil-border: rgba(130, 25, 54, 0.42);
+
+  --tier-branca-bg: linear-gradient(180deg, #F1F6FA 0%, #E3EEF5 100%);
+  --tier-branca-accent: #1D6E76;
+  --tier-branca-accent-end: #2F929B;
+  --tier-branca-pill-bg: #D4ECEF;
+  --tier-branca-pill-text: #10494F;
+  --tier-branca-border: rgba(204, 152, 42, 0.56);
+
+  --status-correct: #0E5A38;
+  --status-correct-bg: #DCF3E7;
+  --status-wrong: #961628;
+  --status-wrong-bg: #FCE4E8;
+  --status-hint: #754308;
+  --status-hint-bg: #FDF1D2;
+
+  /* Palavras Cruzadas */
+  --cw-cell-bg: #F7FAFC;
+  --cw-cell-text: #101A24;
+  --cw-cell-active: #FDF0CF;
+  --cw-word-active: #E0ECF6;
+  --cw-block-bg: linear-gradient(135deg, #252E3A 0%, #141920 100%);
+
+  --shadow-sm: 0 3px 10px rgba(16, 26, 38, 0.09);
+  --shadow-md: 0 10px 26px rgba(16, 26, 38, 0.14);
+  --shadow-card: 0 18px 40px rgba(14, 24, 36, 0.2);
+  --shadow-hover: 0 14px 32px rgba(14, 24, 36, 0.22);
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+
+  --font-sans: "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+  --font-serif: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, "Times New Roman", serif;
+  --font-scale: 1;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --focus-ring: 3px solid var(--gold-mid);
+  --transition-fast: 170ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+/* =====================================================================
+   LAYOUT 2: CLÁSSICO — Fundo Suave Bordô-Rosé Metálico em TODAS as abas
+   ===================================================================== */
+:root[data-skin="universitario"] {
+  --bg-page: #F0E2E7;
+  --bg-page-grad: radial-gradient(circle at 12% 8%, rgba(130, 25, 54, 0.14), transparent 46%),
+                  radial-gradient(circle at 88% 85%, rgba(194, 88, 47, 0.14), transparent 48%),
+                  linear-gradient(160deg, #F5E9ED 0%, #E7D4DC 100%);
+  --bg-surface: #F8EEF2;
+  --bg-surface-alt: #ECDCE2;
+  --bg-input: #FCF7F9;
+
+  --border-subtle: #D5BAC4;
+  --border-strong: #73505D;
+  --text-primary: #25121A;
+  --text-secondary: #583945;
+
+  --accent-primary: #7A1632;
+  --accent-primary-end: #A92448;
+  --accent-primary-hover: #5C0E24;
+  --accent-surface: #F4DCE4;
+
+  --card-spine: linear-gradient(180deg, #1A151B 0%, #7A1632 50%, #C2582F 100%);
+  --card-stack-1: #EBD8DF;
+  --card-stack-2: #DEC6CF;
+  --cw-word-active: #F4DFE6;
+}
+
+/* =====================================================================
+   LAYOUT 3: ACERVO — Fundo Suave Esmeralda-Jade Metálico em TODAS as abas
+   ===================================================================== */
+:root[data-skin="acervo"] {
+  --bg-page: #DCECE5;
+  --bg-page-grad: radial-gradient(circle at 12% 8%, rgba(15, 91, 66, 0.14), transparent 46%),
+                  radial-gradient(circle at 88% 85%, rgba(194, 88, 47, 0.15), transparent 48%),
+                  linear-gradient(160deg, #E4F2EC 0%, #CEE5DC 100%);
+  --bg-surface: #ECF6F1;
+  --bg-surface-alt: #D9ECE4;
+  --bg-input: #F5FBF8;
+
+  --border-subtle: #B2CFC3;
+  --border-strong: #4A6D5E;
+  --text-primary: #10241C;
+  --text-secondary: #345446;
+
+  --accent-primary: #0F5B42;
+  --accent-primary-end: #1B8360;
+  --accent-primary-hover: #094330;
+  --accent-surface: #D2EDE1;
+
+  --card-spine: linear-gradient(180deg, #161E1B 0%, #0F5B42 50%, #C2582F 100%);
+  --card-stack-1: #D4E9E0;
+  --card-stack-2: #C0DDD1;
+  --cw-word-active: #D9EFE6;
+}
+
+/* =====================================================================
+   MODO NOTURNO — PRESERVA A PALETA DE CADA UM DOS 3 LAYOUTS
+   ===================================================================== */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --metal-texture: url("../img/ranhuras-metalicas-dark.svg");
+    --bg-page: #0A141D;
+    --bg-page-grad: radial-gradient(circle at 15% 10%, rgba(36, 120, 168, 0.2), transparent 48%),
+                    radial-gradient(circle at 88% 85%, rgba(210, 96, 52, 0.16), transparent 48%),
+                    linear-gradient(160deg, #0D1A26 0%, #081119 100%);
+    --bg-surface: #11202E;
+    --bg-surface-alt: #182C3E;
+    --bg-input: #0C1823;
+
+    --border-subtle: #284157;
+    --border-strong: #87A7C2;
+    --text-primary: #EBF3FA;
+    --text-secondary: #B0C6D9;
+
+    --accent-primary: #66BFE8;
+    --accent-primary-end: #3E98C9;
+    --accent-primary-hover: #8BD4F5;
+    --accent-on-primary: #081622;
+    --accent-surface: #163249;
+    --accent-warm: #F4CA70;
+    --accent-warm-bg: #2C210F;
+
+    --card-stack-1: #162838;
+    --card-stack-2: #1E3448;
+
+    --tier-facil-bg: linear-gradient(180deg, #10241C 0%, #0B1B14 100%);
+    --tier-facil-accent: #52D6A2;
+    --tier-facil-accent-end: #2EB07E;
+    --tier-facil-pill-bg: #14382A;
+    --tier-facil-pill-text: #8AF2C8;
+    --tier-facil-border: rgba(82, 214, 162, 0.42);
+
+    --tier-media-bg: linear-gradient(180deg, #101E33 0%, #0B1525 100%);
+    --tier-media-accent: #6EC0FA;
+    --tier-media-accent-end: #429BE0;
+    --tier-media-pill-bg: #163154;
+    --tier-media-pill-text: #A2D7FD;
+    --tier-media-border: rgba(110, 192, 250, 0.42);
+
+    --tier-dificil-bg: linear-gradient(180deg, #2B111A 0%, #1F0B12 100%);
+    --tier-dificil-accent: #F47E9E;
+    --tier-dificil-accent-end: #D45276;
+    --tier-dificil-pill-bg: #461727;
+    --tier-dificil-pill-text: #FDB0C5;
+    --tier-dificil-border: rgba(244, 126, 158, 0.42);
+
+    --tier-branca-bg: linear-gradient(180deg, #15222C 0%, #0F1A22 100%);
+    --tier-branca-accent: #6ED4DA;
+    --tier-branca-accent-end: #42AEB6;
+    --tier-branca-pill-bg: #18363B;
+    --tier-branca-pill-text: #A2EBF0;
+    --tier-branca-border: rgba(232, 188, 86, 0.52);
+
+    --status-correct: #6EE7B7;
+    --status-correct-bg: #0F2B1F;
+    --status-wrong: #FCA5A5;
+    --status-wrong-bg: #3A141B;
+    --status-hint: #FCD34D;
+    --status-hint-bg: #2E220D;
+
+    --cw-cell-bg: #152230;
+    --cw-cell-text: #F2F7FC;
+    --cw-cell-active: #3B2D12;
+    --cw-word-active: #1C354C;
+    --cw-block-bg: linear-gradient(135deg, #0D1218 0%, #06080B 100%);
+  }
+
+  :root[data-skin="universitario"]:not([data-theme="light"]) {
+    --bg-page: #180C11;
+    --bg-page-grad: radial-gradient(circle at 15% 10%, rgba(164, 34, 70, 0.24), transparent 48%),
+                    radial-gradient(circle at 88% 85%, rgba(210, 96, 52, 0.16), transparent 48%),
+                    linear-gradient(160deg, #211017 0%, #13090D 100%);
+    --bg-surface: #24131A;
+    --bg-surface-alt: #321B24;
+    --bg-input: #1A0D12;
+    --border-subtle: #4D2A37;
+    --border-strong: #B58A99;
+    --text-primary: #FAEDF1;
+    --text-secondary: #D4B6C0;
+    --accent-primary: #F58CA7;
+    --accent-primary-end: #D45E7D;
+    --accent-on-primary: #290812;
+    --accent-surface: #3E1A27;
+    --card-stack-1: #2C1720;
+    --card-stack-2: #3A1F2B;
+    --cw-cell-bg: #2B1720;
+    --cw-word-active: #421E2D;
+  }
+
+  :root[data-skin="acervo"]:not([data-theme="light"]) {
+    --bg-page: #091712;
+    --bg-page-grad: radial-gradient(circle at 15% 10%, rgba(24, 134, 96, 0.22), transparent 48%),
+                    radial-gradient(circle at 88% 85%, rgba(210, 96, 52, 0.17), transparent 48%),
+                    linear-gradient(160deg, #0D2019 0%, #07120E 100%);
+    --bg-surface: #11261E;
+    --bg-surface-alt: #18362B;
+    --bg-input: #0B1B15;
+    --border-subtle: #264F3F;
+    --border-strong: #88B5A2;
+    --text-primary: #EAF7F1;
+    --text-secondary: #B0CEBF;
+    --accent-primary: #66DCAD;
+    --accent-primary-end: #3BB386;
+    --accent-on-primary: #072016;
+    --accent-surface: #143A2C;
+    --card-stack-1: #163026;
+    --card-stack-2: #1E4033;
+    --cw-cell-bg: #132A21;
+    --cw-word-active: #1B4133;
+  }
+}
+
+:root[data-theme="dark"] {
+  --metal-texture: url("../img/ranhuras-metalicas-dark.svg");
+  --bg-page: #0A141D;
+  --bg-page-grad: radial-gradient(circle at 15% 10%, rgba(36, 120, 168, 0.2), transparent 48%),
+                  radial-gradient(circle at 88% 85%, rgba(210, 96, 52, 0.16), transparent 48%),
+                  linear-gradient(160deg, #0D1A26 0%, #081119 100%);
+  --bg-surface: #11202E;
+  --bg-surface-alt: #182C3E;
+  --bg-input: #0C1823;
+
+  --border-subtle: #284157;
+  --border-strong: #87A7C2;
+  --text-primary: #EBF3FA;
+  --text-secondary: #B0C6D9;
+
+  --accent-primary: #66BFE8;
+  --accent-primary-end: #3E98C9;
+  --accent-primary-hover: #8BD4F5;
+  --accent-on-primary: #081622;
+  --accent-surface: #163249;
+  --accent-warm: #F4CA70;
+  --accent-warm-bg: #2C210F;
+
+  --card-stack-1: #162838;
+  --card-stack-2: #1E3448;
+
+  --tier-facil-bg: linear-gradient(180deg, #10241C 0%, #0B1B14 100%);
+  --tier-facil-accent: #52D6A2;
+  --tier-facil-accent-end: #2EB07E;
+  --tier-facil-pill-bg: #14382A;
+  --tier-facil-pill-text: #8AF2C8;
+  --tier-facil-border: rgba(82, 214, 162, 0.42);
+
+  --tier-media-bg: linear-gradient(180deg, #101E33 0%, #0B1525 100%);
+  --tier-media-accent: #6EC0FA;
+  --tier-media-accent-end: #429BE0;
+  --tier-media-pill-bg: #163154;
+  --tier-media-pill-text: #A2D7FD;
+  --tier-media-border: rgba(110, 192, 250, 0.42);
+
+  --tier-dificil-bg: linear-gradient(180deg, #2B111A 0%, #1F0B12 100%);
+  --tier-dificil-accent: #F47E9E;
+  --tier-dificil-accent-end: #D45276;
+  --tier-dificil-pill-bg: #461727;
+  --tier-dificil-pill-text: #FDB0C5;
+  --tier-dificil-border: rgba(244, 126, 158, 0.42);
+
+  --tier-branca-bg: linear-gradient(180deg, #15222C 0%, #0F1A22 100%);
+  --tier-branca-accent: #6ED4DA;
+  --tier-branca-accent-end: #42AEB6;
+  --tier-branca-pill-bg: #18363B;
+  --tier-branca-pill-text: #A2EBF0;
+  --tier-branca-border: rgba(232, 188, 86, 0.52);
+
+  --status-correct: #6EE7B7;
+  --status-correct-bg: #0F2B1F;
+  --status-wrong: #FCA5A5;
+  --status-wrong-bg: #3A141B;
+  --status-hint: #FCD34D;
+  --status-hint-bg: #2E220D;
+
+  --cw-cell-bg: #152230;
+  --cw-cell-text: #F2F7FC;
+  --cw-cell-active: #3B2D12;
+  --cw-word-active: #1C354C;
+  --cw-block-bg: linear-gradient(135deg, #0D1218 0%, #06080B 100%);
+}
+
+:root[data-theme="dark"][data-skin="universitario"] {
+  --bg-page: #180C11;
+  --bg-page-grad: radial-gradient(circle at 15% 10%, rgba(164, 34, 70, 0.24), transparent 48%),
+                  radial-gradient(circle at 88% 85%, rgba(210, 96, 52, 0.16), transparent 48%),
+                  linear-gradient(160deg, #211017 0%, #13090D 100%);
+  --bg-surface: #24131A;
+  --bg-surface-alt: #321B24;
+  --bg-input: #1A0D12;
+  --border-subtle: #4D2A37;
+  --border-strong: #B58A99;
+  --text-primary: #FAEDF1;
+  --text-secondary: #D4B6C0;
+  --accent-primary: #F58CA7;
+  --accent-primary-end: #D45E7D;
+  --accent-on-primary: #290812;
+  --accent-surface: #3E1A27;
+  --card-stack-1: #2C1720;
+  --card-stack-2: #3A1F2B;
+  --cw-cell-bg: #2B1720;
+  --cw-word-active: #421E2D;
+}
+
+:root[data-theme="dark"][data-skin="acervo"] {
+  --bg-page: #091712;
+  --bg-page-grad: radial-gradient(circle at 15% 10%, rgba(24, 134, 96, 0.22), transparent 48%),
+                  radial-gradient(circle at 88% 85%, rgba(210, 96, 52, 0.17), transparent 48%),
+                  linear-gradient(160deg, #0D2019 0%, #07120E 100%);
+  --bg-surface: #11261E;
+  --bg-surface-alt: #18362B;
+  --bg-input: #0B1B15;
+  --border-subtle: #264F3F;
+  --border-strong: #88B5A2;
+  --text-primary: #EAF7F1;
+  --text-secondary: #B0CEBF;
+  --accent-primary: #66DCAD;
+  --accent-primary-end: #3BB386;
+  --accent-on-primary: #072016;
+  --accent-surface: #143A2C;
+  --card-stack-1: #163026;
+  --card-stack-2: #1E4033;
+  --cw-cell-bg: #132A21;
+  --cw-word-active: #1B4133;
+}
+
+:root[data-font-scale="sm"] { --font-scale: 0.92; }
+:root[data-font-scale="md"] { --font-scale: 1; }
+:root[data-font-scale="lg"] { --font-scale: 1.15; }
+:root[data-font-scale="xl"] { --font-scale: 1.30; }
+
+/* =====================================================================
+   MODO ALTO CONTRASTE (WCAG 2.1 AAA — relação mínima 7:1)
+   ===================================================================== */
+:root[data-contrast="high"],
+:root[data-contrast="high"][data-skin="universitario"],
+:root[data-contrast="high"][data-skin="acervo"],
+:root[data-contrast="high"][data-theme="dark"],
+:root[data-contrast="high"][data-theme="light"] {
+  color-scheme: dark;
+  --metal-texture: none;
+  --bg-page: #000000;
+  --bg-page-grad: none;
+  --bg-surface: #0A0A0A;
+  --bg-surface-alt: #121212;
+  --bg-input: #000000;
+  --border-subtle: #FFFFFF;
+  --border-strong: #FFE600;
+  --gold-border: #FFE600;
+  --gold-border-soft: #FFFFFF;
+  --gold-mid: #FFE600;
+  --gold-light: #FFE600;
+  --gold-dark: #FFE600;
+  --terracotta-mid: #FFE600;
+  --text-primary: #FFFFFF;
+  --text-secondary: #F0F4F8;
+  --accent-primary: #FFE600;
+  --accent-primary-end: #FFE600;
+  --accent-primary-hover: #FFFFFF;
+  --accent-on-primary: #000000;
+  --accent-surface: #1A1A00;
+  --accent-warm: #FFE600;
+  --accent-warm-bg: #1A1600;
+  --graphite-sheen: #000000;
+  --graphite-text: #FFE600;
+  --tier-facil-bg: #051F10;
+  --tier-facil-accent: #66FF99;
+  --tier-facil-accent-end: #66FF99;
+  --tier-facil-pill-bg: #051F10;
+  --tier-facil-pill-text: #66FF99;
+  --tier-facil-border: #66FF99;
+  --tier-media-bg: #04192C;
+  --tier-media-accent: #8AD8FF;
+  --tier-media-accent-end: #8AD8FF;
+  --tier-media-pill-bg: #04192C;
+  --tier-media-pill-text: #8AD8FF;
+  --tier-media-border: #8AD8FF;
+  --tier-dificil-bg: #2B060E;
+  --tier-dificil-accent: #FFA3B5;
+  --tier-dificil-accent-end: #FFA3B5;
+  --tier-dificil-pill-bg: #2B060E;
+  --tier-dificil-pill-text: #FFA3B5;
+  --tier-dificil-border: #FFA3B5;
+  --tier-branca-bg: #121212;
+  --tier-branca-accent: #FFFFFF;
+  --tier-branca-accent-end: #FFFFFF;
+  --tier-branca-pill-bg: #121212;
+  --tier-branca-pill-text: #FFFFFF;
+  --tier-branca-border: #FFFFFF;
+  --status-correct: #66FF99;
+  --status-correct-bg: #051F10;
+  --status-wrong: #FF8FA3;
+  --status-wrong-bg: #2B060E;
+  --status-hint: #FFE600;
+  --status-hint-bg: #1A1600;
+  --cw-cell-bg: #000000;
+  --cw-cell-text: #FFFFFF;
+  --cw-cell-active: #332E00;
+  --cw-word-active: #002333;
+  --cw-block-bg: #333333;
+  --focus-ring: 3px solid #FFE600;
+  --shadow-sm: none;
+  --shadow-md: none;
+  --shadow-card: none;
+  --shadow-hover: none;
+}
