@@ -1,10 +1,10 @@
 /**
  * sw.js — Service Worker 100% Offline-First (PWA) com Saneamento Automático de Agentes Externos
- * Trilha da Informação — Biblioteconomia (UFPB) · v5.9.7
+ * Trilha da Informação — Biblioteconomia (UFPB) · v5.9.8
  * Autoria: BALBUENO — Emerson Balbueno Teles
  */
 
-const CACHE_VERSION = 'trilha-info-ufpb-v5.9.7';
+const CACHE_VERSION = 'trilha-info-ufpb-v5.9.8';
 const TRILHA_CACHE_PREFIX = 'trilha-info-';
 
 const APP_SHELL = [
