@@ -1,16 +1,17 @@
 /**
  * sw.js — Service Worker 100% Offline-First (PWA) com Saneamento Automático de Agentes Externos
- * Trilha da Informação — Biblioteconomia (UFPB) · v5.9.6
+ * Trilha da Informação — Biblioteconomia (UFPB) · v5.9.7
  * Autoria: BALBUENO — Emerson Balbueno Teles
  */
 
-const CACHE_VERSION = 'trilha-info-ufpb-v5.9.6';
+const CACHE_VERSION = 'trilha-info-ufpb-v5.9.7';
 const TRILHA_CACHE_PREFIX = 'trilha-info-';
 
 const APP_SHELL = [
   './',
   './index.html',
   './pix-config.js',
+  './autor-config.js',
   './manifest.webmanifest',
   './icons/icon-192.png',
   './icons/icon-512.png',
@@ -218,7 +219,7 @@ self.addEventListener('fetch', (event) => {
   }
 
   // Configuração Pix: network-first com fallback restrito ao cache próprio do Trilha
-  if (url.pathname.endsWith('/pix-config.js')) {
+  if (url.pathname.endsWith('/pix-config.js') || url.pathname.endsWith('/autor-config.js')) {
     event.respondWith(
       fetch(request, { cache: 'no-cache' })
         .then((response) => {
